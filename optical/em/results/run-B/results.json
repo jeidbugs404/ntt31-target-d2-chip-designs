@@ -1,0 +1,227 @@
+{
+  "tool": "EMpy VFDModeSolver (full-vectorial FD, Fallahkhair 2008)",
+  "empy_version": "3.0.2",
+  "numpy_version": "2.5.5",
+  "scipy_version": "1.18.1",
+  "python_version": "3.14.4",
+  "configs_run": [
+    "B"
+  ],
+  "wavelengths_um": [
+    1.52,
+    1.55,
+    1.58
+  ],
+  "materials_155": {
+    "n_o_zelmon": 2.21111,
+    "n_e_zelmon": 2.13756,
+    "n_sio2_malitson": 1.44402
+  },
+  "mode_selection": "fundamental = highest-neff mode with sum|Ex|^2/(sum|Ex|^2+sum|Ey|^2) >= 0.5 (EMpy Ex = lateral E = the polarization exp06 reports as TE0); ng = n155 - 1.55*(n158-n152)/0.06 (exp06 line 297)",
+  "results": {
+    "B": {
+      "mesh_h_um": 0.0125,
+      "nx": 801,
+      "ny": 305,
+      "window_x_um": [
+        -5.0,
+        5.0
+      ],
+      "window_y_um": [
+        -1.8,
+        2.0
+      ],
+      "boundary": "0000 (Dirichlet: H zero immediately outside all four walls)",
+      "neigs": 3,
+      "orientations": {
+        "0deg": {
+          "ng_um": 2.21852,
+          "runtime_s_total": 399.13,
+          "per_wavelength": {
+            "1.52": {
+              "fundamental": {
+                "neff": 1.8035375603882253,
+                "neff_imag": 0.0,
+                "fracEx": 0.9952632140211103,
+                "fracEx_incl_Ez": 0.9503682738425999
+              },
+              "all_modes": [
+                {
+                  "neff": 1.8035375603882253,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.9952632140211103,
+                  "fracEx_incl_Ez": 0.9503682738425999
+                },
+                {
+                  "neff": 1.719837706656346,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.04758454922813412,
+                  "fracEx_incl_Ez": 0.03801475520988489
+                },
+                {
+                  "neff": 1.668968302568985,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.9694879611054503,
+                  "fracEx_incl_Ez": 0.9252374792419871
+                }
+              ],
+              "runtime_s": 139.36
+            },
+            "1.55": {
+              "fundamental": {
+                "neff": 1.795294839974715,
+                "neff_imag": 0.0,
+                "fracEx": 0.9951600012387725,
+                "fracEx_incl_Ez": 0.949543516380057
+              },
+              "all_modes": [
+                {
+                  "neff": 1.795294839974715,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.9951600012387725,
+                  "fracEx_incl_Ez": 0.949543516380057
+                },
+                {
+                  "neff": 1.7083201865665856,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.05174916027736259,
+                  "fracEx_incl_Ez": 0.04147218557656143
+                },
+                {
+                  "neff": 1.6612828033709648,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.9685913029828791,
+                  "fracEx_incl_Ez": 0.9288515984426781
+                }
+              ],
+              "runtime_s": 119.62
+            },
+            "1.58": {
+              "fundamental": {
+                "neff": 1.7871547237613472,
+                "neff_imag": 0.0,
+                "fracEx": 0.9950589731992823,
+                "fracEx_incl_Ez": 0.9487725080422832
+              },
+              "all_modes": [
+                {
+                  "neff": 1.7871547237613472,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.9950589731992823,
+                  "fracEx_incl_Ez": 0.9487725080422832
+                },
+                {
+                  "neff": 1.6971264580811898,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.05639234870865569,
+                  "fracEx_incl_Ez": 0.04535483806492721
+                },
+                {
+                  "neff": 1.653995637061323,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.967429896393275,
+                  "fracEx_incl_Ez": 0.9316136482159062
+                }
+              ],
+              "runtime_s": 140.16
+            }
+          }
+        },
+        "90deg": {
+          "ng_um": 2.31612,
+          "runtime_s_total": 343.36,
+          "per_wavelength": {
+            "1.52": {
+              "fundamental": {
+                "neff": 1.8628994848577307,
+                "neff_imag": 0.0,
+                "fracEx": 0.9943752893470208,
+                "fracEx_incl_Ez": 0.9431891234014532
+              },
+              "all_modes": [
+                {
+                  "neff": 1.8628994848577307,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.9943752893470208,
+                  "fracEx_incl_Ez": 0.9431891234014532
+                },
+                {
+                  "neff": 1.7230867396766947,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.6148439205150326,
+                  "fracEx_incl_Ez": 0.5473081238327344
+                },
+                {
+                  "neff": 1.704886064960298,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.5933579610650412,
+                  "fracEx_incl_Ez": 0.5292655621321222
+                }
+              ],
+              "runtime_s": 121.8
+            },
+            "1.55": {
+              "fundamental": {
+                "neff": 1.8539036984987458,
+                "neff_imag": 0.0,
+                "fracEx": 0.9942046345458372,
+                "fracEx_incl_Ez": 0.9422197791896338
+              },
+              "all_modes": [
+                {
+                  "neff": 1.8539036984987458,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.9942046345458372,
+                  "fracEx_incl_Ez": 0.9422197791896338
+                },
+                {
+                  "neff": 1.7132038719294418,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.6752034238085337,
+                  "fracEx_incl_Ez": 0.6098157491563726
+                },
+                {
+                  "neff": 1.6958768748181894,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.6018923614646684,
+                  "fracEx_incl_Ez": 0.5402977348168879
+                }
+              ],
+              "runtime_s": 113.01
+            },
+            "1.58": {
+              "fundamental": {
+                "neff": 1.8450073292499214,
+                "neff_imag": 0.0,
+                "fracEx": 0.9940377584388892,
+                "fracEx_incl_Ez": 0.9413096811622627
+              },
+              "all_modes": [
+                {
+                  "neff": 1.8450073292499214,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.9940377584388892,
+                  "fracEx_incl_Ez": 0.9413096811622627
+                },
+                {
+                  "neff": 1.7038354998563705,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.7348386258562809,
+                  "fracEx_incl_Ez": 0.6735496991010369
+                },
+                {
+                  "neff": 1.6881470763216244,
+                  "neff_imag": 0.0,
+                  "fracEx": 0.9998565956005409,
+                  "fracEx_incl_Ez": 0.9881246603846642
+                }
+              ],
+              "runtime_s": 108.56
+            }
+          }
+        }
+      }
+    }
+  },
+  "runtime_total_s": 743.05
+}

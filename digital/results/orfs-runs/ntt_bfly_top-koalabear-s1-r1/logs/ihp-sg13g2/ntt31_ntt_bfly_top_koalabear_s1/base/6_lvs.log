@@ -1,0 +1,461 @@
+Reading /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/6_final.gds ..
+    0.4s Reading netlist: /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/objects/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/6_final_concat.cdl ..
+    0.8s Starting running SG13G2 Klayout LVS runset
+    0.8s Reading netlist: /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/objects/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/6_final_concat.cdl ..
+    1.6s Read in polygons from layers.
+    1.6s nodrc_drw has 0 polygons
+    1.8s activ_drw has 151627 polygons
+    1.9s activ_filler has 0 polygons
+    1.9s activ has 151627 polygons
+    1.9s activ_pin has 0 polygons
+    2.0s activ_mask has 0 polygons
+    2.0s activ_nofill has 0 polygons
+    2.0s activ_OPC has 0 polygons
+    2.0s activ_iOPC has 0 polygons
+    2.1s activ_noqrc has 0 polygons
+    2.1s biwind_drw has 0 polygons
+    2.1s biwind_OPC has 0 polygons
+    2.3s gatpoly_drw has 118664 polygons
+    2.3s gatpoly_filler has 0 polygons
+    2.4s gatpoly has 118664 polygons
+    2.4s gatpoly_pin has 0 polygons
+    2.4s gatpoly_nofill has 0 polygons
+    2.4s gatpoly_OPC has 0 polygons
+    2.5s gatpoly_iOPC has 0 polygons
+    2.5s gatpoly_noqrc has 0 polygons
+    2.6s cont_drw has 1039214 polygons
+    2.7s cont_OPC has 0 polygons
+    2.7s nsd_drw has 0 polygons
+    2.7s nsd_block has 0 polygons
+    2.9s metal1_drw has 223314 polygons
+    2.9s metal1_filler has 0 polygons
+    2.9s metal1_slit has 0 polygons
+    3.1s metal1 has 223314 polygons
+    3.2s metal1_pin has 123169 polygons
+    3.2s metal1_mask has 0 polygons
+    3.3s metal1_nofill has 0 polygons
+    3.5s metal1_text has 122303 polygons
+    3.5s metal1_OPC has 0 polygons
+    3.5s metal1_noqrc has 0 polygons
+    3.6s metal1_res has 0 polygons
+    3.6s metal1_iprobe has 0 polygons
+    3.6s metal1_diffprb has 0 polygons
+    3.7s passiv_drw has 0 polygons
+    3.7s passiv_pin has 0 polygons
+    3.7s passiv_sbump has 0 polygons
+    3.8s passiv_pillar has 0 polygons
+    3.8s passiv_pdl has 0 polygons
+    4.0s metal2_drw has 169501 polygons
+    4.2s metal2_filler has 5960 polygons
+    4.2s metal2_slit has 0 polygons
+    4.3s metal2 has 175461 polygons
+    4.4s metal2_pin has 114 polygons
+    4.4s metal2_mask has 0 polygons
+    4.5s metal2_nofill has 0 polygons
+    4.5s metal2_text has 114 polygons
+    4.6s metal2_OPC has 0 polygons
+    4.6s metal2_noqrc has 0 polygons
+    4.7s metal2_res has 0 polygons
+    4.7s metal2_iprobe has 0 polygons
+    4.7s metal2_diffprb has 0 polygons
+    4.8s baspoly_drw has 0 polygons
+    4.8s baspoly_pin has 0 polygons
+    4.9s psd_drw has 77466 polygons
+    4.9s nldb_drw has 0 polygons
+    5.0s digibnd_drw has 0 polygons
+    5.1s via1_drw has 55846 polygons
+    5.1s backmetal1_drw has 0 polygons
+    5.2s backmetal1_pin has 0 polygons
+    5.2s backmetal1_mask has 0 polygons
+    5.2s backmetal1_filler has 0 polygons
+    5.3s backmetal1_nofill has 0 polygons
+    5.3s backmetal1_slit has 0 polygons
+    5.3s backmetal1_text has 0 polygons
+    5.4s backmetal1_OPC has 0 polygons
+    5.4s backmetal1_noqrc has 0 polygons
+    5.4s backmetal1_res has 0 polygons
+    5.4s backmetal1_iprobe has 0 polygons
+    5.5s backmetal1_diffprb has 0 polygons
+    5.5s backpassiv_drw has 0 polygons
+    5.5s res_drw has 0 polygons
+    5.6s sram_drw has 0 polygons
+    5.6s trans_drw has 0 polygons
+    5.6s ind_drw has 0 polygons
+    5.7s ind_pin has 0 polygons
+    5.7s ind_text has 0 polygons
+    5.7s salblock_drw has 0 polygons
+    5.9s via2_drw has 52061 polygons
+    6.1s metal3_drw has 82883 polygons
+    6.2s metal3_filler has 6792 polygons
+    6.2s metal3_slit has 0 polygons
+    6.4s metal3 has 89675 polygons
+    6.4s metal3_pin has 44 polygons
+    6.5s metal3_mask has 0 polygons
+    6.5s metal3_nofill has 0 polygons
+    6.6s metal3_text has 44 polygons
+    6.6s metal3_OPC has 0 polygons
+    6.7s metal3_noqrc has 0 polygons
+    6.7s metal3_res has 0 polygons
+    6.7s metal3_iprobe has 0 polygons
+    6.7s metal3_diffprb has 0 polygons
+    6.9s nwell_drw has 38488 polygons
+    6.9s nwell_pin has 0 polygons
+    6.9s nbulay_drw has 0 polygons
+    7.0s nbulay_pin has 0 polygons
+    7.0s nbulay_block has 0 polygons
+    7.0s emwind_drw has 0 polygons
+    7.0s emwind_OPC has 0 polygons
+    7.1s deepco_drw has 0 polygons
+    7.1s mim_drw has 0 polygons
+    7.1s edgeseal_drw has 0 polygons
+    7.2s substrate_drw has 0 polygons
+    7.2s substrate_text has 0 polygons
+    7.2s dfpad_drw has 0 polygons
+    7.2s dfpad_pillar has 0 polygons
+    7.3s dfpad_sbump has 0 polygons
+    7.3s thickgateox_drw has 0 polygons
+    7.3s pldb_drw has 0 polygons
+    7.4s pwell_drw has 0 polygons
+    7.4s pwell_pin has 0 polygons
+    7.4s pwell_block has 0 polygons
+    7.5s ic_drw has 0 polygons
+    7.6s via3_drw has 15928 polygons
+    7.7s metal4_drw has 13118 polygons
+    7.9s metal4_filler has 10422 polygons
+    7.9s metal4_slit has 0 polygons
+    8.0s metal4 has 23540 polygons
+    8.1s metal4_pin has 0 polygons
+    8.1s metal4_mask has 0 polygons
+    8.2s metal4_nofill has 0 polygons
+    8.2s metal4_text has 0 polygons
+    8.2s metal4_OPC has 0 polygons
+    8.3s metal4_noqrc has 0 polygons
+    8.3s metal4_res has 0 polygons
+    8.3s metal4_iprobe has 0 polygons
+    8.4s metal4_diffprb has 0 polygons
+    8.4s heattrans_drw has 0 polygons
+    8.4s heatres_drw has 0 polygons
+    8.4s fbe_drw has 0 polygons
+    8.5s empoly_drw has 0 polygons
+    8.5s digisub_drw has 0 polygons
+    8.8s text_drw has 8 polygons
+    8.9s via4_drw has 11103 polygons
+    9.0s metal5_drw has 5985 polygons
+    9.2s metal5_filler has 14347 polygons
+    9.2s metal5_slit has 0 polygons
+    9.4s metal5 has 20332 polygons
+    9.4s metal5_pin has 0 polygons
+    9.5s metal5_mask has 0 polygons
+    9.5s metal5_nofill has 0 polygons
+    9.6s metal5_text has 0 polygons
+    9.6s metal5_OPC has 0 polygons
+    9.6s metal5_noqrc has 0 polygons
+    9.6s metal5_res has 0 polygons
+    9.7s metal5_iprobe has 0 polygons
+    9.7s metal5_diffprb has 0 polygons
+    9.7s radhard_drw has 0 polygons
+    9.8s memcap_drw has 0 polygons
+    9.8s varicap_drw has 0 polygons
+    9.8s intbondvia_drw has 0 polygons
+    9.9s intbondmet_drw has 0 polygons
+    9.9s devbondvia_drw has 0 polygons
+    9.9s devbondmet_drw has 0 polygons
+    9.9s devtrench_drw has 0 polygons
+   10.0s redist_drw has 0 polygons
+   10.0s graphbot_drw has 0 polygons
+   10.0s graphtop_drw has 0 polygons
+   10.1s antvia1_drw has 0 polygons
+   10.1s antmetal2_drw has 0 polygons
+   10.1s graphcont_drw has 0 polygons
+   10.1s siwg_drw has 0 polygons
+   10.2s siwg_filler has 0 polygons
+   10.2s siwg_nofill has 0 polygons
+   10.2s sigrating_drw has 0 polygons
+   10.3s singrating_drw has 0 polygons
+   10.3s graphpas_drw has 0 polygons
+   10.3s emwind3_drw has 0 polygons
+   10.4s emwihv3_drw has 0 polygons
+   10.4s redbulay_drw has 0 polygons
+   10.4s smos_drw has 0 polygons
+   10.5s graphpad_drw has 0 polygons
+   10.5s polimide_drw has 0 polygons
+   10.5s polimide_pin has 0 polygons
+   10.6s recog_drw has 0 polygons
+   10.6s recog_pin has 0 polygons
+   10.6s recog_esd has 0 polygons
+   10.8s recog_diode has 8 polygons
+   10.8s recog_tsv has 0 polygons
+   10.8s recog_iprobe has 0 polygons
+   10.9s recog_diffprb has 0 polygons
+   10.9s recog_pillar has 0 polygons
+   10.9s recog_sbump has 0 polygons
+   10.9s recog_otp has 0 polygons
+   11.0s recog_pdiode has 0 polygons
+   11.0s recog_mom has 0 polygons
+   11.0s recog_pcm has 0 polygons
+   11.1s colopen_drw has 0 polygons
+   11.1s graphmetal1_drw has 0 polygons
+   11.1s graphmetal1_filler has 0 polygons
+   11.2s graphmetal1_nofill has 0 polygons
+   11.2s graphmetal1_slit has 0 polygons
+   11.3s graphmetal1_OPC has 0 polygons
+   11.3s graphmet1l_drw has 0 polygons
+   11.4s graphmet1l_filler has 0 polygons
+   11.4s graphmet1l_nofill has 0 polygons
+   11.4s graphmet1l_slit has 0 polygons
+   11.5s graphmet1l_OPC has 0 polygons
+   11.5s extblock_drw has 0 polygons
+   11.5s nldd_drw has 0 polygons
+   11.6s pldd_drw has 0 polygons
+   11.6s next_drw has 0 polygons
+   11.6s pext_drw has 0 polygons
+   11.7s nexthv_drw has 0 polygons
+   11.7s pexthv_drw has 0 polygons
+   11.7s graphgate_drw has 0 polygons
+   11.8s sinwg_drw has 0 polygons
+   11.8s sinwg_filler has 0 polygons
+   11.8s sinwg_nofill has 0 polygons
+   11.9s mempad_drw has 0 polygons
+   12.0s topvia1_drw has 4238 polygons
+   12.2s topmetal1_drw has 1870 polygons
+   12.3s topmetal1_filler has 2303 polygons
+   12.4s topmetal1_slit has 0 polygons
+   12.5s topmetal1 has 4173 polygons
+   12.6s topmetal1_pin has 20 polygons
+   12.6s topmetal1_mask has 0 polygons
+   12.6s topmetal1_nofill has 0 polygons
+   12.7s topmetal1_text has 2 polygons
+   12.7s topmetal1_noqrc has 0 polygons
+   12.8s topmetal1_res has 0 polygons
+   12.8s topmetal1_iprobe has 0 polygons
+   12.8s topmetal1_diffprb has 0 polygons
+   12.9s inldpwl_drw has 0 polygons
+   12.9s polyres_drw has 0 polygons
+   12.9s polyres_pin has 0 polygons
+   12.9s vmim_drw has 0 polygons
+   13.0s nbulaycut_drw has 0 polygons
+   13.0s antmetal1_drw has 0 polygons
+   13.2s topvia2_drw has 288 polygons
+   13.3s topmetal2_drw has 240 polygons
+   13.5s topmetal2_filler has 2303 polygons
+   13.5s topmetal2_slit has 0 polygons
+   13.6s topmetal2 has 2543 polygons
+   13.7s topmetal2_pin has 20 polygons
+   13.8s topmetal2_mask has 0 polygons
+   13.8s topmetal2_nofill has 0 polygons
+   13.9s topmetal2_text has 2 polygons
+   13.9s topmetal2_noqrc has 0 polygons
+   13.9s topmetal2_res has 0 polygons
+   14.0s topmetal2_iprobe has 0 polygons
+   14.0s topmetal2_diffprb has 0 polygons
+   14.0s snsring_drw has 0 polygons
+   14.1s sensor_drw has 0 polygons
+   14.1s snsarms_drw has 0 polygons
+   14.1s snscmosvia_drw has 0 polygons
+   14.2s colwind_drw has 0 polygons
+   14.2s flm_drw has 0 polygons
+   14.2s hafniumox_drw has 0 polygons
+   14.3s memvia_drw has 0 polygons
+   14.3s thinfilmres_drw has 0 polygons
+   14.3s rfmem_drw has 0 polygons
+   14.4s norcx_drw has 0 polygons
+   14.4s norcx_m2m3 has 0 polygons
+   14.4s norcx_m2m4 has 0 polygons
+   14.5s norcx_m2m5 has 0 polygons
+   14.5s norcx_m2tm1 has 0 polygons
+   14.5s norcx_m2tm2 has 0 polygons
+   14.6s norcx_m3m4 has 0 polygons
+   14.6s norcx_m3m5 has 0 polygons
+   14.7s norcx_m3tm1 has 0 polygons
+   14.7s norcx_m3tm2 has 0 polygons
+   14.7s norcx_m4m5 has 0 polygons
+   14.8s norcx_m4tm1 has 0 polygons
+   14.8s norcx_m4tm2 has 0 polygons
+   14.8s norcx_m5tm1 has 0 polygons
+   14.8s norcx_m5tm2 has 0 polygons
+   14.9s norcx_tm1tm2 has 0 polygons
+   14.9s norcx_m1sub has 0 polygons
+   14.9s norcx_m2sub has 0 polygons
+   15.0s norcx_m3sub has 0 polygons
+   15.0s norcx_m4sub has 0 polygons
+   15.0s norcx_m5sub has 0 polygons
+   15.1s norcx_tm1sub has 0 polygons
+   15.1s norcx_tm2sub has 0 polygons
+   15.1s snsbotvia_drw has 0 polygons
+   15.1s snstopvia_drw has 0 polygons
+   15.2s deepvia_drw has 0 polygons
+   15.2s fgetch_drw has 0 polygons
+   15.3s ctrgat_drw has 0 polygons
+   15.3s fgimp_drw has 0 polygons
+   15.3s emwihv_drw has 0 polygons
+   15.4s lbe_drw has 0 polygons
+   15.4s alcustop_drw has 0 polygons
+   15.4s nometfiller_drw has 0 polygons
+   15.5s prboundary_drw has 0 polygons
+   15.5s exchange0_drw has 0 polygons
+   15.6s exchange0_pin has 0 polygons
+   15.6s exchange0_text has 0 polygons
+   15.6s exchange1_drw has 0 polygons
+   15.7s exchange1_pin has 0 polygons
+   15.7s exchange1_text has 0 polygons
+   15.7s exchange2_drw has 0 polygons
+   15.8s exchange2_pin has 0 polygons
+   15.8s exchange2_text has 0 polygons
+   15.8s exchange3_drw has 0 polygons
+   15.9s exchange3_pin has 0 polygons
+   15.9s exchange3_text has 0 polygons
+   15.9s exchange4_drw has 0 polygons
+   16.0s exchange4_pin has 0 polygons
+   16.0s exchange4_text has 0 polygons
+   16.0s isonwell_drw has 0 polygons
+   16.0s Total no. of polygons in the design is 2349809
+   16.0s Starting general LVS derivations
+   48.4s Starting MOSFET DERIVATIONS
+   49.5s Starting NMOS DERIVATIONS
+   50.1s Starting PMOS DERIVATIONS
+   51.0s Starting RF-MOSFET DERIVATIONS
+   51.0s Starting RF-NMOS DERIVATIONS
+   51.0s Starting RF-PMOS DERIVATIONS
+   51.1s Starting BJT DERIVATIONS
+   51.1s Starting NPN-BJT DERIVATIONS
+   53.8s Starting PNP-BJT DERIVATIONS
+   54.2s Starting DIODE DERIVATIONS
+   67.9s Starting RESISTOR DERIVATIONS
+   69.1s Starting CAP DERIVATIONS
+   70.4s Starting ESD DERIVATIONS
+   99.7s Starting Inductor DERIVATIONS
+  101.3s Starting Taps DERIVATIONS
+  102.8s Starting GF180 LVS connectivity setup
+  102.8s Starting GF180 LVS connectivity setup (Inter-layer)
+  102.8s Starting SG13G2 LVS connectivity setup (Global)
+  102.8s Starting LVS MOSFET CONNECTIONS
+  102.8s Starting LVS RF-MOSFET CONNECTIONS
+  102.8s Starting LVS BJT CONNECTIONS
+  102.8s Starting LVS DIODE CONNECTIONS
+  102.8s Starting RESISTOR CONNECTIONS
+  102.8s Starting LVS CAP CONNECTIONS
+  102.8s Starting ESD CONNECTIONS
+  102.8s Starting Inductor CONNECTIONS
+  102.8s Starting LVS Taps CONNECTIONS
+  102.8s Starting MOSFET EXTRACTION
+  102.8s Starting NMOS EXTRACTION
+  102.8s Extraction of NMOS-LV transistor
+  103.8s Extraction of NMOS-HV transistor
+  103.8s Starting PMOS EXTRACTION
+  103.8s Extraction of PMOS-LV transistor
+  103.9s Extraction of PMOS-HV transistor
+  103.9s Starting RF-MOSFET EXTRACTION
+  103.9s Extraction of RF-NMOS-LV transistor
+  104.0s Extraction of RF-NMOS-HV transistor
+  104.1s Extraction of RF-PMOS-LV transistor
+  104.2s Extraction of RF-PMOS-HV transistor
+  104.2s Starting BJT EXTRACTION
+  104.2s Starting NPN-BJT EXTRACTION
+  104.2s Extraction of npn13G2 BJT transistor
+  104.3s Extraction of npn13G2L BJT transistor
+  104.4s Extraction of npn13G2V BJT transistor
+  104.4s Starting PNP-BJT EXTRACTION
+  104.4s Extracting pnpMPA BJT
+  104.5s Starting DIODE EXTRACTION
+  104.5s Extracting dantenna diode
+  104.6s Extracting dpantenna diode
+  104.8s Extracting schottky_nbl1 diode
+  104.9s Starting RESISTOR EXTRACTION
+  104.9s Extracting rsil resistor
+  105.0s Extracting rppd resistor
+  105.2s Extracting rhigh resistor
+  105.4s Extracting res_metal1 resistor
+  105.8s Extracting res_metal2 resistor
+  109.3s Extracting res_metal3 resistor
+  110.8s Extracting res_metal4 resistor
+  111.3s Extracting res_metal5 resistor
+  111.8s Extracting res_topmetal1 resistor
+  111.9s Extracting res_topmetal2 resistor
+  111.9s Starting CAP EXTRACTION
+  111.9s Extracting cap_cmim device
+  112.0s Extracting rfcmim device
+  112.0s Extracting sg13_hv_svaricap varactor
+  112.2s Starting ESD EXTRACTION
+  112.2s Extracting diodevdd_2kv ESD device
+  112.2s Extracting diodevdd_4kv ESD device
+  112.3s Extracting diodevss_2kv ESD device
+  112.4s Extracting diodevss_4kv ESD device
+  112.5s Extracting idiodevdd_2kv ESD device
+  112.6s Extracting idiodevdd_4kv ESD device
+  112.6s Extracting idiodevss_2kv ESD device
+  112.7s Extracting idiodevss_4kv ESD device
+  112.8s Extracting nmoscl_2 ESD device
+  112.8s Extracting nmoscl_4 ESD device
+  112.9s Starting Inductor EXTRACTION
+  112.9s Extracting Inductor2 device
+  112.9s Extracting Inductor3 device
+  113.0s Starting Taps EXTRACTION
+  113.0s Extracting ntap1 device
+  113.0s Extracting ptap1 device
+  113.0s Starting SG13G2 LVS Options Preparations
+  113.0s Starting SG13G2 LVS Alignment
+  146.5s Flatten layout cell (no schematic): ntt_bfly_top_DEF_FILL
+  146.5s Flatten layout cell (no schematic): VIA_via5_6_5000_440_1_5_840_840
+  146.5s Flatten layout cell (no schematic): VIA_via5_6_2200_440_1_2_840_840
+  146.5s Flatten layout cell (no schematic): VIA_Via2_YX
+  146.5s Flatten layout cell (no schematic): VIA_Via1_YY
+  146.5s Flatten layout cell (no schematic): VIA_Via1_XY
+  146.5s Flatten layout cell (no schematic): VIA_Via3_XY
+  146.5s Flatten layout cell (no schematic): VIA_via6_7_5000_2200_1_2_1960_1960
+  146.5s Flatten layout cell (no schematic): VIA_via6_7_2200_2200_1_1_1960_1960
+  146.5s Flatten layout cell (no schematic): VIA_via4_5_5000_440_1_12_410_410
+  146.5s Flatten layout cell (no schematic): VIA_via3_4_5000_440_1_12_410_410
+  146.5s Flatten layout cell (no schematic): VIA_via2_3_5000_440_1_12_410_410
+  146.5s Flatten layout cell (no schematic): VIA_via1_2_5000_440_1_12_410_410
+  146.5s Flatten layout cell (no schematic): VIA_via6_7_5000_5000_2_2_1960_1960
+  146.5s Flatten layout cell (no schematic): VIA_via2_3_2200_440_1_5_410_410
+  146.5s Flatten layout cell (no schematic): VIA_via1_2_2200_440_1_5_410_410
+  146.5s Flatten layout cell (no schematic): VIA_via6_7_2200_5000_2_1_1960_1960
+  146.5s Flatten layout cell (no schematic): VIA_via4_5_2200_440_1_5_410_410
+  146.5s Flatten layout cell (no schematic): VIA_via3_4_2200_440_1_5_410_410
+  146.5s Flatten layout cell (no schematic): VIA_Via4_YX
+  146.8s Flatten schematic circuit (no layout): SG13G2_AND2_2
+  146.8s Flatten schematic circuit (no layout): SG13G2_AND4_2
+  146.8s Flatten schematic circuit (no layout): SG13G2_BUF_2
+  146.8s Flatten schematic circuit (no layout): SG13G2_BUF_4
+  146.8s Flatten schematic circuit (no layout): SG13G2_BUF_8
+  146.8s Flatten schematic circuit (no layout): SG13G2_DFRBPQ_2
+  146.8s Flatten schematic circuit (no layout): SG13G2_DFRBP_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_DFRBP_2
+  146.8s Flatten schematic circuit (no layout): SG13G2_DLHQ_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_DLHRQ_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_DLHR_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_DLLRQ_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_DLLR_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_DLYGATE4SD1_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_DLYGATE4SD2_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_DLYGATE4SD3_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_EBUFN_2
+  146.8s Flatten schematic circuit (no layout): SG13G2_EBUFN_4
+  146.8s Flatten schematic circuit (no layout): SG13G2_EBUFN_8
+  146.8s Flatten schematic circuit (no layout): SG13G2_EINVN_2
+  146.8s Flatten schematic circuit (no layout): SG13G2_EINVN_4
+  146.8s Flatten schematic circuit (no layout): SG13G2_EINVN_8
+  146.8s Flatten schematic circuit (no layout): SG13G2_FILL_4
+  146.8s Flatten schematic circuit (no layout): SG13G2_FILL_8
+  146.8s Flatten schematic circuit (no layout): SG13G2_INV_16
+  146.8s Flatten schematic circuit (no layout): SG13G2_INV_8
+  146.8s Flatten schematic circuit (no layout): SG13G2_LGCP_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_MUX2_2
+  146.8s Flatten schematic circuit (no layout): SG13G2_MUX4_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_OR2_2
+  146.8s Flatten schematic circuit (no layout): SG13G2_OR4_2
+  146.8s Flatten schematic circuit (no layout): SG13G2_SDFBBP_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_SDFRBPQ_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_SDFRBPQ_2
+  146.8s Flatten schematic circuit (no layout): SG13G2_SDFRBP_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_SDFRBP_2
+  146.8s Flatten schematic circuit (no layout): SG13G2_SIGHOLD
+  146.8s Flatten schematic circuit (no layout): SG13G2_SLGCP_1
+  146.8s Flatten schematic circuit (no layout): SG13G2_TIELO
+  146.8s Starting SG13G2 LVS Simplification
+  193.5s Starting SG13G2 LVS Comparison
+  193.5s ERROR : Netlists don't match
+  193.6s Writing LVS database: /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/6_lvs.lvsdb ..
+ERROR : Netlists don't match
+Elapsed time: 3:18.25[h:]min:sec. CPU time: user 196.15 sys 1.07 (99%). Peak memory: 524440KB.

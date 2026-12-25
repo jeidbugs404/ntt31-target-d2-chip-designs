@@ -1,0 +1,9 @@
+LAYOUT /build/flow-r1/orfs-runs/mont_mul_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_koalabear_s1/base/6_final.gds top=mont_mul_top die_um=559.920x559.920
+DIE bbox_um2=313510.406 report_die_um2=313510 match=yes
+DENSITY Metal1 drawn=8/0 fill=8/22 drawn_pct=37.128 fill_pct=0.000 union_pct=37.128 absent=fill
+DENSITY Metal2 drawn=10/0 fill=10/22 drawn_pct=7.403 fill_pct=13.486 union_pct=20.889
+DENSITY Metal3 drawn=30/0 fill=30/22 drawn_pct=7.590 fill_pct=13.952 union_pct=21.542
+DENSITY Metal4 drawn=50/0 fill=50/22 drawn_pct=1.012 fill_pct=30.682 union_pct=31.694
+DENSITY Metal5 drawn=67/0 fill=67/22 drawn_pct=0.914 fill_pct=35.004 union_pct=35.918
+DENSITY TopMetal1 drawn=126/0 fill=126/22 drawn_pct=8.943 fill_pct=26.793 union_pct=35.736
+DENSITY TopMetal2 drawn=134/0 fill=134/22 drawn_pct=8.991 fill_pct=26.155 union_pct=35.147

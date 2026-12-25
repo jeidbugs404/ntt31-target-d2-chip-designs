@@ -1,0 +1,9 @@
+LAYOUT /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s1/base/6_final.gds top=mont_mul_top die_um=556.405x556.405
+DIE bbox_um2=309586.524 report_die_um2=309587 match=yes
+DENSITY Metal1 drawn=8/0 fill=8/22 drawn_pct=37.061 fill_pct=0.000 union_pct=37.061 absent=fill
+DENSITY Metal2 drawn=10/0 fill=10/22 drawn_pct=7.371 fill_pct=13.599 union_pct=20.970
+DENSITY Metal3 drawn=30/0 fill=30/22 drawn_pct=7.410 fill_pct=15.236 union_pct=22.646
+DENSITY Metal4 drawn=50/0 fill=50/22 drawn_pct=0.981 fill_pct=30.783 union_pct=31.764
+DENSITY Metal5 drawn=67/0 fill=67/22 drawn_pct=0.878 fill_pct=35.699 union_pct=36.577
+DENSITY TopMetal1 drawn=126/0 fill=126/22 drawn_pct=8.994 fill_pct=26.487 union_pct=35.481
+DENSITY TopMetal2 drawn=134/0 fill=134/22 drawn_pct=9.042 fill_pct=26.487 union_pct=35.529

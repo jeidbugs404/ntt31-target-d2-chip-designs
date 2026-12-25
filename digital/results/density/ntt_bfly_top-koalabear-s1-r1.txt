@@ -1,0 +1,9 @@
+LAYOUT /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/6_final.gds top=ntt_bfly_top die_um=648.835x648.835
+DIE bbox_um2=420986.857 report_die_um2=420987 match=yes
+DENSITY Metal1 drawn=8/0 fill=8/22 drawn_pct=37.773 fill_pct=0.000 union_pct=37.773 absent=fill
+DENSITY Metal2 drawn=10/0 fill=10/22 drawn_pct=9.165 fill_pct=14.157 union_pct=23.322
+DENSITY Metal3 drawn=30/0 fill=30/22 drawn_pct=9.468 fill_pct=16.134 union_pct=25.602
+DENSITY Metal4 drawn=50/0 fill=50/22 drawn_pct=2.939 fill_pct=24.756 union_pct=27.695
+DENSITY Metal5 drawn=67/0 fill=67/22 drawn_pct=1.339 fill_pct=34.079 union_pct=35.418
+DENSITY TopMetal1 drawn=126/0 fill=126/22 drawn_pct=8.429 fill_pct=27.352 union_pct=35.781
+DENSITY TopMetal2 drawn=134/0 fill=134/22 drawn_pct=8.443 fill_pct=27.352 union_pct=35.795

@@ -1,0 +1,55 @@
+[2026-12-23 04:41:22.206] [miter_logger] [info] MiterStrategy::run starting
+[2026-12-23 04:41:22.206] [miter_logger] [info] Collecting POs for design 0: mont_mul_top
+
+[2026-12-23 04:41:22.209] [miter_logger] [info] Collected 64 PIs for design 0
+
+[2026-12-23 04:41:22.209] [miter_logger] [info] Collected 0 POs for design 0
+
+[2026-12-23 04:41:22.209] [miter_logger] [info] design 0 PI summary by model/term (64 total terminals, 4 unique rows):
+| Model        | Term  | Count |
+|--------------|-------|-------|
+| mont_mul_top | a     |    31 |
+| mont_mul_top | b     |    31 |
+| mont_mul_top | clk   |     1 |
+| mont_mul_top | rst_n |     1 |
+
+[2026-12-23 04:41:22.209] [miter_logger] [info] design 0 PO summary by model/term (0 total terminals, 0 unique rows):
+| Model | Term | Count |
+|-------|------|-------|
+| <none> | <none> |     0 |
+
+[2026-12-23 04:41:22.209] [miter_logger] [info] Collecting POs for design 1: mont_mul_top
+
+[2026-12-23 04:41:22.209] [miter_logger] [info] size of common inputs: 64
+[2026-12-23 04:41:22.209] [miter_logger] [info] size of diff0 inputs: 0
+[2026-12-23 04:41:22.209] [miter_logger] [info] size of diff1 inputs: 0
+[2026-12-23 04:41:22.209] [miter_logger] [info] Collected 64 PIs for design 1
+
+[2026-12-23 04:41:22.209] [miter_logger] [info] Collected 0 POs for design 1
+
+[2026-12-23 04:41:22.209] [miter_logger] [info] design 1 PI summary by model/term (64 total terminals, 4 unique rows):
+| Model        | Term  | Count |
+|--------------|-------|-------|
+| mont_mul_top | a     |    31 |
+| mont_mul_top | b     |    31 |
+| mont_mul_top | clk   |     1 |
+| mont_mul_top | rst_n |     1 |
+
+[2026-12-23 04:41:22.209] [miter_logger] [info] design 1 PO summary by model/term (0 total terminals, 0 unique rows):
+| Model | Term | Count |
+|-------|------|-------|
+| <none> | <none> |     0 |
+
+[2026-12-23 04:41:22.209] [miter_logger] [info] normalizeInputs: starting
+[2026-12-23 04:41:22.210] [miter_logger] [info] size of common inputs: 64
+[2026-12-23 04:41:22.210] [miter_logger] [info] size of diff0 inputs: 0
+[2026-12-23 04:41:22.210] [miter_logger] [info] size of diff1 inputs: 0
+[2026-12-23 04:41:22.210] [miter_logger] [info] normalizeOutputs: starting
+[2026-12-23 04:41:22.210] [miter_logger] [info] size of common outputs: 0
+[2026-12-23 04:41:22.210] [miter_logger] [info] size of diff0 outputs: 0
+[2026-12-23 04:41:22.210] [miter_logger] [info] size of diff1 outputs: 0
+[2026-12-23 04:41:22.210] [miter_logger] [info] size of PIs in circuit 0: 64
+[2026-12-23 04:41:22.210] [miter_logger] [info] size of PIs in circuit 1: 64
+[2026-12-23 04:41:22.210] [miter_logger] [info] size of POs in circuit 0: 0
+[2026-12-23 04:41:22.210] [miter_logger] [info] size of POs in circuit 1: 0
+[2026-12-23 04:41:22.210] [miter_logger] [warning] No valid outputs to compare. Miter vacuously equivalent.

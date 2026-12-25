@@ -1,0 +1,27 @@
+LayerViews:
+  LN_RIDGE:
+    layer: [2, 0]
+    color: "#ca84f5"
+    width: 1
+  LN_SLAB:
+    layer: [3, 0]
+    color: "#875dd4"
+  SLAB_NEGATIVE:
+    layer: [3, 1]
+    color: "#4c209e"
+  LABELS:
+    layer: [4, 0]
+    color: "#5179b5"
+  CHIP_CONTOUR:
+    layer: [6, 0]
+    color: "#ffc6b8"
+  CHIP_EXCLUSION_ZONE:
+    layer: [6, 1]
+    color: "#00fe9c"
+  TL:
+    layer: [21, 0]
+    color: "#8dc2f7"
+  HT:
+    layer: [21, 1]
+    color: "#8dc2f7"
+    hatch_pattern: coarsely dotted

@@ -1,0 +1,28 @@
+OpenROAD 26Q4-4490-g51b519df38 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/suppress_message.tcl
+read_liberty /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/objects/binary_libs/ihp-sg13g2/sg13g2_stdcell_typ_1p20V_25C@1720231-1797966114-6c8c9975.blib
+read_db /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/3_1_place_gp_skip_io.odb
+read_sdc /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/3_1_place_gp_skip_io.sdc
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/setRC.tcl
+place_pins -hor_layers Metal3 -ver_layers Metal2
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 2880
+[INFO PPL-0002] Number of I/O             158
+[INFO PPL-0003] Number of I/O w/sink      158
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 13665.50 um.
+Design area 151842 um^2 40% utilization.
+write_sdc -no_timestamp /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/3_2_place_iop.sdc
+write_db /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/3_2_place_iop.odb
+Elapsed time: 0:00.90[h:]min:sec. CPU time: user 0.74 sys 0.15 (98%). Peak memory: 108288KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_2_place_iop          .odb          0        1     0.99      105 7f722d050c
+3_2_place_iop          .sdc                                       727b8b93b5

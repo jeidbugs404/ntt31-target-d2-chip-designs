@@ -1,0 +1,36 @@
+ntt31 and Target-D2, release r1
+Copyright 2026 The ntt31 and Target-D2 Authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE), except for the third-party material listed below,
+which keeps its own licence.
+
+Third-party material included in this folder
+--------------------------------------------
+
+IHP-Open-PDK, IHP GmbH, Apache License 2.0, commit e73adb4045731ddec21634146d536380057f6a26
+(https://github.com/IHP-GmbH/IHP-Open-PDK)
+  digital/third_party/ihp-sg13g2/sg13g2_stdcell.v   unchanged
+  digital/third_party/ihp-sg13g2/sg13g2_udp.v       unchanged
+  digital/third_party/ihp-sg13g2/sg13g2.map         unchanged
+  The standard-cell layouts that the flow merged into each digital/results/orfs-runs/*/results/*/*/base/
+  6_final.gds.gz, and the cell names in the netlists and reports.
+
+Luxtelligence lxt_pdk_gf, MIT License, commit d16db6a4882657feb1ce696c16c604ff6cb7ccfa
+(https://github.com/Luxtelligence/lxt_pdk_gf); the licence text is
+optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/LICENSE
+  optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/lnoi400/layers.yaml            unchanged
+  optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/lnoi400/tech.py                unchanged
+  optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/lnoi400/data/mmi_2x2_optimized_1550.json  unchanged
+  optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/gds_ref/lnoi400/*.gds          unchanged
+  The process-kit cells (chip frame, multimode interferometer, phase shifter, grating coupler) placed in the
+  optical layouts.
+
+digital/results/lvs-realign/prep/realign.diff quotes, as diff context, six lines (one of them blank) of the
+IHP SG13G2 LVS deck that OpenROAD-flow-scripts ships at flow/platforms/ihp-sg13g2/lvs/sg13g2_lvs.py
+(Copyright 2024 IHP PDK Authors, Apache License 2.0).
+
+Tools used but not included
+---------------------------
+
+OpenROAD-flow-scripts and OpenROAD (BSD 3-Clause), Yosys (ISC), KLayout (GPL-3.0), Icarus Verilog (GPL-2.0),
+EMpy (MIT), SciPy and NumPy (BSD 3-Clause). VERSIONS.md lists the versions used.

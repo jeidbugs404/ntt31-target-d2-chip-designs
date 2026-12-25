@@ -1,0 +1,4 @@
+456790180dde77c84bd95b3f0dfff1bbca25a52cd78409c0cc28a025150c2f94  vectors-r1/vec_mul_babybear.hex  lines=4096
+348f3aa8e04f3e36c5248c5c88de0e1c2112867e9f7268f923d7950653ad3b92  vectors-r1/vec_bfly_babybear.hex  lines=4096
+162835383b29c63e89fc38c13e9d912566fccacf768f2ac109b76341218e5680  vectors-r1/vec_mul_koalabear.hex  lines=4096
+c97c29f7eaef24eb59ada1688c0a34aff86e06c1bd0da88f95e0433891474f56  vectors-r1/vec_bfly_koalabear.hex  lines=4096

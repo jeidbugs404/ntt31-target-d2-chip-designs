@@ -1,0 +1,106 @@
+{
+ "r2": "/build/flow-r1/optical/d2-r2/LNOI400_TLG_TargetD2_Chiplet_M16_r2.gds",
+ "r3": "/build/flow-r1/optical/d2-r3/LNOI400_TLG_TargetD2_Chiplet_M16_r3.gds",
+ "pictures": {
+  "d2_r3_chip.png": {
+   "box_um": [
+    -5151.0,
+    -2626.0,
+    5151.0,
+    2626.0
+   ],
+   "pixels": [
+    2400,
+    1200
+   ]
+  },
+  "ridge_fill": {
+   "layer": "2/0",
+   "fill_points_um": [
+    [
+     -2238.0,
+     -1591.016
+    ],
+    [
+     -2238.5,
+     -1591.0
+    ],
+    [
+     -2238.0,
+     -1591.0
+    ]
+   ],
+   "fill_area_um2": 0.004,
+   "added_area_total_2_0_um2": 0.7485,
+   "added_area_total_3_0_um2": 75.27025
+  },
+  "d2_ridge_notch_r2.png": {
+   "box_um": [
+    -2238.75,
+    -1591.508,
+    -2237.75,
+    -1590.508
+   ],
+   "pixels": [
+    900,
+    900
+   ]
+  },
+  "d2_ridge_notch_r3.png": {
+   "box_um": [
+    -2238.75,
+    -1591.508,
+    -2237.75,
+    -1590.508
+   ],
+   "pixels": [
+    900,
+    900
+   ]
+  },
+  "slab_fill": {
+   "layer": "3/0",
+   "fill_points_um": [
+    [
+     -2233.503,
+     -1591.164
+    ],
+    [
+     -2238.5,
+     -1591.0
+    ],
+    [
+     -2233.5,
+     -1591.0
+    ]
+   ],
+   "fill_area_um2": 0.41000000000000003,
+   "added_area_total_2_0_um2": 0.7485,
+   "added_area_total_3_0_um2": 75.27025
+  },
+  "d2_slab_notch_r2.png": {
+   "box_um": [
+    -2237.5,
+    -1592.5819999999999,
+    -2234.5,
+    -1589.5819999999999
+   ],
+   "pixels": [
+    900,
+    900
+   ]
+  },
+  "d2_slab_notch_r3.png": {
+   "box_um": [
+    -2237.5,
+    -1592.5819999999999,
+    -2234.5,
+    -1589.5819999999999
+   ],
+   "pixels": [
+    900,
+    900
+   ]
+  }
+ }
+}

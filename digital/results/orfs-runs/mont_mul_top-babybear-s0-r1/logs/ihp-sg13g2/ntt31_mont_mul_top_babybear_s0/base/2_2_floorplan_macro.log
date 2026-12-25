@@ -1,0 +1,19 @@
+OpenROAD 26Q4-4490-g51b519df38 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/suppress_message.tcl
+read_liberty /build/flow-r1/orfs-runs/mont_mul_top-babybear-s0-r1/objects/binary_libs/ihp-sg13g2/sg13g2_stdcell_typ_1p20V_25C@1720231-1797966114-6c8c9975.blib
+read_db /build/flow-r1/orfs-runs/mont_mul_top-babybear-s0-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s0/base/2_1_floorplan.odb
+read_sdc /build/flow-r1/orfs-runs/mont_mul_top-babybear-s0-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s0/base/2_1_floorplan.sdc
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/setRC.tcl
+No macros found: Skipping macro_placement
+Design area 146863 um^2 40% utilization.
+write_sdc -no_timestamp /build/flow-r1/orfs-runs/mont_mul_top-babybear-s0-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s0/base/2_2_floorplan_macro.sdc
+write_db /build/flow-r1/orfs-runs/mont_mul_top-babybear-s0-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s0/base/2_2_floorplan_macro.odb
+Elapsed time: 0:00.96[h:]min:sec. CPU time: user 0.59 sys 0.11 (73%). Peak memory: 105728KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_2_floorplan_macro    .odb          0        1     0.73      103 043d7a375d
+2_2_floorplan_macro    .sdc                                       fb5d3d3f0b

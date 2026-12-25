@@ -1,0 +1,8 @@
+CASE ctl-antenna-net expect=nomatch got=nomatch rc=0 PASS
+CASE ctl-gate-swap expect=nomatch got=nomatch rc=0 PASS
+CASE mont_mul_top-koalabear-s1 expect=match got=match rc=0 PASS
+CASE ntt_bfly_top-koalabear-s1 expect=match got=match rc=0 PASS
+CASE mont_mul_top-babybear-s1 expect=match got=match rc=0 PASS
+CASE mont_mul_top-babybear-s0 expect=match got=match rc=0 PASS
+LVS-REALIGN-SUMMARY cases=6 not-as-expected=0
+SBX END rc=0 seconds=911.7 out=/build/flow-r1/lvs-realign-r2/runs

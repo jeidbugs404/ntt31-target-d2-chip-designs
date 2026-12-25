@@ -1,0 +1,4 @@
+Reading /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/6_final.gds ..
+  111.9s Writing report database: /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/reports/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/6_drc.lyrdb ..
+  112.0s Total violations: 4
+Elapsed time: 1:52.56[h:]min:sec. CPU time: user 111.17 sys 0.99 (99%). Peak memory: 458320KB.

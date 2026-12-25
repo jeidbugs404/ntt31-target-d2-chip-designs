@@ -1,0 +1,15 @@
+--- sg13g2_lvs.py
++++ sg13g2_lvs_realign.py
+@@ -4604,6 +4604,12 @@
+     if SIMPLIFY:
+         netlist.simplify()
+         schematic.simplify()
++    # flow-r1: align again after simplification, then simplify again (see lvs_realign_prep.py).
++    deck.info("flow-r1: second alignment after simplification")
++    deck.align()
++    if SIMPLIFY:
++        netlist.simplify()
++        schematic.simplify()
+ 
+     # TOP_LVL_PINS
+     if TOP_LVL_PINS:

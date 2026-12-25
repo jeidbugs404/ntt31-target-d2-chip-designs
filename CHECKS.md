@@ -1,0 +1,202 @@
+# Checks: our own run of repeat.sh on this folder
+
+We ran `./repeat.sh` over an earlier state of this folder: the one whose `SHA256SUMS` has sha256
+`c11381d7b3f8612863b017c2f08999ad0e15189c4a0d246acd6d8bceb969fc96`. Of the 411 files listed there, 3 differ in the
+folder you have, and this file was added. The sha256 beside each name is the one the file had in the folder we ran:
+
+- `COMPARISON.md`: `e813a49da0f99277fc417c63b4757334d2cbdd3ca216bd31920b6c93b20e316b`
+- `README.md`: `b8c97adbc7d502cecae38fd7467bb9f6a2173adea254cd5c6c3df5b8b7644c00`
+- `digital/tools/make_comparison.py`: `034a66d0a7229ca6753a78de135c26941b7aadc96d2250936be89cc648fb5029`
+
+We changed the comparison text and its script while the run was under way: two reviews found that the comparison had
+not applied its 10 % rule to the cell counts its first table shows, had left leakage out and had put the share of
+leakage in the power too low ("at most 0.9%", where 0.92% is right), and the script now stops instead of printing a
+sentence that the recorded results do not support; and after the run we added a sentence at the top of the README
+that says an AI agent wrote it. The run did not depend on them: apart from the files themselves, their names occur
+in no file of the folder we ran except `SHA256SUMS`, which lists every file. The other 408 files are byte for byte
+the ones we ran. To check that, take this folder's `SHA256SUMS`, remove the line for `CHECKS.md` and put the sha256
+values above in place of the current ones: the result has the sha256 named in the first sentence.
+
+Each stage ran in its own sandbox on our build host, without network, one CPU core per stage, with the files of the
+OpenROAD-flow-scripts image named in [VERSIONS.md](VERSIONS.md) unpacked instead of run through Docker. The host
+runs Linux on x86_64 (CPU: AMD Ryzen 7 7730U with Radeon Graphics). The memory limit in the table is the cap we gave
+the stage's sandbox, and the stage passed under it; it is not a measured peak. Output is the size of the folder the
+stage wrote (1496.1 MB for all stages).
+
+- Started 2026-12-23T11:56:09Z, ended 2026-12-23T18:20:15Z (UTC).
+- Wall time: 6 h 24 min on one CPU core
+- Of that, the stages themselves ran for 4 h 33 min; the rest, 1 h 50 min, went to waiting for
+  memory or for our host's shared lock for heavy jobs.
+- Result of the `summary` stage: `REPEAT-SUMMARY stages=19 not-passed=0`
+
+| Stage | Result | Checks passed | Run time | Memory limit | Output |
+|---|---|---|---|---|---|
+| `model` | PASS | 3 | 6 s | 1 GiB | 667 kB |
+| `rtl` | PASS | 1 | 3 s | 2 GiB | 512 kB |
+| `rtl-mutants` | PASS | 1 | 4 s | 2 GiB | 96 kB |
+| `orfs-mont_mul_top-koalabear-s1` | PASS | 2 | 21 min 58 s | 4 GiB | 241.6 MB |
+| `orfs-ntt_bfly_top-koalabear-s1` | PASS | 2 | 1 h 08 min | 4 GiB | 338.6 MB |
+| `orfs-mont_mul_top-babybear-s1` | PASS | 2 | 46 min 38 s | 4 GiB | 236.1 MB |
+| `orfs-mont_mul_top-babybear-s0` | PASS | 2 | 59 min 22 s | 4 GiB | 323.0 MB |
+| `gl-mont_mul_top-koalabear-s1` | PASS | 1 | 3 min 24 s | 2 GiB | 37.6 MB |
+| `gl-ntt_bfly_top-koalabear-s1` | PASS | 1 | 7 min 34 s | 2 GiB | 52.5 MB |
+| `gl-mont_mul_top-babybear-s1` | PASS | 1 | 3 min 03 s | 2 GiB | 36.7 MB |
+| `gl-mont_mul_top-babybear-s0` | PASS | 1 | 7 min 23 s | 2 GiB | 51.1 MB |
+| `lvs-realign` | PASS | 2 | 19 min 27 s | 3 GiB | 175.1 MB |
+| `digital-compare` | PASS | 17 | 3 min 27 s | 3 GiB | 27 kB |
+| `optical-build` | PASS | 4 | 1 min 29 s | 3 GiB | 1.3 MB |
+| `optical-deck` | PASS | 4 | 2 min 39 s | 3 GiB | 58 kB |
+| `optical-em` | PASS | 4 | 28 min 06 s | 6 GiB | 43 kB |
+| `optical-closure` | PASS | 1 | 16 s | 3 GiB | 978 kB |
+| `optical-metal-width` | PASS | 1 | 18 s | 3 GiB | 23 kB |
+| `optical-pictures` | PASS | 6 | 6 s | 3 GiB | 57 kB |
+| `summary` | PASS | 19 | 0 s | 1 GiB | 1 kB |
+
+## What else we checked
+
+- The flow script `digital/tools/run_orfs.sh` was byte-identical in all four recorded layout runs, and `repeat.sh`
+  always names the make targets it runs, so the recorded layouts and the repeat go through the same flow steps.
+- The synthesized netlist does not depend on where the folder sits. We ran the KoalaBear multiplier's synthesis from
+  a second folder path: `1_synth_lec.v`, `1_2_yosys.sdc` and `1_synth.sdc` came out byte-identical, and `1_2_yosys.v`
+  differed only in its `src` attributes, which name the path of the Verilog source.
+- The mode-solver results rebuilt in this run against the recorded ones at zero tolerance: 156 of 406 values differ, the largest difference being 1.6e-14. The `optical-em` stage itself allows 1e-7.
+- The limits listed in the README hold for these checks too: the flow's logic-equivalence check compared nothing,
+  so the gate-level simulations carry the post-layout correctness claim; the digital DRC is IHP's minimal deck as the
+  flow runs it.
+
+## Every check, as repeat.sh wrote it
+
+### `model`
+
+- PASS model self-test
+- PASS model mutants (control passes, every non-equivalent mutant killed)
+- PASS vectors regenerated byte for byte (4 files)
+
+### `rtl`
+
+- PASS RTL simulations 16/16 pass
+
+### `rtl-mutants`
+
+- PASS RTL check: 19 cases, every wrong one rejected
+
+### `orfs-mont_mul_top-koalabear-s1`
+
+- PASS ORFS finish, drc and lvs targets ran (rc 0)
+- PASS 6_final.gds written
+
+### `orfs-ntt_bfly_top-koalabear-s1`
+
+- PASS ORFS finish, drc and lvs targets ran (rc 0)
+- PASS 6_final.gds written
+
+### `orfs-mont_mul_top-babybear-s1`
+
+- PASS ORFS finish, drc and lvs targets ran (rc 0)
+- PASS 6_final.gds written
+
+### `orfs-mont_mul_top-babybear-s0`
+
+- PASS ORFS finish, drc and lvs targets ran (rc 0)
+- PASS 6_final.gds written
+
+### `gl-mont_mul_top-koalabear-s1`
+
+- PASS rebuilt netlist 4096/4096, 3/3 negative controls fail
+
+### `gl-ntt_bfly_top-koalabear-s1`
+
+- PASS rebuilt netlist 4096/4096, 3/3 negative controls fail
+
+### `gl-mont_mul_top-babybear-s1`
+
+- PASS rebuilt netlist 4096/4096, 3/3 negative controls fail
+
+### `gl-mont_mul_top-babybear-s0`
+
+- PASS rebuilt netlist 4096/4096, 3/3 negative controls fail
+
+### `lvs-realign`
+
+- PASS re-aligned deck: the same edit of the flow's deck as recorded
+- PASS re-aligned LVS: all 4 layouts match, both planted netlist errors found
+
+### `digital-compare`
+
+- PASS metrics (area, timing, power, DRC count, LVS) equal to recorded
+- PASS mont_mul_top-koalabear-s1 netlist 6_final.v byte for byte
+- PASS mont_mul_top-koalabear-s1 GDS geometry equal (XOR empty on every layer)
+- PASS mont_mul_top-koalabear-s1 die area and metal density equal to recorded
+- PASS mont_mul_top-koalabear-s1 drawn die equals the flow's reported die
+- PASS ntt_bfly_top-koalabear-s1 netlist 6_final.v byte for byte
+- PASS ntt_bfly_top-koalabear-s1 GDS geometry equal (XOR empty on every layer)
+- PASS ntt_bfly_top-koalabear-s1 die area and metal density equal to recorded
+- PASS ntt_bfly_top-koalabear-s1 drawn die equals the flow's reported die
+- PASS mont_mul_top-babybear-s1 netlist 6_final.v byte for byte
+- PASS mont_mul_top-babybear-s1 GDS geometry equal (XOR empty on every layer)
+- PASS mont_mul_top-babybear-s1 die area and metal density equal to recorded
+- PASS mont_mul_top-babybear-s1 drawn die equals the flow's reported die
+- PASS mont_mul_top-babybear-s0 netlist 6_final.v byte for byte
+- PASS mont_mul_top-babybear-s0 GDS geometry equal (XOR empty on every layer)
+- PASS mont_mul_top-babybear-s0 die area and metal density equal to recorded
+- PASS mont_mul_top-babybear-s0 drawn die equals the flow's reported die
+
+### `optical-build`
+
+- PASS r2 (STRANS fix of the exp09 layout) byte for byte
+- PASS joint fills equal to recorded
+- PASS r3 (fills and labels inserted) byte for byte
+- PASS r3 differs from r2 by exactly the fills (XOR check)
+
+### `optical-deck`
+
+- PASS deck tests: 35 planted cases, 0 failures
+- PASS deck on rebuilt r3: same verdict and markers as recorded (PASS 9/9)
+- PASS deck read the shipped process-kit files (same sha256 as recorded)
+- PASS deck verdict PASS
+
+### `optical-em`
+
+- PASS EMpy S,A (0/90 deg) indices equal to recorded within 1e-7
+- PASS EMpy B (0/90 deg) indices equal to recorded within 1e-7
+- PASS EMpy 45 deg mesh A index equal to recorded within 1e-7
+- PASS EMpy 45 deg mesh B index equal to recorded within 1e-7
+
+### `optical-closure`
+
+- PASS closure (fidelities, trims, sensitivity, route lengths) equal to recorded within 2e-6
+
+### `optical-metal-width`
+
+- PASS metal-width explanation equal to recorded
+
+### `optical-pictures`
+
+- PASS picture boxes and fill areas equal to recorded
+- PASS picture d2_r3_chip.png pixel for pixel
+- PASS picture d2_ridge_notch_r2.png pixel for pixel
+- PASS picture d2_ridge_notch_r3.png pixel for pixel
+- PASS picture d2_slab_notch_r2.png pixel for pixel
+- PASS picture d2_slab_notch_r3.png pixel for pixel
+
+### `summary`
+
+- PASS model (3 checks)
+- PASS rtl (1 checks)
+- PASS rtl-mutants (1 checks)
+- PASS orfs-mont_mul_top-koalabear-s1 (2 checks)
+- PASS orfs-ntt_bfly_top-koalabear-s1 (2 checks)
+- PASS orfs-mont_mul_top-babybear-s1 (2 checks)
+- PASS orfs-mont_mul_top-babybear-s0 (2 checks)
+- PASS gl-mont_mul_top-koalabear-s1 (1 checks)
+- PASS gl-ntt_bfly_top-koalabear-s1 (1 checks)
+- PASS gl-mont_mul_top-babybear-s1 (1 checks)
+- PASS gl-mont_mul_top-babybear-s0 (1 checks)
+- PASS lvs-realign (2 checks)
+- PASS digital-compare (17 checks)
+- PASS optical-build (4 checks)
+- PASS optical-deck (4 checks)
+- PASS optical-em (4 checks)
+- PASS optical-closure (1 checks)
+- PASS optical-metal-width (1 checks)
+- PASS optical-pictures (6 checks)

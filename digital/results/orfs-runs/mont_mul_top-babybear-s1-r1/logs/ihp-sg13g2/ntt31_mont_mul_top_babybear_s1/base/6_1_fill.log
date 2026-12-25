@@ -1,0 +1,52 @@
+OpenROAD 26Q4-4490-g51b519df38 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/suppress_message.tcl
+read_liberty /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/objects/binary_libs/ihp-sg13g2/sg13g2_stdcell_typ_1p20V_25C@1720231-1797966114-6c8c9975.blib
+read_db /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s1/base/5_route.odb
+read_sdc /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s1/base/5_route.sdc
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/setRC.tcl
+[WARNING STA-0450] virtual clock vclk_core_clock can not be propagated.
+[WARNING FIN-0010] Skipping layer OVERLAP.
+[WARNING FIN-0010] Skipping layer LOCKED.
+[WARNING FIN-0010] Skipping layer LOCKED1.
+[WARNING FIN-0010] Skipping layer LOCKED2.
+[WARNING FIN-0010] Skipping layer GatPoly.
+[WARNING FIN-0010] Skipping layer Cont.
+[INFO FIN-0003] Filling layer Metal1.
+[INFO FIN-0009] Filling 277 areas with non-OPC fill.
+[INFO FIN-0004] Total fills: 0.
+[WARNING FIN-0010] Skipping layer Via1.
+[INFO FIN-0003] Filling layer Metal2.
+[INFO FIN-0009] Filling 2865 areas with non-OPC fill.
+[INFO FIN-0004] Total fills: 4210.
+[WARNING FIN-0010] Skipping layer Via2.
+[INFO FIN-0003] Filling layer Metal3.
+[INFO FIN-0009] Filling 1347 areas with non-OPC fill.
+[INFO FIN-0004] Total fills: 8927.
+[WARNING FIN-0010] Skipping layer Via3.
+[INFO FIN-0003] Filling layer Metal4.
+[INFO FIN-0009] Filling 22 areas with non-OPC fill.
+[INFO FIN-0004] Total fills: 18457.
+[WARNING FIN-0010] Skipping layer Via4.
+[INFO FIN-0003] Filling layer Metal5.
+[INFO FIN-0009] Filling 1 areas with non-OPC fill.
+[INFO FIN-0004] Total fills: 29509.
+[WARNING FIN-0010] Skipping layer TopVia1.
+[INFO FIN-0003] Filling layer TopMetal1.
+[INFO FIN-0009] Filling 15 areas with non-OPC fill.
+[INFO FIN-0004] Total fills: 31149.
+[WARNING FIN-0010] Skipping layer TopVia2.
+[INFO FIN-0003] Filling layer TopMetal2.
+[INFO FIN-0009] Filling 15 areas with non-OPC fill.
+[INFO FIN-0004] Total fills: 32789.
+write_sdc -no_timestamp /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s1/base/6_1_fill.sdc
+write_db /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s1/base/6_1_fill.odb
+Elapsed time: 0:04.71[h:]min:sec. CPU time: user 3.98 sys 0.30 (91%). Peak memory: 181544KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_1_fill               .v            4        4     0.91      177 985d94ae3e
+6_1_fill               .odb                                       63861d86b6
+6_1_fill               .sdc                                       258cf7540c

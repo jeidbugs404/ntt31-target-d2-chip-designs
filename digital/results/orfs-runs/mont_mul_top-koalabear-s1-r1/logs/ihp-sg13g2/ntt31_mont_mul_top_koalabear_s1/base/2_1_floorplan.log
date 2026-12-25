@@ -1,0 +1,81 @@
+OpenROAD 26Q4-4490-g51b519df38 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/suppress_message.tcl
+read_liberty /build/flow-r1/orfs-runs/mont_mul_top-koalabear-s1-r1/objects/binary_libs/ihp-sg13g2/sg13g2_stdcell_typ_1p20V_25C@1720231-1797966114-6c8c9975.blib
+read_db /build/flow-r1/orfs-runs/mont_mul_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_koalabear_s1/base/1_synth.odb
+read_sdc /build/flow-r1/orfs-runs/mont_mul_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_koalabear_s1/base/1_synth.sdc
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/setRC.tcl
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/global_connect.tcl
+global_connect
+
+==========================================================================
+Floorplan check_setup
+--------------------------------------------------------------------------
+number instances in verilog is 10341
+initialize_floorplan -utilization 40 -aspect_ratio 1.0 -core_space 17.5 -site CoreSite
+[INFO IFP-0107] Defining die area using utilization: 40.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (17.500, 17.500) snapped to (17.760, 18.900).
+[INFO IFP-0001] Added 138 rows of 1093 site CoreSite.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 559.920 559.920 ) um
+[INFO IFP-0101] Core BBox: ( 17.760 18.900 ) ( 542.400 540.540 ) um
+[INFO IFP-0102] Core area:                       273673.210 um^2
+[INFO IFP-0103] Total instances area:            110215.728 um^2
+[INFO IFP-0104] Effective utilization:                0.403
+[INFO IFP-0105] Number of instances:                  10341
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/make_tracks.tcl
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/fastroute.tcl
+set_dont_use "sg13g2_lgcp_1 sg13g2_sighold sg13g2_slgcp_1 sg13g2_dfrbp_2"
+repair_tie_fanout -separation 0 sg13g2_stdcell_typ_1p20V_25C/sg13g2_tielo/L_LO
+repair_tie_fanout -separation 0 sg13g2_stdcell_typ_1p20V_25C/sg13g2_tiehi/L_HI
+[INFO RSZ-0042] Inserted 93 tie sg13g2_tiehi instances.
+repair_timing -setup_margin 0 -hold_margin 0 -repair_tns 100 -match_cell_footprint -setup -skip_last_gasp -sequence unbuffer,sizeup,swap,vt_swap -verbose
+[WARNING EST-0027] no estimated parasitics. Using wire load models.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 0.19s
+Default units for flow
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1uA
+ power 1pW
+ distance 1um
+   Layer   | Unit Resistance | Unit Capacitance 
+           |       (kohm/um) |          (pF/um)
+------------------------------------------------
+    Metal1 |        8.55e-03 |         1.00e-10
+    Metal2 |        4.40e-04 |         1.69e-04
+    Metal3 |        4.40e-04 |         1.83e-04
+    Metal4 |        4.40e-04 |         1.66e-04
+    Metal5 |        4.40e-04 |         8.57e-05
+ TopMetal1 |        1.28e-05 |         1.11e-04
+ TopMetal2 |        7.25e-06 |         9.01e-05
+------------------------------------------------
+
+   Layer   | Via Resistance 
+           |         (kohm) 
+----------------------------
+      Via1 |       2.00e-03 
+      Via2 |       2.00e-03 
+      Via3 |       2.00e-03 
+      Via4 |       2.00e-03 
+   TopVia1 |       4.00e-04 
+   TopVia2 |       2.20e-04 
+----------------------------
+Report metrics stage 2, floorplan final...
+
+==========================================================================
+floorplan final report_design_area
+--------------------------------------------------------------------------
+Design area 110883 um^2 41% utilization.
+write_sdc -no_timestamp /build/flow-r1/orfs-runs/mont_mul_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_koalabear_s1/base/2_1_floorplan.sdc
+write_db /build/flow-r1/orfs-runs/mont_mul_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_koalabear_s1/base/2_1_floorplan.odb
+Elapsed time: 0:01.66[h:]min:sec. CPU time: user 1.49 sys 0.15 (99%). Peak memory: 159232KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_1_floorplan          .odb          1        2     0.99      155 62440c5874
+2_1_floorplan          .sdc                                       fb5d3d3f0b

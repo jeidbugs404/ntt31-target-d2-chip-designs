@@ -1,0 +1,1435 @@
+{
+ "layout": "/build/flow-r1/optical/d2-r2/LNOI400_TLG_TargetD2_Chiplet_M16_r2.gds",
+ "rule": "21/0 TL metal min width >= 2.0 um",
+ "rule_status": "pass",
+ "rule_detail": "min 2.5",
+ "n_metal_polygons": 49,
+ "widths_um": [
+  2.5,
+  188.0
+ ],
+ "rows_whose_distance_equals_exp07_width": 49,
+ "polygons_by_width": [
+  {
+   "index": 0,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -1926.0,
+    4737.6,
+    -1907.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    -1910.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     -1910.0
+    ],
+    [
+     4735.1,
+     -1907.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 1,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -1903.0,
+    4737.6,
+    -1884.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    -1900.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     -1900.0
+    ],
+    [
+     -1621.5,
+     -1903.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 2,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -1672.0,
+    4737.6,
+    -1653.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    -1656.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     -1656.0
+    ],
+    [
+     4735.1,
+     -1653.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 3,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -1649.0,
+    4737.6,
+    -1630.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    -1646.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     -1646.0
+    ],
+    [
+     -1621.5,
+     -1649.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 4,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -1418.0,
+    4737.6,
+    -1399.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    -1402.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     -1402.0
+    ],
+    [
+     4735.1,
+     -1399.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 5,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -1395.0,
+    4737.6,
+    -1376.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    -1392.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     -1392.0
+    ],
+    [
+     -1621.5,
+     -1395.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 6,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -1164.0,
+    4737.6,
+    -1145.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    -1148.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     -1148.0
+    ],
+    [
+     4735.1,
+     -1145.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 7,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -1141.0,
+    4737.6,
+    -1122.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    -1138.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     -1138.0
+    ],
+    [
+     -1621.5,
+     -1141.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 8,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -910.0,
+    4737.6,
+    -891.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    -894.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     -894.0
+    ],
+    [
+     4735.1,
+     -891.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 9,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -887.0,
+    4737.6,
+    -868.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    -884.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     -884.0
+    ],
+    [
+     -1621.5,
+     -887.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 10,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -656.0,
+    4737.6,
+    -637.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    -640.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     -640.0
+    ],
+    [
+     4735.1,
+     -637.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 11,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -633.0,
+    4737.6,
+    -614.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    -630.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     -630.0
+    ],
+    [
+     -1621.5,
+     -633.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 12,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -402.0,
+    4737.6,
+    -383.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    -386.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     -386.0
+    ],
+    [
+     4735.1,
+     -383.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 13,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -379.0,
+    4737.6,
+    -360.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    -376.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     -376.0
+    ],
+    [
+     -1621.5,
+     -379.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 14,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -148.0,
+    4737.6,
+    -129.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    -132.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     -132.0
+    ],
+    [
+     4735.1,
+     -129.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 15,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    -125.0,
+    4737.6,
+    -106.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    -122.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     -122.0
+    ],
+    [
+     -1621.5,
+     -125.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 16,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    106.0,
+    4737.6,
+    125.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    122.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     122.0
+    ],
+    [
+     4735.1,
+     125.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 17,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    129.0,
+    4737.6,
+    148.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    132.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     132.0
+    ],
+    [
+     -1621.5,
+     129.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 18,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    360.0,
+    4737.6,
+    379.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    376.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     376.0
+    ],
+    [
+     4735.1,
+     379.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 19,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    383.0,
+    4737.6,
+    402.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    386.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     386.0
+    ],
+    [
+     -1621.5,
+     383.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 20,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    614.0,
+    4737.6,
+    633.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    630.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     630.0
+    ],
+    [
+     4735.1,
+     633.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 21,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    637.0,
+    4737.6,
+    656.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    640.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     640.0
+    ],
+    [
+     -1621.5,
+     637.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 22,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    868.0,
+    4737.6,
+    887.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    884.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     884.0
+    ],
+    [
+     4735.1,
+     887.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 23,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    891.0,
+    4737.6,
+    910.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    894.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     894.0
+    ],
+    [
+     -1621.5,
+     891.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 24,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    1122.0,
+    4737.6,
+    1141.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    1138.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     1138.0
+    ],
+    [
+     4735.1,
+     1141.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 25,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    1145.0,
+    4737.6,
+    1164.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    1148.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     1148.0
+    ],
+    [
+     -1621.5,
+     1145.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 26,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    1376.0,
+    4737.6,
+    1395.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    1392.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     1392.0
+    ],
+    [
+     4735.1,
+     1395.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 27,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    1399.0,
+    4737.6,
+    1418.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    1402.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     1402.0
+    ],
+    [
+     -1621.5,
+     1399.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 28,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    1630.0,
+    4737.6,
+    1649.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    1646.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     1646.0
+    ],
+    [
+     4735.1,
+     1649.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 29,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    1653.0,
+    4737.6,
+    1672.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    1656.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     1656.0
+    ],
+    [
+     -1621.5,
+     1653.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 30,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    1884.0,
+    4737.6,
+    1903.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    4737.6,
+    1900.0
+   ],
+   "edge1": [
+    [
+     4735.1,
+     1900.0
+    ],
+    [
+     4735.1,
+     1903.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 31,
+   "vertices": 517,
+   "bbox_um": [
+    -1624.0,
+    1907.0,
+    4737.6,
+    1926.0
+   ],
+   "exp07_width_um": 2.5,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 2.5,
+   "vertex": [
+    -1624.0,
+    1910.0
+   ],
+   "edge1": [
+    [
+     -1621.5,
+     1910.0
+    ],
+    [
+     -1621.5,
+     1907.0
+    ]
+   ],
+   "edge1_len_um": 3.0,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 32,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    -2126.0,
+    4737.6,
+    -1938.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    -2126.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     -1938.0
+    ],
+    [
+     -1624.0,
+     -1938.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 33,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    -1872.0,
+    4737.6,
+    -1684.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    -1872.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     -1684.0
+    ],
+    [
+     -1624.0,
+     -1684.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 34,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    -1618.0,
+    4737.6,
+    -1430.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    -1618.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     -1430.0
+    ],
+    [
+     -1624.0,
+     -1430.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 35,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    -1364.0,
+    4737.6,
+    -1176.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    -1364.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     -1176.0
+    ],
+    [
+     -1624.0,
+     -1176.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 36,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    -1110.0,
+    4737.6,
+    -922.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    -1110.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     -922.0
+    ],
+    [
+     -1624.0,
+     -922.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 37,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    -856.0,
+    4737.6,
+    -668.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    -856.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     -668.0
+    ],
+    [
+     -1624.0,
+     -668.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 38,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    -602.0,
+    4737.6,
+    -414.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    -602.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     -414.0
+    ],
+    [
+     -1624.0,
+     -414.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 39,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    -348.0,
+    4737.6,
+    -160.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    -348.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     -160.0
+    ],
+    [
+     -1624.0,
+     -160.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 40,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    -94.0,
+    4737.6,
+    94.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    -94.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     94.0
+    ],
+    [
+     -1624.0,
+     94.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 41,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    160.0,
+    4737.6,
+    348.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    160.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     348.0
+    ],
+    [
+     -1624.0,
+     348.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 42,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    414.0,
+    4737.6,
+    602.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    414.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     602.0
+    ],
+    [
+     -1624.0,
+     602.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 43,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    668.0,
+    4737.6,
+    856.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    668.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     856.0
+    ],
+    [
+     -1624.0,
+     856.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 44,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    922.0,
+    4737.6,
+    1110.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    922.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     1110.0
+    ],
+    [
+     -1624.0,
+     1110.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 45,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    1176.0,
+    4737.6,
+    1364.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    1176.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     1364.0
+    ],
+    [
+     -1624.0,
+     1364.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 46,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    1430.0,
+    4737.6,
+    1618.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    1430.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     1618.0
+    ],
+    [
+     -1624.0,
+     1618.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 47,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    1684.0,
+    4737.6,
+    1872.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    1684.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     1872.0
+    ],
+    [
+     -1624.0,
+     1872.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  },
+  {
+   "index": 48,
+   "vertices": 5,
+   "bbox_um": [
+    -1624.0,
+    1938.0,
+    4737.6,
+    2126.0
+   ],
+   "exp07_width_um": 188.0,
+   "path": "fallback vertex-to-edge",
+   "pair_distance_um": 188.0,
+   "vertex": [
+    -1624.0,
+    1938.0
+   ],
+   "edge1": [
+    [
+     4737.6,
+     2126.0
+    ],
+    [
+     -1624.0,
+     2126.0
+    ]
+   ],
+   "edge1_len_um": 6361.6,
+   "distance_equals_exp07_width": true
+  }
+ ]
+}

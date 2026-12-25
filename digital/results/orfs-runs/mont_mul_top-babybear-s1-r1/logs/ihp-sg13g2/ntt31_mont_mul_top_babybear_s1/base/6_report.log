@@ -1,0 +1,71 @@
+OpenROAD 26Q4-4490-g51b519df38 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/suppress_message.tcl
+read_liberty /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/objects/binary_libs/ihp-sg13g2/sg13g2_stdcell_typ_1p20V_25C@1720231-1797966114-6c8c9975.blib
+read_db /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s1/base/6_1_fill.odb
+read_sdc /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s1/base/6_1_fill.sdc
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/setRC.tcl
+[WARNING STA-0450] virtual clock vclk_core_clock can not be propagated.
+write_sdc -no_timestamp /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s1/base/6_final.sdc
+write_db /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s1/base/6_final.odb
+Deleted 0 routing obstructions
+[WARNING STA-0101] object 'bondpad_70*' not found.
+Elapsed time: 0:00.47[h:]min:sec. CPU time: user 0.25 sys 0.03 (59%). Peak memory: 25728KB.
+Global output passed lec test
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation mont_mul_top (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 42443 rc segments
+[INFO RCX-0439] Coupling Cap extraction mont_mul_top ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 47% of 61248 wires extracted
+[INFO RCX-0442] 100% of 61248 wires extracted
+[INFO RCX-0045] Extract 9527 nets, 51970 rsegs, 51970 caps, 70572 ccs
+[INFO RCX-0443] 9527 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 1.20e-03 W
+Supply voltage   : 1.20e+00 V
+Worstcase voltage: 1.20e+00 V
+Average voltage  : 1.20e+00 V
+Average IR drop  : 2.96e-05 V
+Worstcase IR drop: 1.12e-03 V
+Percentage drop  : 0.09 %
+######################################
+[INFO PSM-0040] All shapes on net VSS are connected.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Total power      : 1.20e-03 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 4.78e-04 V
+Average voltage  : 2.43e-05 V
+Average IR drop  : 2.43e-05 V
+Worstcase IR drop: 4.78e-04 V
+Percentage drop  : 0.04 %
+######################################
+Cell type report:                       Count        Area
+  Fill cell                             17884   169978.44
+  Clock buffer                             17      771.12
+  Timing Repair Buffer                    659     4782.76
+  Inverter                                246     1349.91
+  Clock inverter                            3       16.33
+  Sequential cell                          93     4555.96
+  Multi-Input combinational cell         8448    88246.97
+  Total                                 27350   269701.49
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 99723 um^2 37% utilization.
+Elapsed time: 0:42.46[h:]min:sec. CPU time: user 37.35 sys 1.56 (91%). Peak memory: 487688KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_report                             0        0     0.60       25 N/A

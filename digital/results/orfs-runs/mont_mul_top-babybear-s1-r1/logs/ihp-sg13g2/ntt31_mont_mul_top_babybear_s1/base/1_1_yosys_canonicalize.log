@@ -1,0 +1,27 @@
+Yosys 0.68
+Using ABC speed script.
+1. Executing Liberty frontend: /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/sg13g2_stdcell_typ_1p20V_25C.lib
+2. Executing Liberty frontend: /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/sg13g2_stdcell_typ_1p20V_25C.lib
+3. Executing Verilog-2005 frontend: /build/flow-r1/work-rtl/ntt31.v
+4. Executing Verilog-2005 frontend: /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/cells_clkgate.v
+5. Executing AST frontend in derive mode using pre-parsed AST for module `\mont_mul_top'.
+6. Executing AST frontend in derive mode using pre-parsed AST for module `\mont_mul_top'.
+7. Executing AST frontend in derive mode using pre-parsed AST for module `\mont_mul_top'.
+8. Executing AST frontend in derive mode using pre-parsed AST for module `\mont_mul_top'.
+9. Executing HIERARCHY pass (managing design hierarchy).
+10. Executing AST frontend in derive mode using pre-parsed AST for module `\mont_mul_top'.
+10.1. Analyzing design hierarchy..
+10.2. Executing AST frontend in derive mode using pre-parsed AST for module `\mont_mul_comb'.
+10.3. Analyzing design hierarchy..
+10.4. Analyzing design hierarchy..
+11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Warning: Ignoring module mont_mul_top because it contains processes (run 'proc' command first).
+12. Executing RTLIL backend.
+Warnings: 1 unique messages, 1 total
+End of script. Logfile hash: 2c21d306cb, time: 0.31s, user: 0.04s, system: 0.03s, MEM: 22.50 MB peak
+Yosys 0.68
+Time spent: 51% 4x read_liberty (0 sec), 26% 1x id_gc (0 sec), ...
+Elapsed time: 0:00.32[h:]min:sec. CPU time: user 0.24 sys 0.05 (89%). Peak memory: 23168KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_1_yosys_canonicalize .rtlil        0        0     0.91       22 6adf2feff7

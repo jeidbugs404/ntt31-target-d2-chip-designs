@@ -1,0 +1,5 @@
+netlist | compile-warnings=0 | RESULT PASS vectors=4096 mismatches=0 | result-lines=1
+control_other_field | compile-warnings=0 | RESULT FAIL vectors=4096 mismatches=4062 | result-lines=1
+control_mut0 | compile-warnings=0 | RESULT FAIL vectors=4096 mismatches=2055 | result-lines=1
+control_mut1 | compile-warnings=0 | RESULT FAIL vectors=4096 mismatches=292 | result-lines=1
+SBX END rc=0 seconds=399.3 out=/build/flow-r1/gl-sim-r1/mont_mul_top-babybear-s1-r1

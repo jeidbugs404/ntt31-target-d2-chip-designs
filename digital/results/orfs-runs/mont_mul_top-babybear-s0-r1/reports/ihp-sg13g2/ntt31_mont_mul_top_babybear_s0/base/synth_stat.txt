@@ -1,0 +1,65 @@
+
+19. Printing statistics.
+
+=== mont_mul_top ===
+
+        +----------------------------Count including submodules.
+        |        +-------------------Area including submodules.
+        |        |        +----------Local count, excluding submodules.
+        |        |        |        +-Local area, excluding submodules.
+        |        |        |        | 
+    14019        -    14019        - wires
+    14109        -    14109        - wire bits
+       67        -       67        - public wires
+      157        -      157        - public wire bits
+        5        -        5        - ports
+       95        -       95        - port bits
+        -        -        -        - memories
+        -        -        -        - memory bits
+        -        -        -        - processes
+    14045 1.46E+05    14045 1.46E+05 cells
+      354  4.5E+03      354  4.5E+03   sg13g2_a21o_1
+        1   14.515        1   14.515   sg13g2_a21o_2
+      964 8.75E+03      964 8.75E+03   sg13g2_a21oi_1
+       15  217.728       15  217.728   sg13g2_a21oi_2
+      213 3.09E+03      213 3.09E+03   sg13g2_a221oi_1
+      306 3.32E+03      306 3.32E+03   sg13g2_a22oi_1
+      489 4.44E+03      489 4.44E+03   sg13g2_and2_1
+      116 1.47E+03      116 1.47E+03   sg13g2_and3_1
+       44  638.669       44  638.669   sg13g2_and4_1
+     1151 8.35E+03     1151 8.35E+03   sg13g2_buf_1
+        6   272.16        6   272.16   sg13g2_buf_16
+      368 3.34E+03      368 3.34E+03   sg13g2_buf_2
+      193  2.8E+03      193  2.8E+03   sg13g2_buf_4
+      115 2.71E+03      115 2.71E+03   sg13g2_buf_8
+       93 4.56E+03       93 4.56E+03   sg13g2_dfrbpq_1
+      369 2.01E+03      369 2.01E+03   sg13g2_inv_1
+        6   43.546        6   43.546   sg13g2_inv_2
+      137 2.49E+03      137 2.49E+03   sg13g2_mux2_1
+        2   76.205        2   76.205   sg13g2_mux4_1
+     2005 1.46E+04     2005 1.46E+04   sg13g2_nand2_1
+       11   119.75       11   119.75   sg13g2_nand2_2
+      302 2.74E+03      302 2.74E+03   sg13g2_nand2b_1
+        1   14.515        1   14.515   sg13g2_nand2b_2
+      381 3.46E+03      381 3.46E+03   sg13g2_nand3_1
+       56  711.245       56  711.245   sg13g2_nand3b_1
+      228 2.48E+03      228 2.48E+03   sg13g2_nand4_1
+      984 7.14E+03      984 7.14E+03   sg13g2_nor2_1
+       10  108.864       10  108.864   sg13g2_nor2_2
+      214 1.94E+03      214 1.94E+03   sg13g2_nor2b_1
+        1   12.701        1   12.701   sg13g2_nor2b_2
+      291 2.64E+03      291 2.64E+03   sg13g2_nor3_1
+       12  195.955       12  195.955   sg13g2_nor3_2
+       88  958.003       88  958.003   sg13g2_nor4_1
+       11  239.501       11  239.501   sg13g2_nor4_2
+     1369 1.24E+04     1369 1.24E+04   sg13g2_o21ai_1
+      369 3.35E+03      369 3.35E+03   sg13g2_or2_1
+       98 1.24E+03       98 1.24E+03   sg13g2_or3_1
+       32  464.486       32  464.486   sg13g2_or4_1
+        1    7.258        1    7.258   sg13g2_tiehi
+     2014 2.92E+04     2014 2.92E+04   sg13g2_xnor2_1
+      625     9072      625     9072   sg13g2_xor2_1
+
+   Chip area for module '\mont_mul_top': 146183.713200
+     of which used for sequential elements: 4555.958400 (3.12%)
+

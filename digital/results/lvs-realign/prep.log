@@ -1,0 +1,3 @@
+ctl_antenna_net.cdl: XANTENNA_4: _03623_ -> _06884_
+ctl_gate_swap.cdl: X_14059_: pins 1 and 2 swapped (_06884_ <-> b_q\[28\])
+deck: 6 lines added after the simplification block

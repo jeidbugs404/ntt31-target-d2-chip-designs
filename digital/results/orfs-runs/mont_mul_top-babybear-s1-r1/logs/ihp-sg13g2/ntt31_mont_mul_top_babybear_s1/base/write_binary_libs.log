@@ -1,0 +1,8 @@
+OpenROAD 26Q4-4490-g51b519df38 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+write_liberty_binary /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/sg13g2_stdcell_typ_1p20V_25C.lib /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/objects/binary_libs/ihp-sg13g2/sg13g2_stdcell_typ_1p20V_25C@1720231-1797966114-6c8c9975.blib.tmp.sbx.232
+Binary liberty files: 1 written, 0 already cached
+Elapsed time: 0:00.94[h:]min:sec. CPU time: user 0.16 sys 0.09 (26%). Peak memory: 83584KB.

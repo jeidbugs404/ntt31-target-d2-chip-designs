@@ -1,0 +1,4 @@
+Reading /build/flow-r1/orfs-runs/mont_mul_top-babybear-s0-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s0/base/6_final.gds ..
+  116.5s Writing report database: /build/flow-r1/orfs-runs/mont_mul_top-babybear-s0-r1/reports/ihp-sg13g2/ntt31_mont_mul_top_babybear_s0/base/6_drc.lyrdb ..
+  116.6s Total violations: 5
+Elapsed time: 1:57.07[h:]min:sec. CPU time: user 114.47 sys 0.81 (98%). Peak memory: 445152KB.

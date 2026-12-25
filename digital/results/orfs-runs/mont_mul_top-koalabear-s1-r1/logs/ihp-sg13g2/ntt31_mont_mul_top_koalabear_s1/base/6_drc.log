@@ -1,0 +1,4 @@
+Reading /build/flow-r1/orfs-runs/mont_mul_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_koalabear_s1/base/6_final.gds ..
+   80.0s Writing report database: /build/flow-r1/orfs-runs/mont_mul_top-koalabear-s1-r1/reports/ihp-sg13g2/ntt31_mont_mul_top_koalabear_s1/base/6_drc.lyrdb ..
+   80.0s Total violations: 5
+Elapsed time: 1:20.67[h:]min:sec. CPU time: user 79.77 sys 0.50 (99%). Peak memory: 362700KB.

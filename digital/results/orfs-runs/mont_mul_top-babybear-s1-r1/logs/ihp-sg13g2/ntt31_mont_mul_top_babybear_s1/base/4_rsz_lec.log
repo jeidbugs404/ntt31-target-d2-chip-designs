@@ -1,0 +1,25 @@
+[2026-12-23 03:32:22.834] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2244] KEPLER FORMAL: Run.
+[2026-12-23 03:32:22.834] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2277] Input format: VERILOG
+[2026-12-23 03:32:22.834] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:733] Netlist 1: /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s1/base/4_before_rsz_lec.v
+[2026-12-23 03:32:22.834] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:733] Netlist 2: /build/flow-r1/orfs-runs/mont_mul_top-babybear-s1-r1/results/ihp-sg13g2/ntt31_mont_mul_top_babybear_s1/base/4_after_rsz_lec.v
+[2026-12-23 03:32:22.834] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2486] Solver: KISSAT
+[2026-12-23 03:32:22.835] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2487] Verification: lec
+[2026-12-23 03:32:22.835] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2506] Compact mode: disabled
+[2026-12-23 03:32:22.835] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2507] Skipped PO reports: disabled
+[2026-12-23 03:32:22.835] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2508] SEC latch abstraction: enabled
+[2026-12-23 03:32:22.835] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2509] SEC data-enabled latch model: enabled
+[2026-12-23 03:32:22.835] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2511] Library: /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/sg13g2_stdcell_typ_1p20V_25C.lib
+[2026-12-23 03:32:22.846] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2735] Loading library file: /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/sg13g2_stdcell_typ_1p20V_25C.lib
+2026-12-23 03:32:22,875 [naja] [warning] In SNLLibertyConstructor, cell sg13g2_lgcp_1 from /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/sg13g2_stdcell_typ_1p20V_25C.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-23 03:32:22,875 [naja] [warning] In SNLLibertyConstructor, cell sg13g2_sighold defines a `function` for 0 of 1 non-input terms; leaving all truth tables uninitialized.
+2026-12-23 03:32:22,875 [naja] [warning] In SNLLibertyConstructor, cell sg13g2_slgcp_1 from /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/sg13g2_stdcell_typ_1p20V_25C.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-23 03:32:22,876 [naja] [info] Parsing verilog file(s) for design 1
+2026-12-23 03:32:22,906 [naja] [info] Found top design: mont_mul_top
+2026-12-23 03:32:22,906 [naja] [info] Loading library file: /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/sg13g2_stdcell_typ_1p20V_25C.lib
+2026-12-23 03:32:22,932 [naja] [warning] In SNLLibertyConstructor, cell sg13g2_lgcp_1 from /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/sg13g2_stdcell_typ_1p20V_25C.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-23 03:32:22,932 [naja] [warning] In SNLLibertyConstructor, cell sg13g2_sighold defines a `function` for 0 of 1 non-input terms; leaving all truth tables uninitialized.
+2026-12-23 03:32:22,932 [naja] [warning] In SNLLibertyConstructor, cell sg13g2_slgcp_1 from /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/sg13g2_stdcell_typ_1p20V_25C.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-23 03:32:22,933 [naja] [info] Parsing verilog file(s) for design 2
+2026-12-23 03:32:22,962 [naja] [info] Found top design: mont_mul_top
+2026-12-23 03:32:22,973 [naja] [info] No difference was found.
+Elapsed time: 0:00.34[h:]min:sec. CPU time: user 0.11 sys 0.03 (42%). Peak memory: 25088KB.

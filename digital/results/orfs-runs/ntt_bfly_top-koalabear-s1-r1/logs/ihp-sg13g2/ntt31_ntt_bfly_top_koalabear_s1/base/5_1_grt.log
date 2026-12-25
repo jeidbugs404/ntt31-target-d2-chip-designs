@@ -1,0 +1,220 @@
+OpenROAD 26Q4-4490-g51b519df38 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/suppress_message.tcl
+read_liberty /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/objects/binary_libs/ihp-sg13g2/sg13g2_stdcell_typ_1p20V_25C@1720231-1797966114-6c8c9975.blib
+read_db /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/4_cts.odb
+read_sdc /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/4_cts.sdc
+source /build/flow-r1/image-r1/rootfs/OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/setRC.tcl
+pin_access
+[INFO DRT-0149] Reading tech and libs.
+
+Units:                1000
+Number of layers:     15
+Number of macros:     84
+Number of vias:       84
+Number of viarulegen: 6
+
+[INFO DRT-0150] Reading design.
+
+Design:                   ntt_bfly_top
+Die area:                 ( 0 0 ) ( 648835 648835 )
+Number of track patterns: 14
+Number of DEF vias:       0
+Number of components:     13292
+Number of terminals:      160
+Number of snets:          2
+Number of nets:           13384
+
+[INFO DRT-0167] List of default vias:
+  Layer Via2
+    default via: Via2_YX
+  Layer Via3
+    default via: Via3_XY
+  Layer Via4
+    default via: Via4_YX
+  Layer TopVia1
+    default via: TopVia1EWNS
+  Layer TopVia2
+    default via: TopVia2EWNS
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 78.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete GatPoly.
+[INFO DRT-0024]   Complete Cont.
+[INFO DRT-0024]   Complete Metal1.
+[INFO DRT-0024]   Complete Via1.
+[INFO DRT-0024]   Complete Metal2.
+[INFO DRT-0024]   Complete Via2.
+[INFO DRT-0024]   Complete Metal3.
+[INFO DRT-0024]   Complete Via3.
+[INFO DRT-0024]   Complete Metal4.
+[INFO DRT-0024]   Complete Via4.
+[INFO DRT-0024]   Complete Metal5.
+[INFO DRT-0024]   Complete TopVia1.
+[INFO DRT-0024]   Complete TopMetal1.
+[INFO DRT-0024]   Complete TopVia2.
+[INFO DRT-0024]   Complete TopMetal2.
+[INFO DRT-0033] GatPoly shape region query size = 0.
+[INFO DRT-0033] Cont shape region query size = 0.
+[INFO DRT-0033] Metal1 shape region query size = 240863.
+[INFO DRT-0033] Via1 shape region query size = 10432.
+[INFO DRT-0033] Metal2 shape region query size = 3374.
+[INFO DRT-0033] Via2 shape region query size = 10432.
+[INFO DRT-0033] Metal3 shape region query size = 3304.
+[INFO DRT-0033] Via3 shape region query size = 10432.
+[INFO DRT-0033] Metal4 shape region query size = 3260.
+[INFO DRT-0033] Via4 shape region query size = 10432.
+[INFO DRT-0033] Metal5 shape region query size = 4890.
+[INFO DRT-0033] TopVia1 shape region query size = 4238.
+[INFO DRT-0033] TopMetal1 shape region query size = 1870.
+[INFO DRT-0033] TopVia2 shape region query size = 288.
+[INFO DRT-0033] TopMetal2 shape region query size = 240.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 435 pins.
+[INFO DRT-0081]   Complete 78 unique inst patterns.
+[INFO DRT-0084]   Complete 7383 groups.
+#scanned instances     = 13292
+#unique  instances     = 78
+#stdCellGenAp          = 3419
+#stdCellValidPlanarAp  = 0
+#stdCellValidViaAp     = 2602
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 45237
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:01:33, elapsed time = 00:01:33, memory = 146.27 (MB), peak = 145.62 (MB)
+Took 94 seconds: pin_access
+set_global_routing_layer_adjustment Metal2 0.02500000037252903
+set_global_routing_layer_adjustment Metal3 0.02500000037252903
+set_global_routing_layer_adjustment Metal4 0.02500000037252903
+set_global_routing_layer_adjustment Metal5 0.02500000037252903
+global_route -congestion_report_file /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/reports/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/congestion.rpt -congestion_iterations 10 -congestion_report_iter_step 5 -verbose -use_cugr
+[INFO GRT-0020] Min routing layer: Metal2
+[INFO GRT-0021] Max routing layer: Metal5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer Metal1  Track-Pitch = 0.4200  line-2-Via Pitch: 0.3650
+[INFO GRT-0088] Layer Metal2  Track-Pitch = 0.4800  line-2-Via Pitch: 0.4150
+[INFO GRT-0088] Layer Metal3  Track-Pitch = 0.4200  line-2-Via Pitch: 0.4150
+[INFO GRT-0088] Layer Metal4  Track-Pitch = 0.4800  line-2-Via Pitch: 0.4150
+[INFO GRT-0088] Layer Metal5  Track-Pitch = 0.4200  line-2-Via Pitch: 0.4100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 0
+[INFO GRT-0019] Found 50 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 17
+Design statistics
+Nets:                13384
+Special nets:        2
+Routing layers:      5
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+Metal1     Horizontal          0             0          0.00%
+Metal2     Vertical       117391        114456          2.50%
+Metal3     Horizontal     136596        133181          2.50%
+Metal4     Vertical       117391        114456          2.50%
+Metal5     Horizontal     134955        131581          2.50%
+---------------------------------------------------------------
+
+Stage 1: Pattern routing.
+Stage 2: Re-route of nets with negative slack.
+Routing statistics
+Wire length:           858601
+Total via count:       60909
+Total congestion:      0.00
+Min resource:          2.35
+Bottleneck:            (1, 14, 59)
+[INFO GRT-0130] CUGR congestion report:
+Layer   Dir     Resource     Wire Dmd      Via Dmd    Total Dmd  Usage (%)
+--------------------------------------------------------------------------
+Metal1    H         0.00         0.00         0.00         0.00       0.00
+Metal2    V    114456.40     25607.25      2212.27     27819.52      24.31
+Metal3    H    133180.87     25847.00      1970.09     27817.09      20.89
+Metal4    V    114456.40      3462.00       108.34      3570.34       3.12
+Metal5    H    131581.41      2435.58        77.03      2512.61       1.91
+--------------------------------------------------------------------------
+Total          493675.08     57351.83      4367.73     61719.56      12.50
+[INFO GRT-0018] Total wirelength: 613080 um
+[INFO GRT-0014] Routed nets: 13384
+[INFO GRT-0303] Global routing runtime = 00:00:03, cpu time = 00:00:03
+[WARNING STA-0450] virtual clock vclk_core_clock can not be propagated.
+estimate_parasitics
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     13388
+     1000 |     +0.0% |       0 |       0 |             0 |     12388
+     2000 |     +0.0% |       0 |       0 |             0 |     11388
+     3000 |     +0.0% |       0 |       0 |             0 |     10388
+     4000 |     +0.0% |       0 |       0 |             0 |      9388
+     5000 |     +0.0% |       0 |       0 |             0 |      8388
+     6000 |     +0.0% |       0 |       0 |             0 |      7388
+     7000 |     +0.0% |       0 |       0 |             0 |      6388
+     8000 |     +0.0% |       0 |       0 |             0 |      5388
+     9000 |     +0.0% |       0 |       0 |             0 |      4388
+    10000 |     +0.0% |       0 |       0 |             0 |      3388
+    11000 |     +0.0% |       0 |       0 |             0 |      2388
+    12000 |     +0.0% |       0 |       0 |             0 |      1388
+    13000 |     +0.0% |       0 |       0 |             0 |       388
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 2.39s
+global_route -start_incremental
+detailed_placement -quiet
+[INFO DPL-0009] Utilization: 37.4%
+[INFO DPL-0501] Legalized with 0 moves: displacement total 0.0 u, max 0.0 u; HPWL 379803.0 -> 379803.0 u (+0.0 %).
+[INFO DPL-0500] Runtime: 0.09s
+global_route -end_incremental -congestion_report_file /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/reports/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/congestion_post_repair_design.rpt
+Repair setup and hold violations...
+estimate_parasitics
+repair_timing -setup_margin 0 -hold_margin 0 -repair_tns 100 -match_cell_footprint -verbose
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 1.94s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.03s
+global_route -start_incremental
+detailed_placement -quiet
+[INFO DPL-0009] Utilization: 37.4%
+[INFO DPL-0501] Legalized with 0 moves: displacement total 0.0 u, max 0.0 u; HPWL 379803.0 -> 379803.0 u (+0.0 %).
+[INFO DPL-0500] Runtime: 0.07s
+check_placement -placeable -verbose
+global_route -end_incremental -congestion_report_file /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/reports/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/congestion_post_repair_timing.rpt
+estimate_parasitics
+Repair antennas...
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO GRT-0302] Inserted 1 jumpers for 1 nets.
+[INFO GRT-0012] Found 0 antenna violations.
+check_placement -placeable -verbose
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Estimate parasitics...
+estimate_parasitics
+Report metrics stage 5, global route...
+
+==========================================================================
+global route report_design_area
+--------------------------------------------------------------------------
+Design area 140623 um^2 37% utilization.
+[INFO FLW-0007] clock core_clock period 25.000000
+[WARNING FLW-0010] more than one clock found. Skipping sdc update.
+[INFO FLW-0011] Path endpoint path count 222
+write_sdc -no_timestamp /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/5_1_grt.sdc
+write_db /build/flow-r1/orfs-runs/ntt_bfly_top-koalabear-s1-r1/results/ihp-sg13g2/ntt31_ntt_bfly_top_koalabear_s1/base/5_1_grt.odb
+Elapsed time: 2:26.69[h:]min:sec. CPU time: user 145.44 sys 0.36 (99%). Peak memory: 293248KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_1_grt                .odb        146      146     0.99      286 17f37f5aa0
+5_1_grt                .sdc                                       8e4415d44d
