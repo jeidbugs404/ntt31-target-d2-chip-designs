@@ -1,0 +1,22 @@
+{
+  "nickname": "tmac4x4_ihp_sg13g2",
+  "platform": "ihp-sg13g2",
+  "planted_gate_swap": {
+    "swap": "sg13g2_nand2_1->sg13g2_nor2_1",
+    "rc": 0,
+    "match": false,
+    "mismatch_seen": true,
+    "seconds": 559.47
+  },
+  "planted_gds_m2_open": {
+    "edit": {
+      "layer": "10/0",
+      "candidates": 91450,
+      "erased_bbox_dbu": "(103580,395960;104260,396160)"
+    },
+    "rc": 0,
+    "match": false,
+    "mismatch_seen": true,
+    "seconds": 675.37
+  }
+}

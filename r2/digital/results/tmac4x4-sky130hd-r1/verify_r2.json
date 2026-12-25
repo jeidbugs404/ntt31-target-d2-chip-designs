@@ -1,0 +1,131 @@
+{
+  "orfs": {
+    "platform": "sky130hd",
+    "nickname": "tmac4x4_sky130hd",
+    "clk_period_ns": 20.0,
+    "finish_json": {
+      "finish__design__instance__count__stdcell": 11317,
+      "finish__design__instance__area__stdcell": 92324.8,
+      "finish__design__core__area": 276738,
+      "finish__design__die__area": 280566,
+      "finish__design__instance__utilization": 0.333618,
+      "finish__timing__setup__ws": 13.4354,
+      "finish__timing__setup__tns": 0,
+      "finish__timing__drv__hold_violation_count": 0,
+      "finish__timing__drv__setup_violation_count": 0,
+      "finish__power__total": 0.00379497
+    },
+    "critical_path_ns": 6.5646,
+    "fmax_mhz": 152.33,
+    "wirelength_um": 184879,
+    "drc_openroad_route": 0,
+    "klayout_drc_items": 0,
+    "klayout_drc_geometric_items": 0,
+    "klayout_drc_categories": {},
+    "klayout_drc_sha256": "0cfffef0758acb5e91b7ee26fb8150e5f657038ed6974d52bfa2bcb549194095",
+    "inflow_lvs_match": true,
+    "inflow_lec": {
+      "6_final_lec_check.log": {
+        "pos": [
+          1734,
+          1734
+        ],
+        "identical": true,
+        "vacuous": false
+      },
+      "4_rsz_lec_check.log": {
+        "pos": [
+          1734,
+          1734
+        ],
+        "identical": true,
+        "vacuous": false
+      }
+    },
+    "sha256_1_2_yosys.v": "62db47a7428d59cf23dd53c622bf584bc7fe67a37a81105a6dfe37cbff0763d0",
+    "bytes_1_2_yosys.v": 2699983,
+    "sha256_6_final.v": "ac16236f0f6a88be9d68fe1831d651c285b91a624fba8f25bfd95d743c8689df",
+    "bytes_6_final.v": 998928,
+    "sha256_6_final.gds": "4816ffaf0d849a83c87f2ebeb1af495ce7832df7898a5688515a6652faf9b000",
+    "bytes_6_final.gds": 10109206,
+    "sha256_6_final.cdl": "569de3e4bab2024aef0a4304d1eb33e9d727493bce1791b4028a10d0eab8aad9",
+    "bytes_6_final.cdl": 2483349
+  },
+  "kepler_formal": {
+    "clean": {
+      "rc": 0,
+      "seconds": 2.93,
+      "pos": [
+        1734,
+        1734
+      ],
+      "identical": true,
+      "different": false,
+      "vacuous": false
+    },
+    "mutants": {
+      "buf2inv": {
+        "rc": 0,
+        "seconds": 3.07,
+        "pos": [
+          1734,
+          1734
+        ],
+        "identical": false,
+        "different": true,
+        "vacuous": false
+      },
+      "dffswap": {
+        "rc": 0,
+        "seconds": 3.35,
+        "pos": [
+          1734,
+          1734
+        ],
+        "identical": false,
+        "different": true,
+        "vacuous": false
+      }
+    }
+  },
+  "abc_dsec": {
+    "synth_vs_final": {
+      "status": "EQUIV_DSEC",
+      "seconds": 33.633
+    },
+    "mutants": {
+      "buf2inv": {
+        "status": "NON_EQUIV_SIM",
+        "seconds": 1.673
+      },
+      "dffswap": {
+        "status": "NON_EQUIV_SIM",
+        "seconds": 1.562
+      },
+      "nand2nor": {
+        "status": "NON_EQUIV_SIM",
+        "seconds": 1.52
+      }
+    }
+  },
+  "gate_level_sim": {
+    "clean": {
+      "rc": 0,
+      "tail": "TB-TMAC4X4 PASS cycles=2137 mismatches=0"
+    },
+    "mutants": {
+      "buf2inv": {
+        "rc": 1,
+        "tail": "TB-TMAC4X4 FAIL cycles=2137 mismatches=2137"
+      },
+      "dffswap": {
+        "rc": 1,
+        "tail": "TB-TMAC4X4 FAIL cycles=2137 mismatches=1982"
+      },
+      "damaged_vector": {
+        "rc": 1,
+        "tail": "TB-TMAC4X4 FAIL cycles=2137 mismatches=1"
+      }
+    }
+  }
+}

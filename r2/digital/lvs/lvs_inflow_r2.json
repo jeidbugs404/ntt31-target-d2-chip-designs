@@ -1,0 +1,39 @@
+{
+  "fixed_deck": "lvs/sg13g2_lvs_realign.py",
+  "fixed_deck_sha256": "bb22040566bc47a23b14afe7c05e1ed43dd903c087eb6d0793b8f1578e982b2e",
+  "orig_deck_sha256": "bcd567c7496de92d3feb0afccea931e009f077d343db22c67305eb21551df639",
+  "inflow_orfs_make_lvs_bfly": {
+    "rc": 0,
+    "match": true,
+    "seconds": 151.53
+  },
+  "baseline_shipped_deck_bfly": {
+    "rc": 0,
+    "seconds": 154.62,
+    "match": false,
+    "log": "lvs/ctl_orig_deck_bfly.log"
+  },
+  "planted_ctl_antenna_net": {
+    "rc": 0,
+    "seconds": 166.52,
+    "match": false,
+    "log": "lvs/ctl_antenna_net.log"
+  },
+  "planted_ctl_gate_swap": {
+    "rc": 0,
+    "seconds": 151.66,
+    "match": false,
+    "log": "lvs/ctl_gate_swap.log"
+  },
+  "planted_ctl_gds_open": {
+    "rc": 0,
+    "seconds": 135.41,
+    "match": false,
+    "log": "lvs/ctl_gds_open.log",
+    "gds_edit": {
+      "layer": "10/0",
+      "candidates": 71999,
+      "erased_bbox_dbu": "(421340,539600;421540,542320)"
+    }
+  }
+}

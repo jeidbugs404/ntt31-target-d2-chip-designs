@@ -1,0 +1,32 @@
+--- a/flow/platforms/ihp-sg13g2/lvs/sg13g2_lvs.py
++++ b/r2/digital/lvs/sg13g2_lvs_realign.py
+@@ -14,6 +14,16 @@
+ # limitations under the License.
+ # SPDX-License-Identifier: Apache-2.0
+ # ==========================================================================
++#
++# MODIFICATION NOTICE (Apache License 2.0, Section 4(b)):
++# Modified on 2026-12-25 by the ntt31 and Target-D2 Authors (AI agent) from
++# OpenROAD-flow-scripts flow/platforms/ihp-sg13g2/lvs/sg13g2_lvs.py
++# (container image docker.io/openroad/orfs@sha256:d2a795471b95afc3e967874255d5e2c5d8b1605161a64e5c92e35cb8ba419071,
++#  original sha256 bcd567c7496de92d3feb0afccea931e009f077d343db22c67305eb21551df639).
++# Change: added a second deck.align() + schematic/layout simplify() pass after the
++# initial SG13G2 LVS simplification so router-placed antenna diodes align cleanly
++# inside ORFS make lvs (see sg13g2_lvs_realign.diff).
++# ==========================================================================
+ 
+ """SG13G2 LVS rule deck, on the klayout Python module.
+ 
+@@ -4604,6 +4614,12 @@
+     if SIMPLIFY:
+         netlist.simplify()
+         schematic.simplify()
++    # flow-r2: align again after simplification, then simplify again (handles router-inserted antenna diodes).
++    deck.info("flow-r2: second alignment after simplification")
++    deck.align()
++    if SIMPLIFY:
++        netlist.simplify()
++        schematic.simplify()
+ 
+     # TOP_LVL_PINS
+     if TOP_LVL_PINS:

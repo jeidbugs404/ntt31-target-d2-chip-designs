@@ -1,0 +1,16 @@
+{
+  "wl_um": 1.55,
+  "slab_d_um": 0.4,
+  "angle_deg": 45.0,
+  "n_diag_kx0": 1.89835605,
+  "n_pure_te_fresnel_no_hybrid": 1.8972348,
+  "n_berreman_full3x3_kx0": 1.89763516,
+  "delta_kx0_minus_diag": -0.00072089,
+  "kx_star_over_k0": 0.066228,
+  "n_berreman_full3x3_kx_star": 1.89879159,
+  "delta_kx_star_minus_diag": 0.00043554,
+  "svd_residuals": {
+    "diag": 7.615434014062874e-08,
+    "full_kx0": 5.336396829881937e-08
+  }
+}

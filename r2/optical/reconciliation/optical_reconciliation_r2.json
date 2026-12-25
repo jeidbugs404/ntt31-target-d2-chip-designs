@@ -1,0 +1,95 @@
+{
+  "ablation": {
+    "0deg_iso_staircase": {
+      "neff": 1.792486,
+      "fracEx": 0.99573,
+      "seconds": 8.42
+    },
+    "0deg_iso_subpix4": {
+      "neff": 1.792186,
+      "fracEx": 0.99625,
+      "seconds": 7.95
+    },
+    "0deg_aniso_ey_stair": {
+      "neff": 1.792652,
+      "fracEx": 0.99532,
+      "seconds": 8.41
+    },
+    "0deg_aniso_ez_stair": {
+      "neff": 1.795152,
+      "fracEx": 0.99612,
+      "seconds": 7.93
+    },
+    "0deg_full_aniso_stair": {
+      "neff": 1.795307,
+      "fracEx": 0.99573,
+      "seconds": 7.65
+    },
+    "0deg_full_aniso_subpix4": {
+      "neff": 1.795001,
+      "fracEx": 0.99624,
+      "seconds": 7.59
+    },
+    "90deg_iso_staircase": {
+      "neff": 1.856817,
+      "fracEx": 0.99536,
+      "seconds": 6.83
+    },
+    "90deg_iso_subpix4": {
+      "neff": 1.856477,
+      "fracEx": 0.99601,
+      "seconds": 7.05
+    },
+    "90deg_full_aniso_stair": {
+      "neff": 1.853926,
+      "fracEx": 0.99479,
+      "seconds": 7.42
+    },
+    "90deg_full_aniso_subpix4": {
+      "neff": 1.8536,
+      "fracEx": 0.99538,
+      "seconds": 7.11
+    }
+  },
+  "decomposition": {
+    "exp06_0deg": 1.79129,
+    "exp06_90deg": 1.85542,
+    "0deg_total_empy_minus_exp06": 0.004017,
+    "0deg_delta_eps_zz": 0.002666,
+    "0deg_delta_eps_yy": 0.000166,
+    "0deg_delta_subpix4_vs_stair": -0.000306,
+    "0deg_delta_fullvec_iso_subpix4_vs_exp06": 0.000896,
+    "90deg_total_empy_minus_exp06": -0.001494,
+    "90deg_delta_eps_zz": -0.002891,
+    "90deg_delta_subpix4_vs_stair": -0.000326,
+    "90deg_delta_fullvec_iso_subpix4_vs_exp06": 0.001057
+  },
+  "target_d3_clean": {
+    "wl_um": 1.55,
+    "neff": [
+      1.795295,
+      1.823589,
+      1.853904
+    ],
+    "max_pin_snap_nm": 0.0,
+    "fid_1x_vs_DFT16": 0.999195,
+    "fid_2x_vs_DFT16_sq": 0.997315,
+    "negctrl_vs_I16": 0.008374,
+    "mean_IL_dB": 1.2257,
+    "worst_IL_dB": 1.2398
+  },
+  "target_d3_planted_pi_lane0_mutant": {
+    "wl_um": 1.55,
+    "neff": [
+      1.795295,
+      1.823589,
+      1.853904
+    ],
+    "max_pin_snap_nm": 0.0,
+    "fid_1x_vs_DFT16": 0.765406,
+    "fid_2x_vs_DFT16_sq": 0.585503,
+    "negctrl_vs_I16": 0.005032,
+    "mean_IL_dB": 1.2257,
+    "worst_IL_dB": 1.2398
+  }
+}

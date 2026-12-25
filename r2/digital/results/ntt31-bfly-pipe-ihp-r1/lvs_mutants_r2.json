@@ -1,0 +1,22 @@
+{
+  "nickname": "ntt31_bfly_pipe_koalabear_s1",
+  "platform": "ihp-sg13g2",
+  "planted_gate_swap": {
+    "swap": "sg13g2_nand2_1->sg13g2_nor2_1",
+    "rc": 0,
+    "match": false,
+    "mismatch_seen": true,
+    "seconds": 389.08
+  },
+  "planted_gds_m2_open": {
+    "edit": {
+      "layer": "10/0",
+      "candidates": 64416,
+      "erased_bbox_dbu": "(281660,221660;281860,226060)"
+    },
+    "rc": 0,
+    "match": false,
+    "mismatch_seen": true,
+    "seconds": 296.19
+  }
+}

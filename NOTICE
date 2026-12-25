@@ -1,36 +1,69 @@
-ntt31 and Target-D2, release r1
+ntt31, Target-D2, and Release r2
 Copyright 2026 The ntt31 and Target-D2 Authors
 
 Licensed under the Apache License, Version 2.0 (see LICENSE), except for the third-party material listed below,
 which keeps its own licence.
 
-Third-party material included in this folder
---------------------------------------------
+Third-party material included in this repository
+------------------------------------------------
 
-IHP-Open-PDK, IHP GmbH, Apache License 2.0, commit e73adb4045731ddec21634146d536380057f6a26
-(https://github.com/IHP-GmbH/IHP-Open-PDK)
-  digital/third_party/ihp-sg13g2/sg13g2_stdcell.v   unchanged
-  digital/third_party/ihp-sg13g2/sg13g2_udp.v       unchanged
-  digital/third_party/ihp-sg13g2/sg13g2.map         unchanged
-  The standard-cell layouts that the flow merged into each digital/results/orfs-runs/*/results/*/*/base/
-  6_final.gds.gz, and the cell names in the netlists and reports.
+1. IHP-Open-PDK (IHP GmbH, Apache License 2.0, commit e73adb4045731ddec21634146d536380057f6a26)
+   Source: https://github.com/IHP-GmbH/IHP-Open-PDK
+   - Unchanged files (release r1):
+       digital/third_party/ihp-sg13g2/sg13g2_stdcell.v
+       digital/third_party/ihp-sg13g2/sg13g2_udp.v
+       digital/third_party/ihp-sg13g2/sg13g2.map
+   - Merged standard-cell layouts (GDSII) and cell names in netlists/reports:
+       digital/results/orfs-runs/*/results/*/*/base/6_final.gds.gz
+       r2/digital/results/ntt31-bfly-pipe-ihp-r1/6_final.gds.gz
+       r2/digital/results/tmac4x4-ihp-sg13g2-r2/6_final.gds.gz
+   - Behavioral functional cell models derived from IHP SG13G2 Liberty timing tables
+     (sg13g2_stdcell_typ_1p20V_25C.lib) for formal equivalence and gate-level simulation:
+       r2/digital/formal/sg13g2_behav.v
 
-Luxtelligence lxt_pdk_gf, MIT License, commit d16db6a4882657feb1ce696c16c604ff6cb7ccfa
-(https://github.com/Luxtelligence/lxt_pdk_gf); the licence text is
-optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/LICENSE
-  optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/lnoi400/layers.yaml            unchanged
-  optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/lnoi400/tech.py                unchanged
-  optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/lnoi400/data/mmi_2x2_optimized_1550.json  unchanged
-  optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/gds_ref/lnoi400/*.gds          unchanged
-  The process-kit cells (chip frame, multimode interferometer, phase shifter, grating coupler) placed in the
-  optical layouts.
+2. OpenROAD-flow-scripts IHP SG13G2 KLayout Python LVS deck (Copyright 2024 IHP PDK Authors, Apache License 2.0)
+   Source: https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts
+   Path in container image docker.io/openroad/orfs@sha256:d2a795471b95afc3e967874255d5e2c5d8b1605161a64e5c92e35cb8ba419071:
+     flow/platforms/ihp-sg13g2/lvs/sg13g2_lvs.py (original sha256 bcd567c7496de92d3feb0afccea931e009f077d343db22c67305eb21551df639)
+   - Modified copy (Apache License 2.0, Section 4(b) notice at top of file; 6 lines of LVS logic added on 2026-12-25
+     to perform a second deck.align() + simplify() pass for router-placed antenna diodes):
+       r2/digital/lvs/sg13g2_lvs_realign.py  (sha256 615360c7fdde70a97c16c81cfbdf4c0b5c90725427c20ca5a842ac8f6a0db688)
+   - Unified diffs quoting context lines from the upstream deck:
+       digital/results/lvs-realign/prep/realign.diff
+       r2/digital/lvs/sg13g2_lvs_realign.diff
 
-digital/results/lvs-realign/prep/realign.diff quotes, as diff context, six lines (one of them blank) of the
-IHP SG13G2 LVS deck that OpenROAD-flow-scripts ships at flow/platforms/ihp-sg13g2/lvs/sg13g2_lvs.py
-(Copyright 2024 IHP PDK Authors, Apache License 2.0).
+3. SkyWater SKY130 PDK — sky130_fd_sc_hd standard cell library (Copyright 2020 The SkyWater PDK Authors, Apache License 2.0)
+   Source: https://github.com/google/skywater-pdk (as shipped in OpenROAD-flow-scripts container image
+   docker.io/openroad/orfs@sha256:d2a795471b95afc3e967874255d5e2c5d8b1605161a64e5c92e35cb8ba419071 under
+   flow/platforms/sky130hd/: sky130_fd_sc_hd.gds sha256 15240e34c50e42419336c0f3f498aaeac1e1e403c62134c0eee088225b69dc13,
+   sky130hd.cdl sha256 7fe13f045cdab9574e977a7c7cb02c3a4fb3f1db39cbd6ff11047fc8e0542107,
+   sky130_fd_sc_hd__tt_025C_1v80.lib sha256 ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9)
+   - Included material: standard-cell layouts merged by the flow into the SKY130HD layout, standard-cell names in
+     the synthesized/routed netlists and CDL, and Liberty-derived behavioral functional models:
+       r2/digital/results/tmac4x4-sky130hd-r1/6_final.gds.gz
+       r2/digital/results/tmac4x4-sky130hd-r1/1_2_yosys.v
+       r2/digital/results/tmac4x4-sky130hd-r1/6_final.v
+       r2/digital/results/tmac4x4-sky130hd-r1/6_final.cdl
+       r2/digital/formal/sky130hd_behav.v
+
+4. Luxtelligence lxt_pdk_gf (MIT License, commit d16db6a4882657feb1ce696c16c604ff6cb7ccfa)
+   Source: https://github.com/Luxtelligence/lxt_pdk_gf
+   Licence text: optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/LICENSE
+   - Unchanged files:
+       optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/lnoi400/layers.yaml
+       optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/lnoi400/tech.py
+       optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/lnoi400/data/mmi_2x2_optimized_1550.json
+       optical/upstream/tensor-light-geometry/exp05/refs/lxt_pdk_gf/gds_ref/lnoi400/*.gds
+   - Process-kit cells (chip frame, multimode interferometer, phase shifter, grating coupler) placed in the
+     optical layouts:
+       optical/gds/LNOI400_TLG_TargetD2_Chiplet_M16_r2.gds
+       optical/gds/LNOI400_TLG_TargetD2_Chiplet_M16_r3.gds
+       optical/upstream/tensor-light-geometry/exp09/LNOI400_TLG_TargetD2_Chiplet_M16.gds
+       r2/optical/target-d3/LNOI400_TLG_TargetD3_ZeroSkew_M16_empyB.gds
 
 Tools used but not included
 ---------------------------
 
-OpenROAD-flow-scripts and OpenROAD (BSD 3-Clause), Yosys (ISC), KLayout (GPL-3.0), Icarus Verilog (GPL-2.0),
-EMpy (MIT), SciPy and NumPy (BSD 3-Clause). VERSIONS.md lists the versions used.
+OpenROAD-flow-scripts and OpenROAD (BSD 3-Clause), Yosys (ISC), Kepler Formal (Apache License 2.0),
+KLayout (GPL-3.0), Icarus Verilog (GPL-2.0), Z3 Theorem Prover (MIT), EMpy (MIT), SciPy and NumPy (BSD 3-Clause).
+See VERSIONS.md (release r1) and r2/VERSIONS.md (release r2).

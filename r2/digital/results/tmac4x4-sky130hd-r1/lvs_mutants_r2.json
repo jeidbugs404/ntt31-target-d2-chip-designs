@@ -1,0 +1,22 @@
+{
+  "nickname": "tmac4x4_sky130hd",
+  "platform": "sky130hd",
+  "planted_gate_swap": {
+    "swap": "sky130_fd_sc_hd__nand2_1->sky130_fd_sc_hd__nor2_1",
+    "rc": 0,
+    "match": false,
+    "mismatch_seen": true,
+    "seconds": 393.62
+  },
+  "planted_gds_m2_open": {
+    "edit": {
+      "layer": "69/20",
+      "candidates": 4749,
+      "erased_bbox_dbu": "(241200,85440;241340,96460)"
+    },
+    "rc": 0,
+    "match": false,
+    "mismatch_seen": true,
+    "seconds": 359.67
+  }
+}

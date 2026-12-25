@@ -1,0 +1,137 @@
+{
+  "orfs": {
+    "platform": "ihp-sg13g2",
+    "nickname": "ntt31_bfly_pipe_koalabear_s1",
+    "clk_period_ns": 5.0,
+    "finish_json": {
+      "finish__design__instance__count__stdcell": 13588,
+      "finish__design__instance__area__stdcell": 163795,
+      "finish__design__core__area": 399057,
+      "finish__design__die__area": 446024,
+      "finish__design__instance__utilization": 0.410455,
+      "finish__timing__setup__ws": 0.22531,
+      "finish__timing__setup__tns": 0,
+      "finish__timing__drv__hold_violation_count": 0,
+      "finish__timing__drv__setup_violation_count": 0,
+      "finish__power__total": 0.0164882
+    },
+    "critical_path_ns": 4.7747,
+    "fmax_mhz": 209.44,
+    "wirelength_um": 325013,
+    "drc_openroad_route": 0,
+    "klayout_drc_items": 5,
+    "klayout_drc_geometric_items": 0,
+    "klayout_drc_categories": {
+      "M2.j/k": 1,
+      "M3.j/k": 1,
+      "M4.j/k": 1,
+      "M2Fil.h/k": 1,
+      "M3Fil.h/k": 1
+    },
+    "klayout_drc_sha256": "8517a08d6dd4a5ecf6d1e2bee30c6600255476026c20353f639ba76ae871d028",
+    "inflow_lvs_match": true,
+    "inflow_lec": {
+      "6_final_lec_check.log": {
+        "pos": [
+          2216,
+          2216
+        ],
+        "identical": true,
+        "vacuous": false
+      },
+      "4_rsz_lec_check.log": {
+        "pos": [
+          2216,
+          2216
+        ],
+        "identical": true,
+        "vacuous": false
+      }
+    },
+    "sha256_1_2_yosys.v": "b0c95e22cef436a0b246ab29f65f3c579588717a282c5a70e7a1976980b1b003",
+    "bytes_1_2_yosys.v": 1528639,
+    "sha256_6_final.v": "3eff74f47a72700c9dbb2e4e3606067d5e3c7941093266269234e7f404ffd069",
+    "bytes_6_final.v": 1291497,
+    "sha256_6_final.gds": "d473b9829e3c27bd58cbc14c72809361dbf1b2e081cc3c7901ef617ae0eb7228",
+    "bytes_6_final.gds": 16404766,
+    "sha256_6_final.cdl": "03ec93a583c8223a87d6fbab2dd2d4a982bbd00ae14760ece5040a5aefa8d61d",
+    "bytes_6_final.cdl": 1791018
+  },
+  "kepler_formal": {
+    "clean": {
+      "rc": 0,
+      "seconds": 1.79,
+      "pos": [
+        2216,
+        2216
+      ],
+      "identical": true,
+      "different": false,
+      "vacuous": false
+    },
+    "mutants": {
+      "buf2inv": {
+        "rc": 0,
+        "seconds": 1.76,
+        "pos": [
+          2216,
+          2216
+        ],
+        "identical": false,
+        "different": true,
+        "vacuous": false
+      },
+      "dffswap": {
+        "rc": 0,
+        "seconds": 2.31,
+        "pos": [
+          2216,
+          2216
+        ],
+        "identical": false,
+        "different": true,
+        "vacuous": false
+      }
+    }
+  },
+  "abc_dsec": {
+    "synth_vs_final": {
+      "status": "EQUIV_DSEC",
+      "seconds": 15.393
+    },
+    "mutants": {
+      "buf2inv": {
+        "status": "NON_EQUIV_BMC3",
+        "seconds": 0.314
+      },
+      "dffswap": {
+        "status": "NON_EQUIV_BMC3",
+        "seconds": 0.748
+      },
+      "nand2nor": {
+        "status": "NON_EQUIV_BMC3",
+        "seconds": 2.464
+      }
+    }
+  },
+  "gate_level_sim": {
+    "clean": {
+      "rc": 0,
+      "tail": "RESULT PASS vectors=4096 mismatches=0 latency=6 ii=1"
+    },
+    "mutants": {
+      "buf2inv": {
+        "rc": 1,
+        "tail": "RESULT FAIL vectors=4096 mismatches=4097 latency=6 ii=1"
+      },
+      "dffswap": {
+        "rc": 1,
+        "tail": "RESULT FAIL vectors=4096 mismatches=2001 latency=6 ii=1"
+      },
+      "damaged_vector": {
+        "rc": 1,
+        "tail": "RESULT FAIL vectors=4096 mismatches=1 latency=6 ii=1"
+      }
+    }
+  }
+}

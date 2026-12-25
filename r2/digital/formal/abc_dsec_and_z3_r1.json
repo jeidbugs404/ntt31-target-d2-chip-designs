@@ -1,0 +1,182 @@
+{
+  "abc_dsec": {
+    "mont_mul_top-koalabear-s1-r1": {
+      "clean": {
+        "rc": 0,
+        "seconds": 10.232,
+        "equivalent": true,
+        "not_equivalent": false,
+        "method": "dsec"
+      },
+      "mutants": {
+        "buf2inv": {
+          "rc": 0,
+          "seconds": 0.152,
+          "equivalent": false,
+          "not_equivalent": true,
+          "method": "bmc3",
+          "detail": "Output 0 of miter \"/tmp/<run>/mont_mul_top-koalabear-s1-r1_synth_/tmp/<run>/mont_mul_top-koalabear-s1-r1_m1_miter\" was asserted in frame 2. Time =     0.10 sec"
+        },
+        "dffswap": {
+          "rc": 0,
+          "seconds": 0.153,
+          "equivalent": false,
+          "not_equivalent": true,
+          "method": "bmc3",
+          "detail": "Output 0 of miter \"/tmp/<run>/mont_mul_top-koalabear-s1-r1_synth_/tmp/<run>/mont_mul_top-koalabear-s1-r1_m2_miter\" was asserted in frame 2. Time =     0.10 sec"
+        },
+        "nand2nor_internal": {
+          "rc": 0,
+          "seconds": 0.584,
+          "equivalent": false,
+          "not_equivalent": true,
+          "method": "bmc3",
+          "detail": "Output 0 of miter \"/tmp/<run>/mont_mul_top-koalabear-s1-r1_synth_/tmp/<run>/mont_mul_top-koalabear-s1-r1_m3_miter\" was asserted in frame 2. Time =     0.53 sec"
+        }
+      }
+    },
+    "ntt_bfly_top-koalabear-s1-r1": {
+      "clean": {
+        "rc": 0,
+        "seconds": 10.165,
+        "equivalent": true,
+        "not_equivalent": false,
+        "method": "dsec"
+      },
+      "mutants": {
+        "buf2inv": {
+          "rc": 0,
+          "seconds": 0.176,
+          "equivalent": false,
+          "not_equivalent": true,
+          "method": "bmc3",
+          "detail": "Output 0 of miter \"/tmp/<run>/ntt_bfly_top-koalabear-s1-r1_synth_/tmp/<run>/ntt_bfly_top-koalabear-s1-r1_m1_miter\" was asserted in frame 2. Time =     0.11 sec"
+        },
+        "dffswap": {
+          "rc": 0,
+          "seconds": 0.381,
+          "equivalent": false,
+          "not_equivalent": true,
+          "method": "bmc3",
+          "detail": "Output 0 of miter \"/tmp/<run>/ntt_bfly_top-koalabear-s1-r1_synth_/tmp/<run>/ntt_bfly_top-koalabear-s1-r1_m2_miter\" was asserted in frame 2. Time =     0.32 sec"
+        },
+        "nand2nor_internal": {
+          "rc": 0,
+          "seconds": 0.227,
+          "equivalent": false,
+          "not_equivalent": true,
+          "method": "bmc3",
+          "detail": "Output 0 of miter \"/tmp/<run>/ntt_bfly_top-koalabear-s1-r1_synth_/tmp/<run>/ntt_bfly_top-koalabear-s1-r1_m3_miter\" was asserted in frame 2. Time =     0.16 sec"
+        }
+      }
+    },
+    "mont_mul_top-babybear-s1-r1": {
+      "clean": {
+        "rc": 0,
+        "seconds": 10.134,
+        "equivalent": true,
+        "not_equivalent": false,
+        "method": "dsec"
+      },
+      "mutants": {
+        "buf2inv": {
+          "rc": 0,
+          "seconds": 0.241,
+          "equivalent": false,
+          "not_equivalent": true,
+          "method": "bmc3",
+          "detail": "Output 0 of miter \"/tmp/<run>/mont_mul_top-babybear-s1-r1_synth_/tmp/<run>/mont_mul_top-babybear-s1-r1_m1_miter\" was asserted in frame 2. Time =     0.17 sec"
+        },
+        "dffswap": {
+          "rc": 0,
+          "seconds": 0.159,
+          "equivalent": false,
+          "not_equivalent": true,
+          "method": "bmc3",
+          "detail": "Output 0 of miter \"/tmp/<run>/mont_mul_top-babybear-s1-r1_synth_/tmp/<run>/mont_mul_top-babybear-s1-r1_m2_miter\" was asserted in frame 2. Time =     0.11 sec"
+        },
+        "nand2nor_internal": {
+          "rc": 0,
+          "seconds": 0.164,
+          "equivalent": false,
+          "not_equivalent": true,
+          "method": "bmc3",
+          "detail": "Output 0 of miter \"/tmp/<run>/mont_mul_top-babybear-s1-r1_synth_/tmp/<run>/mont_mul_top-babybear-s1-r1_m3_miter\" was asserted in frame 2. Time =     0.11 sec"
+        }
+      }
+    },
+    "mont_mul_top-babybear-s0-r1": {
+      "clean": {
+        "rc": 0,
+        "seconds": 10.18,
+        "equivalent": true,
+        "not_equivalent": false,
+        "method": "dsec"
+      },
+      "mutants": {
+        "buf2inv": {
+          "rc": 0,
+          "seconds": 0.2,
+          "equivalent": false,
+          "not_equivalent": true,
+          "method": "bmc3",
+          "detail": "Output 0 of miter \"/tmp/<run>/mont_mul_top-babybear-s0-r1_synth_/tmp/<run>/mont_mul_top-babybear-s0-r1_m1_miter\" was asserted in frame 2. Time =     0.14 sec"
+        },
+        "dffswap": {
+          "rc": 0,
+          "seconds": 0.177,
+          "equivalent": false,
+          "not_equivalent": true,
+          "method": "bmc3",
+          "detail": "Output 0 of miter \"/tmp/<run>/mont_mul_top-babybear-s0-r1_synth_/tmp/<run>/mont_mul_top-babybear-s0-r1_m2_miter\" was asserted in frame 2. Time =     0.13 sec"
+        },
+        "nand2nor_internal": {
+          "rc": 0,
+          "seconds": 0.207,
+          "equivalent": false,
+          "not_equivalent": true,
+          "method": "bmc3",
+          "detail": "Output 0 of miter \"/tmp/<run>/mont_mul_top-babybear-s0-r1_synth_/tmp/<run>/mont_mul_top-babybear-s0-r1_m3_miter\" was asserted in frame 2. Time =     0.15 sec"
+        }
+      }
+    }
+  },
+  "z3_algebraic": {
+    "koalabear": {
+      "redc_proof": {
+        "result": "unsat",
+        "seconds": 11.304
+      },
+      "bfly_modarith_proof": {
+        "result": "unsat",
+        "seconds": 0.391
+      },
+      "planted_bug_wrong_K": {
+        "result": "sat",
+        "seconds": 0.056
+      },
+      "planted_bug_strict_gt": {
+        "result": "sat",
+        "seconds": 0.425
+      }
+    },
+    "babybear": {
+      "redc_proof": {
+        "result": "unsat",
+        "seconds": 0.288
+      },
+      "bfly_modarith_proof": {
+        "result": "unsat",
+        "seconds": 0.69
+      },
+      "planted_bug_wrong_K": {
+        "result": "sat",
+        "seconds": 0.066
+      },
+      "planted_bug_strict_gt": {
+        "result": "sat",
+        "seconds": 0.394
+      }
+    }
+  }
+}

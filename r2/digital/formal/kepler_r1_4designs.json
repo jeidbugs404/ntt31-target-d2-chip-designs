@@ -1,0 +1,202 @@
+{
+  "mont_mul_top-koalabear-s1-r1": {
+    "clean": {
+      "label": "mont_mul_top-koalabear-s1-r1_clean",
+      "rc": 0,
+      "seconds": 3.06,
+      "pos": [
+        310,
+        310
+      ],
+      "identical": true,
+      "different": false,
+      "vacuous": false
+    },
+    "mut_buf2inv": {
+      "label": "mont_mul_top-koalabear-s1-r1_mut_buf2inv",
+      "rc": 0,
+      "seconds": 3.85,
+      "pos": [
+        310,
+        310
+      ],
+      "identical": false,
+      "different": true,
+      "vacuous": false
+    },
+    "mut_dffswap": {
+      "label": "mont_mul_top-koalabear-s1-r1_mut_dffswap",
+      "rc": 0,
+      "seconds": 3.59,
+      "pos": [
+        310,
+        310
+      ],
+      "identical": false,
+      "different": true,
+      "vacuous": false
+    },
+    "mut_tieflip": {
+      "label": "mont_mul_top-koalabear-s1-r1_mut_tieflip",
+      "rc": 0,
+      "seconds": 3.43,
+      "pos": [
+        310,
+        310
+      ],
+      "identical": false,
+      "different": true,
+      "vacuous": false
+    }
+  },
+  "ntt_bfly_top-koalabear-s1-r1": {
+    "clean": {
+      "label": "ntt_bfly_top-koalabear-s1-r1_clean",
+      "rc": 0,
+      "seconds": 6.87,
+      "pos": [
+        530,
+        530
+      ],
+      "identical": true,
+      "different": false,
+      "vacuous": false
+    },
+    "mut_buf2inv": {
+      "label": "ntt_bfly_top-koalabear-s1-r1_mut_buf2inv",
+      "rc": 0,
+      "seconds": 7.18,
+      "pos": [
+        530,
+        530
+      ],
+      "identical": false,
+      "different": true,
+      "vacuous": false
+    },
+    "mut_dffswap": {
+      "label": "ntt_bfly_top-koalabear-s1-r1_mut_dffswap",
+      "rc": 0,
+      "seconds": 7.39,
+      "pos": [
+        530,
+        530
+      ],
+      "identical": false,
+      "different": true,
+      "vacuous": false
+    },
+    "mut_tieflip": {
+      "label": "ntt_bfly_top-koalabear-s1-r1_mut_tieflip",
+      "rc": 0,
+      "seconds": 6.85,
+      "pos": [
+        530,
+        530
+      ],
+      "identical": false,
+      "different": true,
+      "vacuous": false
+    }
+  },
+  "mont_mul_top-babybear-s1-r1": {
+    "clean": {
+      "label": "mont_mul_top-babybear-s1-r1_clean",
+      "rc": 0,
+      "seconds": 2.94,
+      "pos": [
+        310,
+        310
+      ],
+      "identical": true,
+      "different": false,
+      "vacuous": false
+    },
+    "mut_buf2inv": {
+      "label": "mont_mul_top-babybear-s1-r1_mut_buf2inv",
+      "rc": 0,
+      "seconds": 2.88,
+      "pos": [
+        310,
+        310
+      ],
+      "identical": false,
+      "different": true,
+      "vacuous": false
+    },
+    "mut_dffswap": {
+      "label": "mont_mul_top-babybear-s1-r1_mut_dffswap",
+      "rc": 0,
+      "seconds": 2.8,
+      "pos": [
+        310,
+        310
+      ],
+      "identical": false,
+      "different": true,
+      "vacuous": false
+    },
+    "mut_tieflip": {
+      "label": "mont_mul_top-babybear-s1-r1_mut_tieflip",
+      "rc": 0,
+      "seconds": 2.9,
+      "pos": [
+        310,
+        310
+      ],
+      "identical": false,
+      "different": true,
+      "vacuous": false
+    }
+  },
+  "mont_mul_top-babybear-s0-r1": {
+    "clean": {
+      "label": "mont_mul_top-babybear-s0-r1_clean",
+      "rc": 0,
+      "seconds": 6.34,
+      "pos": [
+        310,
+        310
+      ],
+      "identical": true,
+      "different": false,
+      "vacuous": false
+    },
+    "mut_buf2inv": {
+      "label": "mont_mul_top-babybear-s0-r1_mut_buf2inv",
+      "rc": 0,
+      "seconds": 6.86,
+      "pos": [
+        310,
+        310
+      ],
+      "identical": false,
+      "different": true,
+      "vacuous": false
+    },
+    "mut_dffswap": {
+      "label": "mont_mul_top-babybear-s0-r1_mut_dffswap",
+      "rc": 0,
+      "seconds": 6.91,
+      "pos": [
+        310,
+        310
+      ],
+      "identical": false,
+      "different": true,
+      "vacuous": false
+    },
+    "mut_tieflip": {
+      "label": "mont_mul_top-babybear-s0-r1_mut_tieflip",
+      "rc": 0,
+      "seconds": 7.44,
+      "pos": [
+        310,
+        310
+      ],
+      "identical": false,
+      "different": true,
+      "vacuous": false
+    }
+  }
+}

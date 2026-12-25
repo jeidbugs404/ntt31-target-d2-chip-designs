@@ -1,0 +1,210 @@
+{
+  "solver": "fv3x3_mode_solver.py (4-component J-Hermitian staggered-Yee full 3x3 tensor)",
+  "meshes": {
+    "graded_40nm": {
+      "nx": 79,
+      "ny": 35,
+      "h_core_um": 0.04,
+      "x_um": [
+        -5.0,
+        5.0
+      ],
+      "y_um": [
+        -1.8,
+        2.0
+      ]
+    },
+    "graded_30nm": {
+      "nx": 98,
+      "ny": 43,
+      "h_core_um": 0.03,
+      "x_um": [
+        -5.0,
+        5.0
+      ],
+      "y_um": [
+        -1.8,
+        2.0
+      ]
+    },
+    "graded_25nm": {
+      "nx": 137,
+      "ny": 58,
+      "h_core_um": 0.025,
+      "x_um": [
+        -5.0,
+        5.0
+      ],
+      "y_um": [
+        -1.8,
+        2.0
+      ]
+    },
+    "graded_12p5nm": {
+      "nx": 233,
+      "ny": 90,
+      "h_core_um": 0.0125,
+      "x_um": [
+        -5.0,
+        5.0
+      ],
+      "y_um": [
+        -1.8,
+        2.0
+      ]
+    }
+  },
+  "orientations_graded_25nm": {
+    "0deg": {
+      "ng": 2.2178,
+      "per_wl": {
+        "1.52": {
+          "neff": 1.803198,
+          "neff_imag": 0.0,
+          "fracEx": 0.99642,
+          "seconds": 1.03,
+          "formulation": "2comp_PQ"
+        },
+        "1.55": {
+          "neff": 1.794962,
+          "neff_imag": 0.0,
+          "fracEx": 0.99637,
+          "seconds": 0.97,
+          "formulation": "2comp_PQ"
+        },
+        "1.58": {
+          "neff": 1.78683,
+          "neff_imag": 0.0,
+          "fracEx": 0.99632,
+          "seconds": 0.76,
+          "formulation": "2comp_PQ"
+        }
+      }
+    },
+    "45deg_diag_only": {
+      "ng": 2.26711,
+      "per_wl": {
+        "1.52": {
+          "neff": 1.832952,
+          "neff_imag": 0.0,
+          "fracEx": 0.9962,
+          "seconds": 0.97,
+          "formulation": "2comp_PQ"
+        },
+        "1.55": {
+          "neff": 1.824331,
+          "neff_imag": 0.0,
+          "fracEx": 0.99612,
+          "seconds": 1.03,
+          "formulation": "2comp_PQ"
+        },
+        "1.58": {
+          "neff": 1.815812,
+          "neff_imag": 0.0,
+          "fracEx": 0.99605,
+          "seconds": 0.85,
+          "formulation": "2comp_PQ"
+        }
+      }
+    },
+    "90deg": {
+      "ng": 2.31538,
+      "per_wl": {
+        "1.52": {
+          "neff": 1.862543,
+          "neff_imag": 0.0,
+          "fracEx": 0.99578,
+          "seconds": 0.96,
+          "formulation": "2comp_PQ"
+        },
+        "1.55": {
+          "neff": 1.853555,
+          "neff_imag": 0.0,
+          "fracEx": 0.99568,
+          "seconds": 1.09,
+          "formulation": "2comp_PQ"
+        },
+        "1.58": {
+          "neff": 1.844666,
+          "neff_imag": 0.0,
+          "fracEx": 0.99557,
+          "seconds": 0.92,
+          "formulation": "2comp_PQ"
+        }
+      }
+    }
+  },
+  "orientations_graded_12p5nm": {
+    "0deg_subpix4": {
+      "neff": 1.795159,
+      "fracEx": 0.99633,
+      "seconds": 4.32
+    },
+    "90deg_subpix4": {
+      "neff": 1.85376,
+      "fracEx": 0.99568,
+      "seconds": 4.11
+    },
+    "45deg_diag_subpix4": {
+      "neff": 1.824533,
+      "fracEx": 0.9961,
+      "seconds": 4.42
+    }
+  },
+  "full3x3_45deg_study": {
+    "graded_40nm": {
+      "ng": 2.26531,
+      "per_wl": {
+        "1.52": {
+          "n0_40nm": 1.799877,
+          "n90_40nm": 1.859037,
+          "n45_full3x3": 1.82991,
+          "n45_diag_only": 1.829532,
+          "n45_index_ellipse": 1.82874,
+          "delta_full3x3_minus_diag": 0.000378,
+          "delta_full3x3_minus_ellipse": 0.00117,
+          "fracEx_full3x3": 0.99558,
+          "seconds_full3x3": 25.05
+        },
+        "1.55": {
+          "n0_40nm": 1.791623,
+          "n90_40nm": 1.850021,
+          "n45_full3x3": 1.821263,
+          "n45_diag_only": 1.820888,
+          "n45_index_ellipse": 1.82012,
+          "delta_full3x3_minus_diag": 0.000376,
+          "delta_full3x3_minus_ellipse": 0.001144,
+          "fracEx_full3x3": 0.99551,
+          "seconds_full3x3": 27.19
+        },
+        "1.58": {
+          "n0_40nm": 1.783474,
+          "n90_40nm": 1.841109,
+          "n45_full3x3": 1.812721,
+          "n45_diag_only": 1.812348,
+          "n45_index_ellipse": 1.811604,
+          "delta_full3x3_minus_diag": 0.000373,
+          "delta_full3x3_minus_ellipse": 0.001116,
+          "fracEx_full3x3": 0.99544,
+          "seconds_full3x3": 22.42
+        }
+      }
+    },
+    "graded_30nm_1550": {
+      "n0": 1.792724,
+      "n90": 1.851184,
+      "n45_full3x3": 1.822396,
+      "n45_diag_only": 1.822022,
+      "n45_index_ellipse": 1.821251,
+      "delta_full3x3_minus_diag": 0.000374,
+      "delta_full3x3_minus_ellipse": 0.001145,
+      "seconds_full3x3": 64.7
+    }
+  },
+  "best_estimate_1550": {
+    "n0": 1.795159,
+    "n45_full3x3": 1.824907,
+    "n90": 1.85376,
+    "birefringence_n90_minus_n0": 0.058601
+  }
+}
