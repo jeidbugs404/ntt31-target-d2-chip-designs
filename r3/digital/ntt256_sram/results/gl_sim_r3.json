@@ -1,0 +1,35 @@
+{
+  "netlist": "orfs-runs/ntt256-sram-ihp-r2/results/ihp-sg13g2/ntt256_sram_ihp_sg13g2/base/6_final.v",
+  "netlist_sha256": "cea573ffad154da66d66f56555fbd477f33e333e09ef37744068d2b2e8030b88",
+  "clean": {
+    "compile_rc": 0,
+    "sim_rc": 0,
+    "seconds": 31.09,
+    "line": "digital/ntt256_sram/tb_ntt256_sram.v:90: $finish called at 74366000 (1ps)"
+  },
+  "mutants_killed": 3,
+  "mutants_total": 3,
+  "mutants": {
+    "buf2inv": {
+      "compile_rc": 0,
+      "sim_rc": 1,
+      "killed": true,
+      "seconds": 29.52,
+      "tail": "       Time: 74366000  Scope: tb_ntt256_sram"
+    },
+    "nand2nor": {
+      "compile_rc": 0,
+      "sim_rc": 1,
+      "killed": true,
+      "seconds": 44.95,
+      "tail": "       Time: 74366000  Scope: tb_ntt256_sram"
+    },
+    "sram0_wen_stuck0": {
+      "compile_rc": 0,
+      "sim_rc": 1,
+      "killed": true,
+      "seconds": 10.11,
+      "tail": "       Time: 74366000  Scope: tb_ntt256_sram"
+    }
+  }
+}

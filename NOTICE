@@ -1,4 +1,4 @@
-ntt31, Target-D2, and Release r2
+ntt31, Target-D2, Release r2, and Release r3
 Copyright 2026 The ntt31 and Target-D2 Authors
 
 Licensed under the Apache License, Version 2.0 (see LICENSE), except for the third-party material listed below,
@@ -61,9 +61,44 @@ Third-party material included in this repository
        optical/upstream/tensor-light-geometry/exp09/LNOI400_TLG_TargetD2_Chiplet_M16.gds
        r2/optical/target-d3/LNOI400_TLG_TargetD3_ZeroSkew_M16_empyB.gds
 
+5. Release r3 additional third-party PDK and modified LVS deck material
+   - IHP-Open-PDK hardened SRAM macro RM_IHPSG13_1P_256x64_c2_bm_bist (Apache License 2.0):
+       foundry GDS sha256 3e069a7f0011eef53f69f8f2015497b123837e4be7d3102a2f9412920e5989d4, typ Liberty sha256 d117d4d86a07afd2d5302740fef0f9d1a12277490c600e1f1f7ba4633ca6e50a,
+       unchanged Verilog wrapper sha256 20262f659479a070330efc277eaf4fd62e73a7f5b671a238d203f1e4344c20fa at
+       r3/digital/ntt256_sram/third_party/RM_IHPSG13_1P_256x64_c2_bm_bist.v;
+       macro GDS merged into r3/digital/ntt256_sram/results/6_final.gds.gz
+   - Modified IHP SG13G2 KLayout Python LVS deck (Apache License 2.0, Section 4(b) notice at top of file):
+       r3/digital/ntt256_sram/lvs/sg13g2_lvs_sram_bbox.py (sha256 7dd15986c164a144902cc78c892d8cabac3d88dbf938c051c6445945e956712d)
+       unified diff: r3/digital/ntt256_sram/lvs/sg13g2_lvs_sram_bbox.diff
+   - GlobalFoundries GF180MCU PDK — gf180mcu_fd_sc_mcu9t5v0 standard cell library
+     (Copyright 2022 GlobalFoundries PDK Authors, Apache License 2.0):
+       Source: https://github.com/google/gf180mcu-pdk (shipped in ORFS image; tt_025C_5v00.lib.gz sha256 75de8f18d2ecc8564a8ff73e48f1507cb184fd0915ba15f4ff72785cbeb243d2)
+       included in r3/digital/tmac4x4_4pdk/gf180_behav.v and r3/digital/tmac4x4_4pdk/results/tmac4x4_gf180_*
+   - ASAP7 7 nm predictive PDK — asap7sc7p5t RVT standard cell library (Copyright 2020 Lawrence T. Clark,
+     Vinay Vashishtha, or Arizona State University, BSD 3-Clause License):
+       Source: https://github.com/The-OpenROAD-Project/asap7 (shipped in ORFS image;
+       asap7sc7p5t_AO_RVT_TT_nldm_211120.lib.gz sha256 fe9f1c18e88ab129d63ad82adc256f3a85c7e38e47dabbe0a96749b41087dea1;
+       RVT GDS sha256 f43d5b33df635cf9e66cbca66b6bdd05364f824d8040cd21528b9e12808b9263)
+       Licence text: r3/LICENSES/ASAP7-BSD-3-Clause-LICENSE.txt
+       included in r3/digital/tmac4x4_4pdk/asap7_behav.v and r3/digital/tmac4x4_4pdk/results/tmac4x4_asap7_*
+   - OpenROAD-flow-scripts PDN script and SDC constraint templates
+     (Copyright (c) 2018-2023, The Regents of the University of California, BSD 3-Clause License;
+      IHP platform files under Apache License 2.0):
+       Source: https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts (shipped in ORFS image;
+       LICENSE_BUILD_RUN_SCRIPTS sha256 fae0db7a4c00c3125f037e5818e8cd0c8aa5c67fff2e8c558312068e9f2d1592)
+       Licence text: r3/LICENSES/ORFS-LICENSE_BUILD_RUN_SCRIPTS.txt
+       Modified PDN script derived from flow/platforms/ihp-sg13g2/pdn.tcl (sha256 23948fba518097ce45cbe202e97b6c7efcdc92c4d9fe811e847224c0a78be172;
+       modification header at top of file): r3/digital/ntt256_sram/orfs/pdn_sram.tcl
+       SDC constraint files following flow/designs/<platform>/gcd/constraint.sdc (releases r1, r2, and r3):
+         digital/orfs-ntt31/constraint.sdc, r2/digital/ntt31_pipe/orfs/constraint.sdc,
+         r2/digital/tmac4x4/orfs/constraint.sdc, r3/digital/ntt256_sram/orfs/constraint.sdc,
+         r3/digital/tmac4x4_4pdk/constraint_gf180.sdc, r3/digital/tmac4x4_4pdk/constraint_asap7.sdc
+   - Luxtelligence lxt_pdk_gf LNOI400 cells (MIT License) placed in:
+       r3/optical/target-d4/LNOI400_TLG_TargetD4_ActiveEO_M16.gds
+
 Tools used but not included
 ---------------------------
 
 OpenROAD-flow-scripts and OpenROAD (BSD 3-Clause), Yosys (ISC), Kepler Formal (Apache License 2.0),
 KLayout (GPL-3.0), Icarus Verilog (GPL-2.0), Z3 Theorem Prover (MIT), EMpy (MIT), SciPy and NumPy (BSD 3-Clause).
-See VERSIONS.md (release r1) and r2/VERSIONS.md (release r2).
+See VERSIONS.md (release r1), r2/VERSIONS.md (release r2), and r3/VERSIONS.md (release r3).

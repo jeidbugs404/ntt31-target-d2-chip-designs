@@ -1,0 +1,46 @@
+{
+  "design": "tmac4x4_top",
+  "platform": "asap7",
+  "netlist_path": "orfs-runs/tmac4x4-asap7-r1/results/asap7/tmac4x4_asap7/base/6_final.v",
+  "netlist_sha256": "50fd3b6b8ae946c725df2fb9c47939cc8e30dc5edb5522fbb6fd309dc1496089",
+  "behav_model_path": "digital/tmac4x4_4pdk/asap7_behav.v",
+  "behav_model_sha256": "ba0c9c7174eb7b9f804ff18f335807cb1a3bbb12bc5c549b9355fe109637371a",
+  "clean": {
+    "compile_rc": 0,
+    "sim_rc": 0,
+    "stdout_tail": "TB-TMAC4X4 PASS cycles=2137 mismatches=0",
+    "seconds": 59.67
+  },
+  "mutants": [
+    {
+      "name": "nand2_to_nor2",
+      "desc": "\\bNAND2x1_ASAP7_75t_R\\b -> NOR2x1_ASAP7_75t_R",
+      "killed": true,
+      "compile_rc": 0,
+      "sim_rc": 1,
+      "stdout_tail": "TB-TMAC4X4 FAIL cycles=2137 mismatches=1065",
+      "seconds": 69.12
+    },
+    {
+      "name": "and2_to_or2",
+      "desc": "\\bAND2x2_ASAP7_75t_R\\b -> OR2x2_ASAP7_75t_R",
+      "killed": true,
+      "compile_rc": 0,
+      "sim_rc": 1,
+      "stdout_tail": "TB-TMAC4X4 FAIL cycles=2137 mismatches=1065",
+      "seconds": 79.6
+    },
+    {
+      "name": "inv_to_buf",
+      "desc": "\\bINVx1_ASAP7_75t_R\\b -> BUFx2_ASAP7_75t_R",
+      "killed": true,
+      "compile_rc": 0,
+      "sim_rc": 1,
+      "stdout_tail": "TB-TMAC4X4 FAIL cycles=2137 mismatches=2035",
+      "seconds": 67.44
+    }
+  ],
+  "mutants_killed": "3/3",
+  "verdict": "PASS",
+  "total_seconds": 276.08
+}

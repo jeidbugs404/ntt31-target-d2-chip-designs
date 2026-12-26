@@ -1,3 +1,5 @@
+// Source: IHP-Open-PDK (https://github.com/IHP-GmbH/IHP-Open-PDK, Apache-2.0)
+// Derived from sg13g2_stdcell_typ_1p20V_25C.lib via r2/digital/formal/lib_to_behav.py.
 // Auto-generated behavioral Verilog cell models from Liberty for Yosys formal equivalence.
 `default_nettype none
 module sg13g2_a21o_1 (X, A1, A2, B1);

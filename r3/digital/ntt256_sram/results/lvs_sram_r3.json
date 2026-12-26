@@ -1,0 +1,71 @@
+{
+  "design": "ntt256_sram_top",
+  "platform": "ihp-sg13g2",
+  "deck_path": "digital/ntt256_sram/sg13g2_lvs_sram_bbox.py",
+  "deck_sha256": "662e32a6d58114a6859da687593b81657fb14c5b11187ad79e36388efc8af56a",
+  "final_gds_path": "orfs-runs/ntt256-sram-ihp-r3/results/ihp-sg13g2/ntt256_sram_ihp_sg13g2/base/6_final.gds",
+  "final_gds_sha256": "1254fd9827b7e62928d1d26b07252c9d750e75db8c11c2b44001d128180079a1",
+  "foundry_sram_gds_path": "OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/gds/RM_IHPSG13_1P_256x64_c2_bm_bist.gds",
+  "foundry_sram_gds_sha256": "3e069a7f0011eef53f69f8f2015497b123837e4be7d3102a2f9412920e5989d4",
+  "bbox_cdl_path": "orfs-runs/ntt256-sram-ihp-r3/objects/ihp-sg13g2/ntt256_sram_ihp_sg13g2/base/6_final_sram_bbox.cdl",
+  "bbox_cdl_sha256": "b07634fe505a3cfb06b4e19a8dd2b24905881c1d0ba40c43613714a5214ca926",
+  "lvsdb_path": "orfs-runs/ntt256-sram-ihp-r3/results/ihp-sg13g2/ntt256_sram_ihp_sg13g2/base/6_lvs_sram_bbox.lvsdb",
+  "lvsdb_bytes": 43238246,
+  "lvsdb_sha256": "51e1230c0cf98beef9bdcf656e560c54735051b1de673b0db5a3aae30a0dad61",
+  "sram_gds_xor": {
+    "cell": "RM_IHPSG13_1P_256x64_c2_bm_bist",
+    "dbu_um": 0.001,
+    "layers_checked": 44,
+    "layers_nonempty": 27,
+    "diffs": {},
+    "exact_match": true,
+    "planted_xor_control": {
+      "layer": "1/0",
+      "planted_area_dbu2": 10000.0,
+      "detected_polygons": 1,
+      "detected_area_dbu2": 10000,
+      "killed": true
+    },
+    "seconds": 62.66
+  },
+  "clean_lvs": {
+    "match": true,
+    "lvs_seconds": 7.26,
+    "write_lvsdb_seconds": 0.0
+  },
+  "positive_control_recheck": {
+    "match": true,
+    "tagged_sram_pins": 347,
+    "floating_sch_only_pins": [
+      "A_DOUT<31>",
+      "A_DOUT<63>"
+    ],
+    "seconds": 37.78
+  },
+  "planted_controls": [
+    {
+      "name": "gate_swap",
+      "desc": "1x X-instance sg13g2_nand2_1 -> sg13g2_nor2_1 (X_13617_)",
+      "match": false,
+      "killed": true,
+      "seconds": 33.38
+    },
+    {
+      "name": "sram0_wen_ren_swap",
+      "desc": "swap b0_ren <-> b0_wen on Xu_sram_bank0 (RM_IHPSG13_1P_256x64_c2_bm_bist)",
+      "match": false,
+      "killed": true,
+      "seconds": 36.27
+    },
+    {
+      "name": "sram1_addr01_swap",
+      "desc": "swap b1_addr[1] <-> b1_addr[0] on Xu_sram_bank1 (RM_IHPSG13_1P_256x64_c2_bm_bist)",
+      "match": false,
+      "killed": true,
+      "seconds": 38.02
+    }
+  ],
+  "mutants_killed": "3/3",
+  "verdict": "PASS",
+  "total_seconds": 218.38
+}

@@ -1,0 +1,83 @@
+--- sg13g2_lvs.py
++++ sg13g2_lvs_sram_bbox.py
+@@ -1,3 +1,9 @@
++# MODIFICATION NOTICE (Apache License 2.0, Section 4(b)):
++# Modified 2026-12-26 from upstream OpenROAD-flow-scripts flow/platforms/ihp-sg13g2/lvs/sg13g2_lvs.py
++# to: (1) perform a second deck.align() + simplify() pass after initial simplification for router-placed
++# antenna diodes; (2) apply pin-exact per-pin DeviceClassDiode identity tags on XOR-verified foundry
++# RM_IHPSG13_1P_256x64_c2_bm_bist SRAM macros so KLayout strictly checks 1-to-1 macro pin wiring.
++# Exact unified diff: sg13g2_lvs_sram_bbox.diff
+ # ==========================================================================
+ # Copyright 2024 IHP PDK Authors
+ #
+@@ -4593,6 +4599,57 @@
+ 
+     # === Aligns the extracted netlist vs. the schematic ===
+     deck.info("Starting SG13G2 LVS Alignment")
++    nl_lay = deck.netlist()
++    nl_sch = deck.schematic
++    for cname in ("RM_IHPSG13_1P_256x64_c2_bm_bist",):
++        c_lay = nl_lay.circuit_by_name(cname)
++        c_sch = nl_sch.circuit_by_name(cname)
++        if c_lay is not None and c_sch is not None:
++            # Blank internal foundry bitcell array (verified 0-diff by 44-layer GDS XOR),
++            # then attach a unique per-pin DeviceClassDiode identity tag to every shared
++            # named pin so KLayout NetlistComparer strictly checks 1-to-1 pin wiring
++            # (plain blank() would otherwise treat all macro pins as symmetric).
++            c_lay.blank()
++            c_sch.blank()
++            pa = {p.name().upper(): p for p in c_lay.each_pin()}
++            pb = {p.name().upper(): p for p in c_sch.each_pin()}
++            shared = sorted(set(pa) & set(pb))
++            extra_lay = sorted(set(pa) - set(pb))
++            extra_sch = sorted(set(pb) - set(pa))
++            if extra_lay:
++                raise RuntimeError(f"r3: layout SRAM pins absent from schematic: {extra_lay}")
++            top_sch = nl_sch.circuit_by_name(deck.top_cell)
++            if top_sch is not None:
++                for sc in top_sch.each_subcircuit():
++                    if sc.circuit_ref().name.upper() == cname.upper():
++                        for pname in extra_sch:
++                            n = sc.net_for_pin(pb[pname].id())
++                            if n is not None and not (n.pin_count() == 0 and n.terminal_count() == 0 and n.subcircuit_pin_count() <= 1):
++                                raise RuntimeError(f"r3: schematic SRAM pin {pname} on {sc.name} is driven but absent in layout")
++            anch_a = c_lay.create_net("__SRAM_ANCHOR__")
++            anch_b = c_sch.create_net("__SRAM_ANCHOR__")
++            for idx, pname in enumerate(shared):
++                dname = f"SRAM_PIN_{idx:03d}_{pname}"
++                dca = _keep_alive(db.DeviceClassDiode())
++                dca.name = dname
++                dcb = _keep_alive(db.DeviceClassDiode())
++                dcb.name = dname
++                nl_lay.add(dca)
++                nl_sch.add(dcb)
++                na = c_lay.create_net(f"__P_{pname}")
++                nb = c_sch.create_net(f"__P_{pname}")
++                c_lay.connect_pin(pa[pname].id(), na)
++                c_sch.connect_pin(pb[pname].id(), nb)
++                da = c_lay.create_device(dca, f"D{idx}")
++                da.connect_terminal("A", na)
++                da.connect_terminal("C", anch_a)
++                dbv = c_sch.create_device(dcb, f"D{idx}")
++                dbv.connect_terminal("A", nb)
++                dbv.connect_terminal("C", anch_b)
++            deck.info(
++                f"r3: pin-exact blackbox on XOR-verified foundry SRAM {cname}: "
++                f"tagged_shared_pins={len(shared)}, floating_sch_only={extra_sch}"
++            )
+     deck.align()
+ 
+     netlist = deck.netlist()
+@@ -4604,6 +4661,12 @@
+     if SIMPLIFY:
+         netlist.simplify()
+         schematic.simplify()
++    # flow-r2: align again after simplification, then simplify again (handles router-inserted antenna diodes).
++    deck.info("flow-r2: second alignment after simplification")
++    deck.align()
++    if SIMPLIFY:
++        netlist.simplify()
++        schematic.simplify()
+ 
+     # TOP_LVL_PINS
+     if TOP_LVL_PINS:

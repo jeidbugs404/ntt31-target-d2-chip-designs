@@ -1,0 +1,64 @@
+{
+  "platform": "gf180",
+  "nickname": "tmac4x4_gf180",
+  "stdcell_count": 8968,
+  "macro_count": 0,
+  "stdcell_area_um2": 400324,
+  "macro_area_um2": 0,
+  "die_area_um2": 1067560.0,
+  "die_area_mm2": 1.06756,
+  "wirelength_um": 384435,
+  "clk_period_ns": 25.0,
+  "setup_ws_ns": 6.3158,
+  "hold_ws_ns": 0.8629,
+  "fmax_mhz": 53.52,
+  "total_power_mW": 54.1,
+  "leakage_power_uW": 0.0,
+  "sta_setup_slack_raw": 6.3158,
+  "sta_hold_slack_raw": 0.8629,
+  "pdnsim_ir_drop": {
+    "VDD": {
+      "supply_V": 5.0,
+      "worst_ir_drop_mV": 0.214,
+      "avg_ir_drop_mV": 0.0315,
+      "pct_drop": 0.0,
+      "total_power_mW": 54.1
+    },
+    "VSS": {
+      "supply_V": 0.0,
+      "worst_ir_drop_mV": 0.232,
+      "avg_ir_drop_mV": 0.0311,
+      "pct_drop": 0.0,
+      "total_power_mW": 54.1
+    }
+  },
+  "sdf": {
+    "sdf_sha256": "e12f0326d8e29d507f4b6b68d586f70b8fab843042793f779914e3beabf1e2a2",
+    "sdf_bytes": 6828801,
+    "timescale": "1ns",
+    "interconnect_arcs": 17531,
+    "max_interconnect_delay": 0.133,
+    "iopath_arcs": 65611,
+    "max_iopath_delay": 2.693
+  },
+  "inflow_lec": {
+    "4_rsz_lec_check.log": {
+      "pos": [
+        1734,
+        1734
+      ],
+      "identical": true,
+      "vacuous": false
+    },
+    "6_final_lec_check.log": {
+      "pos": [
+        1734,
+        1734
+      ],
+      "identical": true,
+      "vacuous": false
+    }
+  },
+  "gds_sha256": "4c56860026f30487ca37c07c685723e677ccd7063fe2a464e886befff9b24e37",
+  "gds_bytes": 14064014
+}

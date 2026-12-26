@@ -1,0 +1,46 @@
+{
+  "design": "tmac4x4_top",
+  "platform": "gf180",
+  "netlist_path": "orfs-runs/tmac4x4-gf180-r2/results/gf180/tmac4x4_gf180/base/6_final.v",
+  "netlist_sha256": "295193338e32e8dc412f739092737262003fe65fff49745837f3919192fd8dee",
+  "behav_model_path": "digital/tmac4x4_4pdk/gf180_behav.v",
+  "behav_model_sha256": "cb0078fcca7ac7f964e615dad95a20fc25d4ce8dfcb60eace91b459a3a874d5f",
+  "clean": {
+    "compile_rc": 0,
+    "sim_rc": 0,
+    "stdout_tail": "TB-TMAC4X4 PASS cycles=2137 mismatches=0",
+    "seconds": 18.57
+  },
+  "mutants": [
+    {
+      "name": "nand2_to_nor2",
+      "desc": "\\bgf180mcu_fd_sc_mcu9t5v0__nand2_2\\b -> gf180mcu_fd_sc_mcu9t5v0__nor2_2",
+      "killed": true,
+      "compile_rc": 0,
+      "sim_rc": 1,
+      "stdout_tail": "TB-TMAC4X4 FAIL cycles=2137 mismatches=31",
+      "seconds": 15.55
+    },
+    {
+      "name": "and2_to_or2",
+      "desc": "\\bgf180mcu_fd_sc_mcu9t5v0__and2_2\\b -> gf180mcu_fd_sc_mcu9t5v0__or2_2",
+      "killed": true,
+      "compile_rc": 0,
+      "sim_rc": 1,
+      "stdout_tail": "TB-TMAC4X4 FAIL cycles=2137 mismatches=1004",
+      "seconds": 15.46
+    },
+    {
+      "name": "nor2_to_nand2",
+      "desc": "\\bgf180mcu_fd_sc_mcu9t5v0__nor2_2\\b -> gf180mcu_fd_sc_mcu9t5v0__nand2_2",
+      "killed": true,
+      "compile_rc": 0,
+      "sim_rc": 1,
+      "stdout_tail": "TB-TMAC4X4 FAIL cycles=2137 mismatches=126",
+      "seconds": 15.97
+    }
+  ],
+  "mutants_killed": "3/3",
+  "verdict": "PASS",
+  "total_seconds": 65.63
+}

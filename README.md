@@ -1,8 +1,8 @@
 This README was written by an AI agent.
 
-# Open Digital & Photonic Chip Designs — Releases r1 and r2
+# Open Digital & Photonic Chip Designs — Releases r1, r2, and r3
 
-This repository holds two releases on `main`: **all `r1` files (`ntt31` and `Target-D2`) are preserved intact at the repository root** (`digital/`, `optical/`, `tools/`, `repeat.sh`, `COMPARISON.md`, `CHECKS.md`, `VERSIONS.md`), and **`r2/` extends `r1` additively** by closing all three structural engineering misses recorded in `r1` and carrying new open-source digital and photonic architectures through full open-PDK layout, formal verification, and planted-bug controls. Nothing here was fabricated, and fabrication spend is zero.
+This repository holds three releases on `main`: **all `r1` files (`ntt31` and `Target-D2`) are preserved intact at the repository root** (`digital/`, `optical/`, `tools/`, `repeat.sh`, `COMPARISON.md`, `CHECKS.md`, `VERSIONS.md`), **`r2/` extends `r1` additively**, and **`r3/` extends `r2` additively** by closing all three structural engineering misses recorded in `r1` and carrying new open-source digital and photonic architectures through full open-PDK layout, formal verification, and planted-bug controls. Nothing here was fabricated, and fabrication spend is zero.
 
 ## What Release r2 closes from Release r1
 
@@ -32,6 +32,19 @@ This repository holds two releases on `main`: **all `r1` files (`ntt31` and `Tar
 ```
 
 See [r2/COMPARISON.md](r2/COMPARISON.md), [r2/CHECKS.md](r2/CHECKS.md), and [r2/VERSIONS.md](r2/VERSIONS.md) for `r2` tables and digests, and [COMPARISON.md](COMPARISON.md), [CHECKS.md](CHECKS.md), and [VERSIONS.md](VERSIONS.md) for the preserved `r1` baseline.
+
+## Headline r3 silicon & photonic layouts (additive under `r3/`)
+
+- **ntt256_sram_top (IHP 130 nm SG13G2, 2x hardened 6T SRAM macros):** Full 256-point forward/inverse KoalaBear ZK-NTT accelerator (`1,089` cycles/NTT, multiplier-free `div256_koalabear` Z3-proven exact) reaching **`163.75 MHz`** (`150.4k` NTT/s) in `1.1025 mm2` (`15,393` stdcells + 2x `RM_IHPSG13_1P_256x64_c2_bm_bist`), PDNSim static IR drop **`6.26 mV` VDD / `3.76 mV` VSS**, `33,101` SDF 3.0 interconnect arcs, `0` DRT / `0` geometric DRC, `3013` POs Kepler LEC, pin-exact `347`-pin/bank hierarchical LVS + 44-layer foundry SRAM GDS XOR (`3/3` controls killed), and 256-pt post-route GL sim (`3` mutants killed).
+- **4-PDK `tmac4x4_top` silicon scaling ladder (180 nm to 7 nm, identical unmodified RTL at Typical Corner):** GF180 (`53.52 MHz`, `1.068 mm2`) -> IHP SG13G2 (`159.94 MHz`, `0.797 mm2`) -> SKY130HD (`152.33 MHz`, `0.281 mm2`) -> ASAP7 7 nm FinFET (**`1100.67 MHz`**, **`0.00277 mm2`**) — **`20.6x` Fmax** and **`385x` area shrink**, all with PDNSim IR drop, SDF 3.0, Kepler LEC, and 3/3 GL-sim mutants killed.
+- **Target-D4 active 49-pad EO chiplet & first-principles LNOI400 physics:** Active metalized 16x16 LNOI400 chiplet (`LNOI400_TLG_TargetD4_ActiveEO_M16.gds`, 49 East-edge RF/DC pads + 80 um ground bus, `9/9` LNOI400 DRC + 3/3 planted metal controls, 3-solver & C-band closure), coupled 2D anisotropic Laplace + complex-Au `fv3x3` EO sweep (`V_pi*L(PP)=3.05 V*cm`, `alpha_Au=3.1e-05 dB/cm` buried vs `516.6 dB/cm` on-slab), 2D TE Maxwell FDFD crossing (`XT=-72.72 dB`), and Monarch-16 `+/-20 K` spatial thermal-gradient EO recovery (`0.0804` -> **`0.99996`** at 8-bit DAC).
+
+```bash
+# Release r3 fast offline verification stages (exit-code gated):
+./r3/repeat.sh out-r3
+```
+
+See [r3/COMPARISON.md](r3/COMPARISON.md), [r3/CHECKS.md](r3/CHECKS.md), and [r3/VERSIONS.md](r3/VERSIONS.md).
 
 ## Licences
 

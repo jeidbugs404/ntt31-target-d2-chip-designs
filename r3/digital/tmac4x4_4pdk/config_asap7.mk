@@ -1,0 +1,14 @@
+export PLATFORM         = asap7
+export CORNER           = TC
+export DESIGN_NAME      = tmac4x4_top
+export DESIGN_NICKNAME  = tmac4x4_asap7
+export VERILOG_FILES    = $(TMAC4X4_HOME)/tmac4x4.v
+export SDC_FILE         = $(TMAC4PDK_HOME)/constraint_asap7.sdc
+export CORE_UTILIZATION = 50
+export CORE_ASPECT_RATIO = 1
+export CORE_MARGIN      = 1.0
+export PLACE_DENSITY    = 0.55
+export GPL_PLACE_IOS    = 1
+export TNS_END_PERCENT  = 100
+export LEC_CHECK        = 1
+export REMOVE_CELLS_FOR_LEC = FILLER* DECAP* TAPCELL*

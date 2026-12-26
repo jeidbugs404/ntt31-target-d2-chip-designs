@@ -1,0 +1,164 @@
+{
+  "deck": "flow-r1 LNOI400 deck r3 (lnoi400_deck.py)",
+  "corner_limit_deg": 80.0,
+  "layout": "LNOI400_TLG_TargetD4_ActiveEO_M16.gds",
+  "dbu_um": 0.001,
+  "top_cell": "Cell0_Lab_LNOI400_TLG_TargetD4_ActiveEO_M16",
+  "verdict": "PASS",
+  "n_rules": 9,
+  "n_pass": 9,
+  "rules": {
+    "R1": {
+      "pass": true,
+      "violations": 0,
+      "detail": [
+        "109 references checked"
+      ],
+      "rule": "1 nm design grid on every layer; cell references only rotate by multiples of 90 deg at unit scale",
+      "threshold": 0.001,
+      "source": "exp07 GRID_UM; the PDK reference GDS files use a 1 nm database unit"
+    },
+    "R2": {
+      "pass": true,
+      "violations": 0,
+      "detail": [
+        "both boxes exact"
+      ],
+      "frame_cell_identical_to_pdk": [
+        true
+      ],
+      "rule": "6/0 chip contour is one 10000 x 4950 um box and 6/1 exclusion zone one 10100 x 5050 um box, both centred on the origin",
+      "threshold": null,
+      "source": "lxt_pdk_gf gds_ref/lnoi400/chip_frame.gds; tech.py CHIP_CONTOUR, CHIP_EXCLUSION_ZONE"
+    },
+    "R3": {
+      "pass": true,
+      "violations": 0,
+      "detail": [],
+      "rule": "every drawn shape (all layers but 6/0 and 6/1) and every text lies inside the usable area [-4950, 4950] x [-2425, 2425] um",
+      "threshold": [
+        -4950.0,
+        -2425.0,
+        4950.0,
+        2425.0
+      ],
+      "source": "exp07 C_USABLE_* (our choice: the 6/0 contour less 50 um on each side)"
+    },
+    "R4": {
+      "pass": true,
+      "violations": 0,
+      "width_markers": 0,
+      "spikes": 0,
+      "sharpest_spike_deg": 180.0,
+      "measured_min_um_pdk_cells": 0.404,
+      "measured_min_um_user": 0.998,
+      "rule": "2/0 LN ridge minimum width, and no ridge spike sharper than 80 deg",
+      "threshold": 0.25,
+      "source": "exp07 rule set (our choice)"
+    },
+    "R5": {
+      "pass": true,
+      "violations": 0,
+      "space_markers": 0,
+      "notches": 0,
+      "touches": 0,
+      "sharpest_notch_deg": 180.0,
+      "raw_shapes": 2340,
+      "merged_shapes": 1921,
+      "measured_min_um_pdk_cells": 0.37,
+      "measured_min_um_user": null,
+      "rule": "2/0 LN ridge minimum space (between and within merged shapes), no ridge notch sharper than 80 deg and no ridge shapes meeting only at a corner",
+      "threshold": 0.25,
+      "source": "exp07 rule set (our choice)"
+    },
+    "R6": {
+      "pass": true,
+      "violations": 0,
+      "user_ridge_shapes": 356,
+      "exempt_pdk_cells": [
+        "chip_frame_S10000_5000__92adce0e",
+        "gc_focusing_1550_SW4p5_CSxs_rwg1000_WL10",
+        "mmi2x2optimized1550_WM5_2abd2da3"
+      ],
+      "info_uncovered_area_um2_all_ridges": 0.0,
+      "rule": "3/0 LN slab covers every user-drawn 2/0 ridge (PDK cells proven identical to the reference are exempt)",
+      "threshold": null,
+      "source": "exp07 rule set (our choice)"
+    },
+    "R7": {
+      "pass": true,
+      "violations": 0,
+      "width_markers": 0,
+      "spikes": 0,
+      "sharpest_spike_deg": 180.0,
+      "measured_min_um": 14.0,
+      "rule": "21/0 TL metal minimum width, and no metal spike sharper than 80 deg",
+      "threshold": 2.0,
+      "source": "exp07 rule set (our choice)"
+    },
+    "R8": {
+      "pass": true,
+      "violations": 0,
+      "space_markers": 0,
+      "notches": 0,
+      "touches": 0,
+      "sharpest_notch_deg": 180.0,
+      "overlap_area_um2": 0.0,
+      "raw_shapes": 33,
+      "merged_shapes": 33,
+      "measured_min_um": 4.0,
+      "rule": "21/0 TL metal minimum space, no metal notch sharper than 80 deg, no metal shapes meeting only at a corner, and no overlapping TL shapes",
+      "threshold": 3.8,
+      "source": "exp07 rule set (our choice)"
+    },
+    "R9": {
+      "pass": true,
+      "violations": 0,
+      "eo_ridge_present": false,
+      "measured_min_um_routing": 1.5,
+      "measured_min_um_eo": null,
+      "rule": "21/0 TL metal to 2/0 ridge clearance: 0.50 um to ridges inside EO phase-shifter cells, 1.00 um to every other ridge; no TL shape over a ridge",
+      "threshold": [
+        0.5,
+        1.0
+      ],
+      "source": "exp07 rule set (our choice); tech.py tl_separation = 1000 nm is the vertical metal-to-ridge spacing"
+    }
+  },
+  "warnings": [
+    {
+      "id": "W3",
+      "detail": "slab 3/0 (not gated): 0 width<0.25 um, 64 space<0.25 um markers; 0 spikes and 64 notches sharper than 80 deg, of which 0 sharper than 5 deg; 0 touches",
+      "counts": {
+        "width_markers": 0,
+        "space_markers": 64,
+        "spikes": 0,
+        "notches": 64,
+        "notches_below_5deg": 0,
+        "touches": 0
+      }
+    }
+  ],
+  "pdk_cells": [
+    {
+      "cell": "chip_frame_S10000_5000__92adce0e",
+      "reference": "chip_frame.gds",
+      "identical": true,
+      "xor_area_um2": {}
+    },
+    {
+      "cell": "mmi2x2optimized1550_WM5_2abd2da3",
+      "reference": "mmi2x2_optimized1550.gds",
+      "identical": true,
+      "xor_area_um2": {}
+    },
+    {
+      "cell": "gc_focusing_1550_SW4p5_CSxs_rwg1000_WL10",
+      "reference": "gc_focusing_1550.gds",
+      "identical": true,
+      "xor_area_um2": {}
+    }
+  ],
+  "elapsed_s": 232.65,
+  "layout_sha256": "6982c15176c0bfc2913779fc20112c51679a4001f000efabed4ef27fb7abd602"
+}

@@ -1,0 +1,73 @@
+[2026-12-26 05:10:45.312] [miter_logger] [info] MiterStrategy::run starting
+[2026-12-26 05:10:45.313] [miter_logger] [info] Collecting POs for design 0: tmac4x4_top
+
+[2026-12-26 05:10:45.385] [miter_logger] [info] Collected 968 PIs for design 0
+
+[2026-12-26 05:10:45.385] [miter_logger] [info] Collected 1734 POs for design 0
+
+[2026-12-26 05:10:45.386] [miter_logger] [info] design 0 PI summary by model/term (968 total terminals, 8 unique rows):
+| Model                | Term      | Count |
+|----------------------|-----------|-------|
+| DFFHQNx1_ASAP7_75t_R | QN        |   803 |
+| tmac4x4_top          | p_in      |    96 |
+| tmac4x4_top          | a_in      |    32 |
+| tmac4x4_top          | w_in      |    32 |
+| tmac4x4_top          | w_row_sel |     2 |
+| tmac4x4_top          | clk       |     1 |
+| tmac4x4_top          | rst_n     |     1 |
+| tmac4x4_top          | w_load_en |     1 |
+
+[2026-12-26 05:10:45.386] [miter_logger] [info] design 0 PO summary by model/term (1734 total terminals, 4 unique rows):
+| Model                | Term  | Count |
+|----------------------|-------|-------|
+| DFFHQNx1_ASAP7_75t_R | CLK   |   803 |
+| DFFHQNx1_ASAP7_75t_R | D     |   803 |
+| tmac4x4_top          | p_out |    96 |
+| tmac4x4_top          | a_out |    32 |
+
+[2026-12-26 05:10:45.388] [miter_logger] [info] Collecting POs for design 1: tmac4x4_top
+
+[2026-12-26 05:10:45.443] [miter_logger] [info] size of common inputs: 968
+[2026-12-26 05:10:45.443] [miter_logger] [info] size of diff0 inputs: 0
+[2026-12-26 05:10:45.443] [miter_logger] [info] size of diff1 inputs: 0
+[2026-12-26 05:10:45.444] [miter_logger] [info] Collected 968 PIs for design 1
+
+[2026-12-26 05:10:45.444] [miter_logger] [info] Collected 1734 POs for design 1
+
+[2026-12-26 05:10:45.444] [miter_logger] [info] design 1 PI summary by model/term (968 total terminals, 8 unique rows):
+| Model                | Term      | Count |
+|----------------------|-----------|-------|
+| DFFHQNx1_ASAP7_75t_R | QN        |   803 |
+| tmac4x4_top          | p_in      |    96 |
+| tmac4x4_top          | a_in      |    32 |
+| tmac4x4_top          | w_in      |    32 |
+| tmac4x4_top          | w_row_sel |     2 |
+| tmac4x4_top          | clk       |     1 |
+| tmac4x4_top          | rst_n     |     1 |
+| tmac4x4_top          | w_load_en |     1 |
+
+[2026-12-26 05:10:45.444] [miter_logger] [info] design 1 PO summary by model/term (1734 total terminals, 4 unique rows):
+| Model                | Term  | Count |
+|----------------------|-------|-------|
+| DFFHQNx1_ASAP7_75t_R | CLK   |   803 |
+| DFFHQNx1_ASAP7_75t_R | D     |   803 |
+| tmac4x4_top          | p_out |    96 |
+| tmac4x4_top          | a_out |    32 |
+
+[2026-12-26 05:10:45.444] [miter_logger] [info] normalizeInputs: starting
+[2026-12-26 05:10:45.447] [miter_logger] [info] size of common inputs: 968
+[2026-12-26 05:10:45.447] [miter_logger] [info] size of diff0 inputs: 0
+[2026-12-26 05:10:45.447] [miter_logger] [info] size of diff1 inputs: 0
+[2026-12-26 05:10:45.448] [miter_logger] [info] normalizeOutputs: starting
+[2026-12-26 05:10:45.450] [miter_logger] [info] size of common outputs: 1734
+[2026-12-26 05:10:45.450] [miter_logger] [info] size of diff0 outputs: 0
+[2026-12-26 05:10:45.450] [miter_logger] [info] size of diff1 outputs: 0
+[2026-12-26 05:10:45.451] [miter_logger] [info] size of PIs in circuit 0: 968
+[2026-12-26 05:10:45.451] [miter_logger] [info] size of PIs in circuit 1: 968
+[2026-12-26 05:10:45.451] [miter_logger] [info] size of POs in circuit 0: 1734
+[2026-12-26 05:10:45.451] [miter_logger] [info] size of POs in circuit 1: 1734
+[2026-12-26 05:10:45.938] [miter_logger] [info] Building miter expression
+[2026-12-26 05:10:46.019] [miter_logger] [info] Finished building miter expression
+[2026-12-26 05:10:46.030] [miter_logger] [info] Starting solver
+[2026-12-26 05:10:46.030] [miter_logger] [info] SAT solver finished: UNSAT
+[2026-12-26 05:10:46.030] [miter_logger] [info] Circuits are IDENTICAL

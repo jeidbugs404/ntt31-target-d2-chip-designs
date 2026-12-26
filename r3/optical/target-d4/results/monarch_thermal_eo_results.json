@@ -1,0 +1,337 @@
+{
+  "script": "monarch_thermal_eo.py",
+  "seed": 20261226,
+  "constants": {
+    "m_lanes": 16,
+    "pitch_y_um": 254.0,
+    "y_span_um": 3810.0,
+    "trail_len_um": 2137.1,
+    "l0_total_um": 4500.0,
+    "l90_total_um": 2836.0,
+    "lambda_um": 1.55,
+    "default_neff": [
+      1.795295,
+      1.823589,
+      1.853904
+    ],
+    "dn0_dt_per_K": 3.34e-05,
+    "dn90_dt_per_K": 4.9e-06,
+    "c_th_rad_per_K": 0.6655976825624401
+  },
+  "vpi": {
+    "Vpi_L_single_arm_Vcm": 6.1053,
+    "source": "eo-json:optical/eo_physics/eo_laplace_fv3x3_results.json",
+    "V_pi_1arm_V": 28.56815310467456,
+    "V_pi_pp_V": 14.28407655233728
+  },
+  "taskA": {
+    "fid": 1.0,
+    "U": "F16 (V=0)"
+  },
+  "taskB": {
+    "dac_convention": "endpoint-riser: codes 0..2^B-1, step = 2*V_pi/(2^B-1), nearest code",
+    "masks": {
+      "zero_anchor": {
+        "theta_max_abs": 0.0,
+        "fid_B_inf": 1.0,
+        "dac": {
+          "B=6": {
+            "fid": 0.9999999999999998,
+            "max_dV_V": 0.4534627476932478
+          },
+          "B=8": {
+            "fid": 1.0000000000000002,
+            "max_dV_V": 0.11203197295950673
+          },
+          "B=10": {
+            "fid": 1.0,
+            "max_dV_V": 0.02792585836234096
+          },
+          "B=12": {
+            "fid": 1.0,
+            "max_dV_V": 0.006976349964510575
+          }
+        }
+      },
+      "fractional_delay_tau0p375": {
+        "theta_max_abs": 2.208932334555323,
+        "fid_B_inf": 1.0,
+        "dac": {
+          "B=6": {
+            "fid": 0.9996020113184515,
+            "max_dV_V": 0.4534627476932478
+          },
+          "B=8": {
+            "fid": 0.9999964565164134,
+            "max_dV_V": 0.11203197295950673
+          },
+          "B=10": {
+            "fid": 0.9999997798290838,
+            "max_dV_V": 0.02792585836234096
+          },
+          "B=12": {
+            "fid": 0.9999999862594717,
+            "max_dV_V": 0.006976349964510575
+          }
+        }
+      },
+      "chirp_alpha_pi_over_24": {
+        "theta_max_abs": 3.010692959690221,
+        "fid_B_inf": 1.0,
+        "dac": {
+          "B=6": {
+            "fid": 0.9994512668213246,
+            "max_dV_V": 0.4534627476932478
+          },
+          "B=8": {
+            "fid": 0.9999736163126814,
+            "max_dV_V": 0.11203197295951028
+          },
+          "B=10": {
+            "fid": 0.9999979185944391,
+            "max_dV_V": 0.027925858362344513
+          },
+          "B=12": {
+            "fid": 0.9999998701026174,
+            "max_dV_V": 0.006976349964517681
+          }
+        }
+      }
+    }
+  },
+  "taskC": {
+    "formula": "U_M(V1,V2,V3) = D(V3) @ F16 @ D(V2) @ F16 @ D(V1), D(V)=diag(exp(1j*pi*V/V_pi))",
+    "exactness_note": "F16 @ D2 @ F16 is a symmetric Hankel core: entry (j,k) = (1/16)*sum_m D2_m*exp(-2j*pi*m*(j+k)/16) depends only on (j+k) mod 16. A permutation matrix in the image of U_M therefore has a single-support-point core (|supp(G)|=1) and satisfies k = c - j mod 16: exactly the 16 reflection permutations j -> (c-j) mod 16, synthesized here in closed form with fidelity 1.0. Bit-reversed and circular-shift permutations are provably outside the exact range; their best-fit values below are honest measurements from the 200-sweep alternating phase projection solver (seed 20261226), not fabricated exactness.",
+    "exact_reflections": {
+      "count_exact": 16,
+      "total": 16,
+      "detail": {
+        "0": {
+          "fid": 1.0,
+          "rel_fro": 3.115775711401642e-15,
+          "max_absV_over_Vpi": 0.0
+        },
+        "1": {
+          "fid": 1.0,
+          "rel_fro": 3.2456597974367002e-15,
+          "max_absV_over_Vpi": 1.0
+        },
+        "2": {
+          "fid": 1.0,
+          "rel_fro": 3.1077552660072025e-15,
+          "max_absV_over_Vpi": 1.0
+        },
+        "3": {
+          "fid": 1.0,
+          "rel_fro": 3.0549482415948712e-15,
+          "max_absV_over_Vpi": 1.0
+        },
+        "4": {
+          "fid": 1.0,
+          "rel_fro": 3.2030996007931034e-15,
+          "max_absV_over_Vpi": 1.0
+        },
+        "5": {
+          "fid": 1.0,
+          "rel_fro": 3.2451598249404754e-15,
+          "max_absV_over_Vpi": 1.0
+        },
+        "6": {
+          "fid": 1.0,
+          "rel_fro": 3.2248059589785557e-15,
+          "max_absV_over_Vpi": 1.0
+        },
+        "7": {
+          "fid": 1.0,
+          "rel_fro": 3.912809774689769e-15,
+          "max_absV_over_Vpi": 1.0
+        },
+        "8": {
+          "fid": 1.0,
+          "rel_fro": 3.345509248476908e-15,
+          "max_absV_over_Vpi": 1.0
+        },
+        "9": {
+          "fid": 1.0,
+          "rel_fro": 3.3342606040409192e-15,
+          "max_absV_over_Vpi": 1.0
+        },
+        "10": {
+          "fid": 1.0,
+          "rel_fro": 3.643543919944729e-15,
+          "max_absV_over_Vpi": 1.0
+        },
+        "11": {
+          "fid": 1.0,
+          "rel_fro": 4.603683591674998e-15,
+          "max_absV_over_Vpi": 0.9999999999999989
+        },
+        "12": {
+          "fid": 1.0,
+          "rel_fro": 3.545915168762026e-15,
+          "max_absV_over_Vpi": 1.0
+        },
+        "13": {
+          "fid": 1.0,
+          "rel_fro": 4.935184771138356e-15,
+          "max_absV_over_Vpi": 0.9999999999999989
+        },
+        "14": {
+          "fid": 1.0,
+          "rel_fro": 7.286246587528734e-15,
+          "max_absV_over_Vpi": 1.0
+        },
+        "15": {
+          "fid": 1.0,
+          "rel_fro": 5.2446272125956544e-15,
+          "max_absV_over_Vpi": 0.9999999999999989
+        }
+      }
+    },
+    "best_fit_outside_exact_range": {
+      "bitrev16": {
+        "fid": 0.22093188086078258,
+        "rel_fro": 1.2482532748919326,
+        "max_absV_over_Vpi": 0.9797944505864417
+      },
+      "circular_shift_1": {
+        "fid": 0.25345606849530067,
+        "rel_fro": 1.2219197449134696,
+        "max_absV_over_Vpi": 0.9970106766096039
+      },
+      "circular_shift_8": {
+        "fid": 0.2592504940029202,
+        "rel_fro": 1.2171684402719944,
+        "max_absV_over_Vpi": 0.9826833627396196
+      }
+    },
+    "manifold_random": {
+      "fid_exact_resynthesis": 1.0,
+      "fid_solver_recovery_reported": 0.3735013857608051,
+      "unit_res": 1.2179958526917502e-14,
+      "max_absV_over_Vpi": 0.9849846245982788
+    },
+    "h16_best_fit": {
+      "sweeps": 200,
+      "fid": 0.19189420008788594,
+      "rel_fro": 1.2713031109158148,
+      "max_absV_over_Vpi": 0.997927993063538,
+      "note": "H16/4 is symmetric but not Hankel-up-to-row/column-phases, so it is not exactly in the manifold; the value below is the measured best fit (no threshold claimed)."
+    }
+  },
+  "taskD": {
+    "c_th_rad_per_K": 0.6655976825624401,
+    "dphi_model": "dphi_th(lane) = (2*pi/1.55um) * dT(lane) * (dn0*L0_total + dn90*L90_total)",
+    "gradients": {
+      "linear": [
+        {
+          "dT_max_K": 5.0,
+          "dphi_min_rad": -3.327988412812201,
+          "dphi_max_rad": 3.327988412812201,
+          "fid_passive": 0.11276248513240761,
+          "fid_trim_continuous": 1.0,
+          "fid_trim_8bit": 0.9999341166442735,
+          "fid_planted_bug": 0.10609535251347935,
+          "bug_doubles_phase_error_mod2pi": true,
+          "bug_below_passive": true
+        },
+        {
+          "dT_max_K": 10.0,
+          "dphi_min_rad": -6.655976825624402,
+          "dphi_max_rad": 6.655976825624402,
+          "fid_passive": 0.10609535251347939,
+          "fid_trim_continuous": 1.0,
+          "fid_trim_8bit": 0.9999431607202731,
+          "fid_planted_bug": 0.08043988485219286,
+          "bug_doubles_phase_error_mod2pi": true,
+          "bug_below_passive": true
+        },
+        {
+          "dT_max_K": 15.0,
+          "dphi_min_rad": -9.983965238436602,
+          "dphi_max_rad": 9.983965238436602,
+          "fid_passive": 0.09521135839467484,
+          "fid_trim_continuous": 1.0,
+          "fid_trim_8bit": 0.9999512423302347,
+          "fid_planted_bug": 0.04105378781120393,
+          "bug_doubles_phase_error_mod2pi": true,
+          "bug_below_passive": true
+        },
+        {
+          "dT_max_K": 20.0,
+          "dphi_min_rad": -13.311953651248803,
+          "dphi_max_rad": 13.311953651248803,
+          "fid_passive": 0.08043988485219289,
+          "fid_trim_continuous": 1.0,
+          "fid_trim_8bit": 0.9999583614632228,
+          "fid_planted_bug": 0.007925757408169174,
+          "bug_doubles_phase_error_mod2pi": true,
+          "bug_below_passive": true
+        }
+      ],
+      "quadratic": [
+        {
+          "dT_max_K": 5.0,
+          "dphi_min_rad": -1.0945384113249015,
+          "dphi_max_rad": 2.218658941874801,
+          "fid_passive": 0.5053215079180603,
+          "fid_trim_continuous": 1.0,
+          "fid_trim_8bit": 0.9999808444630742,
+          "fid_planted_bug": 0.36165097833310134,
+          "bug_doubles_phase_error_mod2pi": true,
+          "bug_below_passive": true
+        },
+        {
+          "dT_max_K": 10.0,
+          "dphi_min_rad": -2.189076822649803,
+          "dphi_max_rad": 4.437317883749602,
+          "fid_passive": 0.36165097833310134,
+          "fid_trim_continuous": 1.0,
+          "fid_trim_8bit": 0.9999640174400718,
+          "fid_planted_bug": 0.29231766582151186,
+          "bug_doubles_phase_error_mod2pi": true,
+          "bug_below_passive": true
+        },
+        {
+          "dT_max_K": 15.0,
+          "dphi_min_rad": -3.2836152339747047,
+          "dphi_max_rad": 6.6559768256244025,
+          "fid_passive": 0.20867162898506086,
+          "fid_trim_continuous": 1.0,
+          "fid_trim_8bit": 0.9999662703379107,
+          "fid_planted_bug": 0.27265613603596145,
+          "bug_doubles_phase_error_mod2pi": true,
+          "bug_below_passive": false
+        },
+        {
+          "dT_max_K": 20.0,
+          "dphi_min_rad": -4.378153645299606,
+          "dphi_max_rad": 8.874635767499203,
+          "fid_passive": 0.29231766582151186,
+          "fid_trim_continuous": 1.0,
+          "fid_trim_8bit": 0.9999849811516984,
+          "fid_planted_bug": 0.43913600369231987,
+          "bug_doubles_phase_error_mod2pi": true,
+          "bug_below_passive": false
+        }
+      ]
+    },
+    "planted_bug": {
+      "ordering_asserted": {
+        "linear": 4,
+        "quadratic": 2
+      },
+      "note": "The sign-flip control strictly doubles the unwrapped phase error (exact identity, asserted for all 8 cases). The 'strictly below passive' ordering is asserted for the linear gradient at all dT_max and for the quadratic gradient at 5/10 K; at quadratic 15/20 K the doubled phase partially re-coheres (measured fid_bug > fid_passive, see rows above) so the ordering is reported there rather than falsely asserted."
+    }
+  },
+  "checks_passed": [
+    "F16 exact unitary DFT (F16^H F16 = I, <1e-12)",
+    "taskA zero-bias fidelity == 1.000000",
+    "taskB exact voltage closure |V_k| <= V_pi and B=inf fidelity 1.000000 (all masks)",
+    "taskC exact synthesis of all 16 reflection permutations (fidelity 1.000000)",
+    "taskC randomized manifold targets: exact resynthesis fidelity 1.000000, closure |V|<=V_pi",
+    "taskD trim recovers fid=1.000000 continuous and >=0.9995 at 8-bit DAC (all 8 cases)",
+    "taskD planted bug doubles phase error (exact identity) and ordering asserted: linear 4/4, quadratic 2/2 (quadratic 15/20K reported: 2pi re-coherence inverts the ordering \u2014 not asserted)"
+  ],
+  "runtime_s": 0.48
+}

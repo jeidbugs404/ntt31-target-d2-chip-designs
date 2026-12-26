@@ -1,0 +1,13 @@
+export PLATFORM         = gf180
+export TRACK_OPTION     = 9t
+export CORNER           = TC
+export DESIGN_NAME      = tmac4x4_top
+export DESIGN_NICKNAME  = tmac4x4_gf180
+export VERILOG_FILES    = $(TMAC4X4_HOME)/tmac4x4.v
+export SDC_FILE         = $(TMAC4PDK_HOME)/constraint_gf180.sdc
+export CORE_UTILIZATION = 35
+export PLACE_DENSITY    = 0.55
+export TNS_END_PERCENT  = 100
+export LEC_CHECK        = 1
+export REMOVE_CELLS_FOR_LEC = gf180mcu_fd_sc_mcu9t5v0__fill* gf180mcu_fd_sc_mcu9t5v0__endcap* gf180mcu_fd_sc_mcu9t5v0__filltie*
+export LAYER_PARASITICS_FILE = $(TMAC4PDK_HOME)/setRC_gf180_tc.tcl

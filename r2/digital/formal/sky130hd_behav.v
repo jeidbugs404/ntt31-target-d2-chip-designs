@@ -1,3 +1,5 @@
+// Source: SkyWater SKY130 PDK sky130_fd_sc_hd (https://github.com/google/skywater-pdk, Apache-2.0)
+// Derived from sky130_fd_sc_hd__tt_025C_1v80.lib via r2/digital/formal/lib_to_behav.py.
 // Auto-generated behavioral Verilog cell models from Liberty for Yosys formal equivalence.
 `default_nettype none
 module sky130_fd_sc_hd__a2111o_1 (A1, A2, B1, C1, D1, X);

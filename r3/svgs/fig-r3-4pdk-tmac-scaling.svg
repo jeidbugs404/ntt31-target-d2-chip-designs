@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440">
+<title>4-PDK Silicon Scaling Ladder for Unmodified tmac4x4_top RTL</title>
+<desc>Post-route Fmax (MHz) and Die Area (mm2) for identical tmac4x4_top Verilog synthesized and routed across GF180 (180 nm), IHP SG13G2 (130 nm), SKY130HD (130 nm), and ASAP7 (7 nm FinFET) at Typical Corner.</desc>
+<rect x="0" y="0" width="980" height="440" fill="#ffffff"/>
+<text x="490" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#111827">4-PDK Silicon Scaling Ladder: Identical tmac4x4_top RTL (180 nm to 7 nm)</text>
+<text x="490" y="48" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#4b5563">Unmodified 4x4 INT8 systolic MAC routed at Typical (TT) corner with PDNSim IR-drop, SDF 3.0 &amp; Kepler LEC</text>
+<rect x="76.0" y="86.0" width="372.0" height="250.0" fill="#f9fafb" stroke="#cbd5e1" stroke-width="1"/>
+<text x="262.0" y="72" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1f2937">A. Post-Route Max Clock Fmax (MHz, log scale)</text>
+<line x1="76.0" y1="336.0" x2="448.0" y2="336.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68.0" y="340.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#374151">10</text>
+<line x1="76.0" y1="288.3" x2="448.0" y2="288.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68.0" y="292.3" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#374151">30</text>
+<line x1="76.0" y1="236.0" x2="448.0" y2="236.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68.0" y="240.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#374151">100</text>
+<line x1="76.0" y1="188.3" x2="448.0" y2="188.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68.0" y="192.3" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#374151">300</text>
+<line x1="76.0" y1="136.0" x2="448.0" y2="136.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68.0" y="140.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#374151">1000</text>
+<line x1="76.0" y1="88.3" x2="448.0" y2="88.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68.0" y="92.3" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#374151">3000</text>
+<text x="24" y="211.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#1f2937" transform="rotate(-90 24 211.0)">Fmax (MHz)</text>
+<rect x="95.5" y="263.1" width="54.0" height="72.9" rx="3" fill="#475569" opacity="0.88"/>
+<text x="122.5" y="255.1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#475569">53.5</text>
+<text x="122.5" y="353.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1f2937">GF180</text>
+<text x="122.5" y="367.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#4b5563">180 nm (5.0V)</text>
+<rect x="188.5" y="215.6" width="54.0" height="120.4" rx="3" fill="#1d4ed8" opacity="0.88"/>
+<text x="215.5" y="207.6" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">159.9</text>
+<text x="215.5" y="353.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1f2937">IHP SG13G2</text>
+<text x="215.5" y="367.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#4b5563">130 nm (1.2V)</text>
+<rect x="281.5" y="217.7" width="54.0" height="118.3" rx="3" fill="#0b8176" opacity="0.88"/>
+<text x="308.5" y="209.7" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0b8176">152.3</text>
+<text x="308.5" y="353.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1f2937">SKY130HD</text>
+<text x="308.5" y="367.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#4b5563">130 nm (1.8V)</text>
+<rect x="374.5" y="131.8" width="54.0" height="204.2" rx="3" fill="#ae5f05" opacity="0.88"/>
+<text x="401.5" y="123.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#ae5f05">1100.7</text>
+<text x="401.5" y="353.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1f2937">ASAP7</text>
+<text x="401.5" y="367.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#4b5563">7 nm (0.7V)</text>
+<rect x="564.0" y="86.0" width="372.0" height="250.0" fill="#f9fafb" stroke="#cbd5e1" stroke-width="1"/>
+<text x="750.0" y="72" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1f2937">B. Post-Route Die Area (mm2, log scale)</text>
+<line x1="564.0" y1="336.0" x2="936.0" y2="336.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="556.0" y="340.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#374151">0.001</text>
+<line x1="564.0" y1="273.5" x2="936.0" y2="273.5" stroke="#e2e8f0" stroke-width="1"/>
+<text x="556.0" y="277.5" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#374151">0.01</text>
+<line x1="564.0" y1="211.0" x2="936.0" y2="211.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="556.0" y="215.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#374151">0.1</text>
+<line x1="564.0" y1="148.5" x2="936.0" y2="148.5" stroke="#e2e8f0" stroke-width="1"/>
+<text x="556.0" y="152.5" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#374151">1.0</text>
+<line x1="564.0" y1="86.0" x2="936.0" y2="86.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="556.0" y="90.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#374151">10</text>
+<text x="510" y="211.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#1f2937" transform="rotate(-90 510 211.0)">Die Area (mm2)</text>
+<rect x="583.5" y="146.7" width="54.0" height="189.3" rx="3" fill="#475569" opacity="0.88"/>
+<text x="610.5" y="138.7" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#475569">1.068</text>
+<text x="610.5" y="353.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1f2937">GF180</text>
+<text x="610.5" y="367.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#4b5563">180 nm (5.0V)</text>
+<rect x="676.5" y="154.6" width="54.0" height="181.4" rx="3" fill="#1d4ed8" opacity="0.88"/>
+<text x="703.5" y="146.6" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">0.797</text>
+<text x="703.5" y="353.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1f2937">IHP SG13G2</text>
+<text x="703.5" y="367.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#4b5563">130 nm (1.2V)</text>
+<rect x="769.5" y="183.0" width="54.0" height="153.0" rx="3" fill="#0b8176" opacity="0.88"/>
+<text x="796.5" y="175.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0b8176">0.281</text>
+<text x="796.5" y="353.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1f2937">SKY130HD</text>
+<text x="796.5" y="367.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#4b5563">130 nm (1.8V)</text>
+<rect x="862.5" y="308.3" width="54.0" height="27.7" rx="3" fill="#ae5f05" opacity="0.88"/>
+<text x="889.5" y="300.3" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#ae5f05">0.0028</text>
+<text x="889.5" y="353.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1f2937">ASAP7</text>
+<text x="889.5" y="367.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#4b5563">7 nm (0.7V)</text>
+<rect x="76" y="388" width="860" height="34" rx="5" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+<text x="506" y="409" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#1e3a8a">180 nm -> 7 nm span: 20.6x Fmax, 385x smaller die, 7947x higher compute density (GOPS/mm2) on identical RTL</text>
+</svg>

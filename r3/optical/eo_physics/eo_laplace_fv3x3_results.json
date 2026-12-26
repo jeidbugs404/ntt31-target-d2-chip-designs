@@ -1,0 +1,148 @@
+{
+  "self_tests": {
+    "test1_series_cap_err_E1": 4.6351811278100286e-15,
+    "test1_series_cap_err_E2": 3.8746783559417963e-14,
+    "test1_series_cap_rel_err_C": 6.078187420246732e-14,
+    "planted_uniform_eps_err": 0.377743
+  },
+  "buried_tl_tech_py_z1p40um": [
+    {
+      "gap_um": 2.0,
+      "z_metal_um": 1.4,
+      "neff_0V": 1.790783,
+      "Ex_core_center_V_per_um_at_1V": -0.125368,
+      "dn_eff_per_V": 1.608063e-05,
+      "gamma_eo": 0.2138,
+      "Vpi_L_single_arm_Vcm": 4.8195,
+      "Vpi_L_pushpull_Vcm": 2.4097,
+      "C_single_gap_pF_mm": 0.0583,
+      "C_gsg_pF_mm": 0.1166,
+      "alpha_metal_dB_cm": 0.001395,
+      "pockels_pm_asymmetry": null
+    },
+    {
+      "gap_um": 3.0,
+      "z_metal_um": 1.4,
+      "neff_0V": 1.790783,
+      "Ex_core_center_V_per_um_at_1V": -0.110118,
+      "dn_eff_per_V": 1.4327e-05,
+      "gamma_eo": 0.2858,
+      "Vpi_L_single_arm_Vcm": 5.4094,
+      "Vpi_L_pushpull_Vcm": 2.7047,
+      "C_single_gap_pF_mm": 0.0473,
+      "C_gsg_pF_mm": 0.0946,
+      "alpha_metal_dB_cm": 0.000263,
+      "pockels_pm_asymmetry": null
+    },
+    {
+      "gap_um": 4.0,
+      "z_metal_um": 1.4,
+      "neff_0V": 1.790783,
+      "Ex_core_center_V_per_um_at_1V": -0.096727,
+      "dn_eff_per_V": 1.269389e-05,
+      "gamma_eo": 0.3376,
+      "Vpi_L_single_arm_Vcm": 6.1053,
+      "Vpi_L_pushpull_Vcm": 3.0527,
+      "C_single_gap_pF_mm": 0.0405,
+      "C_gsg_pF_mm": 0.081,
+      "alpha_metal_dB_cm": 3.1e-05,
+      "pockels_pm_asymmetry": 1.277e-05
+    },
+    {
+      "gap_um": 5.0,
+      "z_metal_um": 1.4,
+      "neff_0V": 1.790783,
+      "Ex_core_center_V_per_um_at_1V": -0.085423,
+      "dn_eff_per_V": 1.126688e-05,
+      "gamma_eo": 0.3745,
+      "Vpi_L_single_arm_Vcm": 6.8786,
+      "Vpi_L_pushpull_Vcm": 3.4393,
+      "C_single_gap_pF_mm": 0.0356,
+      "C_gsg_pF_mm": 0.0712,
+      "alpha_metal_dB_cm": 1e-06,
+      "pockels_pm_asymmetry": null
+    },
+    {
+      "gap_um": 6.0,
+      "z_metal_um": 1.4,
+      "neff_0V": 1.790783,
+      "Ex_core_center_V_per_um_at_1V": -0.076062,
+      "dn_eff_per_V": 1.006138e-05,
+      "gamma_eo": 0.4014,
+      "Vpi_L_single_arm_Vcm": 7.7027,
+      "Vpi_L_pushpull_Vcm": 3.8514,
+      "C_single_gap_pF_mm": 0.0319,
+      "C_gsg_pF_mm": 0.0637,
+      "alpha_metal_dB_cm": 0.0,
+      "pockels_pm_asymmetry": null
+    }
+  ],
+  "onslab_tl_z0p20um": [
+    {
+      "gap_um": 2.0,
+      "z_metal_um": 0.2,
+      "neff_0V": 1.790783,
+      "Ex_core_center_V_per_um_at_1V": -0.325122,
+      "dn_eff_per_V": 4.327467e-05,
+      "gamma_eo": 0.5754,
+      "Vpi_L_single_arm_Vcm": 1.7909,
+      "Vpi_L_pushpull_Vcm": 0.8954,
+      "C_single_gap_pF_mm": 0.0879,
+      "C_gsg_pF_mm": 0.1758,
+      "alpha_metal_dB_cm": 516.607064,
+      "pockels_pm_asymmetry": null
+    },
+    {
+      "gap_um": 3.0,
+      "z_metal_um": 0.2,
+      "neff_0V": 1.790783,
+      "Ex_core_center_V_per_um_at_1V": -0.210835,
+      "dn_eff_per_V": 2.82519e-05,
+      "gamma_eo": 0.5635,
+      "Vpi_L_single_arm_Vcm": 2.7432,
+      "Vpi_L_pushpull_Vcm": 1.3716,
+      "C_single_gap_pF_mm": 0.0656,
+      "C_gsg_pF_mm": 0.1313,
+      "alpha_metal_dB_cm": 27.666778,
+      "pockels_pm_asymmetry": null
+    },
+    {
+      "gap_um": 4.0,
+      "z_metal_um": 0.2,
+      "neff_0V": 1.790783,
+      "Ex_core_center_V_per_um_at_1V": -0.155763,
+      "dn_eff_per_V": 2.08319e-05,
+      "gamma_eo": 0.554,
+      "Vpi_L_single_arm_Vcm": 3.7203,
+      "Vpi_L_pushpull_Vcm": 1.8601,
+      "C_single_gap_pF_mm": 0.0533,
+      "C_gsg_pF_mm": 0.1067,
+      "alpha_metal_dB_cm": 3.082861,
+      "pockels_pm_asymmetry": null
+    },
+    {
+      "gap_um": 5.0,
+      "z_metal_um": 0.2,
+      "neff_0V": 1.790783,
+      "Ex_core_center_V_per_um_at_1V": -0.123343,
+      "dn_eff_per_V": 1.6462e-05,
+      "gamma_eo": 0.5472,
+      "Vpi_L_single_arm_Vcm": 4.7078,
+      "Vpi_L_pushpull_Vcm": 2.3539,
+      "C_single_gap_pF_mm": 0.0452,
+      "C_gsg_pF_mm": 0.0905,
+      "alpha_metal_dB_cm": 0.088355,
+      "pockels_pm_asymmetry": null
+    }
+  ],
+  "planted_controls": {
+    "zero_r33_dn_per_V": 0.0,
+    "vacuum_rf_eps_VpiL_Vcm": 3.7358,
+    "vacuum_rf_eps_rel_shift": 0.3881,
+    "metal_loss_monotonic_G2_vs_G5_dB_cm": [
+      516.607064,
+      0.088355
+    ]
+  },
+  "runtime_s": 224.83
+}

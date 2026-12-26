@@ -1,0 +1,113 @@
+[2026-12-26 03:38:56.119] [miter_logger] [info] MiterStrategy::run starting
+[2026-12-26 03:38:56.119] [miter_logger] [info] Collecting POs for design 0: ntt256_sram_top
+
+[2026-12-26 03:38:56.260] [miter_logger] [info] Collected 2141 PIs for design 0
+
+[2026-12-26 03:38:56.260] [miter_logger] [info] Collected 3013 POs for design 0
+
+[2026-12-26 03:38:56.260] [miter_logger] [info] design 0 PI summary by model/term (2141 total terminals, 12 unique rows):
+| Model                           | Term       | Count |
+|---------------------------------|------------|-------|
+| sg13g2_tiehi                    | L_HI       |   873 |
+| sg13g2_dfrbpq_1                 | Q          |   807 |
+| sg13g2_tielo                    | L_LO       |   288 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_DOUT     |   128 |
+| ntt256_sram_top                 | host_wdata |    31 |
+| ntt256_sram_top                 | host_addr  |     8 |
+| ntt256_sram_top                 | clk        |     1 |
+| ntt256_sram_top                 | host_re    |     1 |
+| ntt256_sram_top                 | host_we    |     1 |
+| ntt256_sram_top                 | inv        |     1 |
+| ntt256_sram_top                 | rst_n      |     1 |
+| ntt256_sram_top                 | start      |     1 |
+
+[2026-12-26 03:38:56.260] [miter_logger] [info] design 0 PO summary by model/term (3013 total terminals, 20 unique rows):
+| Model                           | Term        | Count |
+|---------------------------------|-------------|-------|
+| sg13g2_dfrbpq_1                 | CLK         |   807 |
+| sg13g2_dfrbpq_1                 | D           |   807 |
+| sg13g2_dfrbpq_1                 | RESET_B     |   807 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BIST_BM   |   128 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BIST_DIN  |   128 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BM        |   128 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_DIN       |   128 |
+| ntt256_sram_top                 | host_rdata  |    31 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_ADDR      |    16 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BIST_ADDR |    16 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BIST_MEN  |     2 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BIST_REN  |     2 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BIST_WEN  |     2 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_CLK       |     2 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_MEN       |     2 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_REN       |     2 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_WEN       |     2 |
+| ntt256_sram_top                 | busy        |     1 |
+| ntt256_sram_top                 | done        |     1 |
+| ntt256_sram_top                 | host_rvalid |     1 |
+
+[2026-12-26 03:38:56.262] [miter_logger] [info] Collecting POs for design 1: ntt256_sram_top
+
+[2026-12-26 03:38:56.417] [miter_logger] [info] size of common inputs: 980
+[2026-12-26 03:38:56.417] [miter_logger] [info] size of diff0 inputs: 0
+[2026-12-26 03:38:56.417] [miter_logger] [info] size of diff1 inputs: 0
+[2026-12-26 03:38:56.418] [miter_logger] [info] Collected 2141 PIs for design 1
+
+[2026-12-26 03:38:56.418] [miter_logger] [info] Collected 3013 POs for design 1
+
+[2026-12-26 03:38:56.418] [miter_logger] [info] design 1 PI summary by model/term (2141 total terminals, 12 unique rows):
+| Model                           | Term       | Count |
+|---------------------------------|------------|-------|
+| sg13g2_tiehi                    | L_HI       |   873 |
+| sg13g2_dfrbpq_1                 | Q          |   807 |
+| sg13g2_tielo                    | L_LO       |   288 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_DOUT     |   128 |
+| ntt256_sram_top                 | host_wdata |    31 |
+| ntt256_sram_top                 | host_addr  |     8 |
+| ntt256_sram_top                 | clk        |     1 |
+| ntt256_sram_top                 | host_re    |     1 |
+| ntt256_sram_top                 | host_we    |     1 |
+| ntt256_sram_top                 | inv        |     1 |
+| ntt256_sram_top                 | rst_n      |     1 |
+| ntt256_sram_top                 | start      |     1 |
+
+[2026-12-26 03:38:56.419] [miter_logger] [info] design 1 PO summary by model/term (3013 total terminals, 20 unique rows):
+| Model                           | Term        | Count |
+|---------------------------------|-------------|-------|
+| sg13g2_dfrbpq_1                 | CLK         |   807 |
+| sg13g2_dfrbpq_1                 | D           |   807 |
+| sg13g2_dfrbpq_1                 | RESET_B     |   807 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BIST_BM   |   128 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BIST_DIN  |   128 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BM        |   128 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_DIN       |   128 |
+| ntt256_sram_top                 | host_rdata  |    31 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_ADDR      |    16 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BIST_ADDR |    16 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BIST_MEN  |     2 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BIST_REN  |     2 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_BIST_WEN  |     2 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_CLK       |     2 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_MEN       |     2 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_REN       |     2 |
+| RM_IHPSG13_1P_256x64_c2_bm_bist | A_WEN       |     2 |
+| ntt256_sram_top                 | busy        |     1 |
+| ntt256_sram_top                 | done        |     1 |
+| ntt256_sram_top                 | host_rvalid |     1 |
+
+[2026-12-26 03:38:56.419] [miter_logger] [info] normalizeInputs: starting
+[2026-12-26 03:38:56.432] [miter_logger] [info] size of common inputs: 2141
+[2026-12-26 03:38:56.432] [miter_logger] [info] size of diff0 inputs: 0
+[2026-12-26 03:38:56.432] [miter_logger] [info] size of diff1 inputs: 0
+[2026-12-26 03:38:56.434] [miter_logger] [info] normalizeOutputs: starting
+[2026-12-26 03:38:56.439] [miter_logger] [info] size of common outputs: 3013
+[2026-12-26 03:38:56.439] [miter_logger] [info] size of diff0 outputs: 0
+[2026-12-26 03:38:56.439] [miter_logger] [info] size of diff1 outputs: 0
+[2026-12-26 03:38:56.441] [miter_logger] [info] size of PIs in circuit 0: 2141
+[2026-12-26 03:38:56.441] [miter_logger] [info] size of PIs in circuit 1: 2141
+[2026-12-26 03:38:56.441] [miter_logger] [info] size of POs in circuit 0: 3013
+[2026-12-26 03:38:56.441] [miter_logger] [info] size of POs in circuit 1: 3013
+[2026-12-26 03:38:56.955] [miter_logger] [info] Building miter expression
+[2026-12-26 03:38:56.955] [miter_logger] [info] Finished building miter expression
+[2026-12-26 03:38:56.959] [miter_logger] [info] Starting solver
+[2026-12-26 03:38:56.959] [miter_logger] [info] SAT solver finished: UNSAT
+[2026-12-26 03:38:56.959] [miter_logger] [info] Circuits are IDENTICAL
